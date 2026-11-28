@@ -60,6 +60,29 @@ export const CONTENT_UPDATES: ContentUpdate[] = [
         'Business cards printed in Los Angeles on 16pt to 32pt stock with matte, gloss, soft-touch, spot UV or foil finishes. Proofs you approve and free LA delivery.',
     },
   },
+  // ─── Batch: SEO meta for weak-CTR industry pages (2026-11-28) ────────
+  // Education page: 230 imp, 0 clicks, pos ~54 ("printing for education", "printing for schools",
+  // "education print fulfillment"). Healthcare page: 208 imp, 0 clicks, pos ~67
+  // ("healthcare printing services", "medical printing services"). Titles now match query wording.
+  // Healthcare description drops the unconfirmed "24-48hr turnaround".
+  {
+    id: 'industry-education-printing-los-angeles',
+    label: 'Education (SEO meta 2026-11-28)',
+    fields: {
+      metaTitle: 'Printing for Schools & Education in Los Angeles',
+      metaDescription:
+        'Printing for LA schools, colleges and districts: course catalogs, handbooks, bilingual enrollment forms, programs, banners and signage. Free LA County delivery.',
+    },
+  },
+  {
+    id: 'industry-healthcare-printing-los-angeles',
+    label: 'Healthcare (SEO meta 2026-11-28)',
+    fields: {
+      metaTitle: 'Healthcare & Medical Printing Services in Los Angeles',
+      metaDescription:
+        'Medical and healthcare printing in LA: patient intake and NCR forms, consents, prescription pads, signage and bilingual materials. HIPAA-aware, BAA available.',
+    },
+  },
 ]
 
 export interface UpdateResult {

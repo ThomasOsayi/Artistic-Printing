@@ -26,6 +26,9 @@ Running log for the scheduled SEO program (Tue/Thu/Sat). Read before each run so
 | /guides/saddle-stitch-vs-perfect-binding-vs-spiral-vs-wire-o | booklet binding types: saddle stitch vs perfect binding vs spiral vs Wire-O (comparison) |
 | /guides/retractable-banner-vs-x-banner-vs-tabletop-vs-step-and-repeat | event displays: retractable banner vs X-banner vs tabletop vs step-and-repeat (comparison) |
 | /guides/school-printing-checklist-front-office-classrooms-events | printing for schools / school printing checklist (front office, enrollment, handbooks, signage, events) |
+| /guides/pantone-vs-cmyk-spot-color-vs-process-printing | Pantone vs CMYK / spot color vs process color (comparison) |
+| /guides/perforated-window-film-vs-vinyl-decals-vs-static-cling | storefront window graphics: perforated film vs vinyl decals vs static cling vs frosted vinyl (comparison) |
+| /guides/standard-poster-sizes-11x17-vs-18x24-vs-24x36 | standard poster sizes: 11x17 vs 18x24 vs 24x36 vs 27x40 (comparison) |
 | Landing pages (Firestore) | healthcare, hospitality, education, automotive printing LA; banner, large format, business card, brochure, flyer printing LA |
 
 ## AI visibility panel (created on first Thursday run)
@@ -193,4 +196,41 @@ Next Thursday (2026-12-03): set A.
 **Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 and lists all 20 guides; sitemap.xml 200, 20 guides, every URL has a lastmod.
 
 **Deploy:** commit 6caf55a deployed; all 3 new guides return 200 and show lastmod 2026-11-26 in sitemap.xml. Indexing requests left to the daily indexing task.
+
+---
+
+## 2026-11-28 (Sat)
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Oct 30 to Nov 26):
+- Clicks 21 (21 last run), impressions 2.43K (2.28K), CTR 0.9% (0.9%), avg position 26.2 (32.6)
+- Generative AI report: 320 AI feature impressions in 28 days (273 last run). By page: menus guide 71, program guide 51, matte/gloss guide 31, NCR guide 25, digital/offset guide 23, / 21, sign materials guide 20, thickness guide 12, vinyl/mesh guide 9, /healthcare 9 (21 pages total)
+- Pages: /about 375 imp (pos 7.8, mostly the unrelated Elmont NY query), / 337 (14 clicks, 27.3), /education 230 (53.5), /healthcare 208 (67.2, 1 click), menus guide 199 (6.8, 1 click), /hospitality 183 (47.2, 1 click), statement guide 157 (15.8), matte/gloss 147 (21.9), program guide 145 (5.6, 1 click), /contact 126 (9.0, 2 clicks), sign materials 77 (22.4), thickness 71 (11.9), NCR 58 (7.0), vinyl/mesh 56 (18.7), digital/offset 53 (4.9), dental 47 (24.8), /automotive 40 (34.4), padded/booked 36 (6.9, 1 click), dealership 25 (6.0), HIPAA 25 (45.0), /banner 15 (11.9), /business-card 7 (14.9), /large-format 5 (7.6), /brochure 3 (5.3)
+- Opportunity queries (pos 5-25): statement cluster is the biggest ("statement printing and mailing" 63 imp pos 11.4, "statement mailing" 22 at 17.9, "statement printing" 21 at 24.6, "statement mailing services" 8 at 21.5), "school and sporting events vinyl banner printing los angeles" 14 (11.9), "printing for auto dealerships" 8 (15.0), "printing for dealerships" 7 (14.7), "how much does durable menu paper cost compared to lamination" 8 (8.2), "snapset forms" 5 (8.0), "restaurant menus printing los angeles" 5 (16.2), "educational print fulfillment los angeles ca" 10 (18.2)
+- Head terms with 0 clicks: "printing for education" 54 imp pos 72, "hospitality printing solutions" 53 (57), "healthcare printing services" 51 (77), "medical printing services" 47 (85), "printing for schools" 32 (73), "school printing services" 23 (29), "commercial printing los angeles" 19 (34)
+- Indexing (report dated 11/22): 27 indexed, 2 not indexed (1 x 404 old spam URL, 1 crawled - currently not indexed). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics (dashboard in the browser; the API still returns "Web Analytics not found"): last 7 days 55 visitors (+15%), 113 page views (-3%), bounce 67%. Top pages: / 21, /services 9, /contact 6, brochure fold guide 6, /portfolio 5, /about 4. Referrers: google.com 9, bing.com 1, duckduckgo.com 1.
+- AI referral traffic (last 7 days): 0 visits from chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com or claude.ai (none listed in referrers); previous 7 days not compared (first run with dashboard access).
+
+**Guides published** (2026-11-28):
+- Pantone vs CMYK: when do you need a spot color, and when is four-color process enough? (comparison; uses the PMS matching and calibrated proofing on the live brochure page)
+- Perforated window film vs vinyl decals vs static cling vs frosted vinyl: which window graphic should you choose? (comparison; uses the perforated film, cut vinyl, installation and 5-year cast vinyl facts on the live large format page)
+- What size should a poster be? 11 x 17 vs 18 x 24 vs 24 x 36 vs 27 x 40 compared (comparison; uses the photo satin, matte poster, backlit film, 60 inch output, foam board and 100-150 DPI facts on the live large format page)
+
+**Refreshed:** none. Oldest guides are from 2026-11-17 (11 days); the refresh rule needs 30+ days. First candidates when eligible (Dec 17+): statement guide (157 imp, pos 15.8; add a "statement mailing services" section on what to ask a vendor, data file formats and inserts), matte/gloss (147 imp, pos 21.9), sign materials (pos 22.4), vinyl/mesh (pos 18.7).
+
+**Saturday pass:**
+- All 23 guides checked against the AI citation rules: every H2 is a question, all sections 113-206 words, no em dashes, 4-5 FAQs each.
+- New FAQs answering real Search Console queries (no date change; small additions): sign materials guide ("Is PVC or foam board better for indoor signs?", from "can foam or pvc be used for signage" / "foam pvc for indoor signs"), vinyl/mesh guide (temporary fence banners at outdoor sporting events, from the matching query), matte/gloss guide ("glossy or matte for a luxury feel", from the matching query).
+- Internal links: digital/offset guide -> Pantone guide; sign materials guide -> poster sizes guide; Pantone guide -> print-ready guide; window and poster guides -> sign materials guide.
+
+**Proposed landing-page updates (new batch "SEO meta 2026-11-28" in src/lib/page-content-updates.ts, apply at /admin/content-update):**
+- industry-education-printing-los-angeles: title "Printing for Schools & Education in Los Angeles"; description "Printing for LA schools, colleges and districts: course catalogs, handbooks, bilingual enrollment forms, programs, banners and signage. Free LA County delivery."
+- industry-healthcare-printing-los-angeles: title "Healthcare & Medical Printing Services in Los Angeles"; description "Medical and healthcare printing in LA: patient intake and NCR forms, consents, prescription pads, signage and bilingual materials. HIPAA-aware, BAA available." (drops the unconfirmed "24-48hr turnaround")
+- Still not applied (live titles unchanged): the 2026-11-21 banner and business card meta in the same array. One apply run covers all four.
+
+**AI visibility:** not run (Thursdays only). Next Thursday (2026-12-03): set A.
+
+**Mention action suggested:** claim or update the free Yelp business page at https://biz.yelp.com (Yelp is cited for the Pico Blvd and menu queries in both Google and Bing): confirm name, 5878 W Pico Blvd address and phone match Google, set the category to Printing Services, and add 3 or 4 shop and finished-job photos.
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 (guide list generated from guides.ts); sitemap.xml 200, 20 guides before this deploy, every URL has a lastmod.
 

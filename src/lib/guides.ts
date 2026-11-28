@@ -18,6 +18,222 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "pantone-vs-cmyk-spot-color-vs-process-printing",
+    title: "Pantone vs CMYK: when do you need a spot color, and when is four-color process enough?",
+    description: "How Pantone (PMS) spot colors and CMYK four-color process compare on color accuracy, range, consistency and the jobs each suits, with a clear pick for brochures, business cards, letterhead, forms and packaging.",
+    date: '2026-11-28',
+    keywords: ["pantone vs cmyk", "spot color vs process color", "PMS color matching printing", "brand color printing", "Pantone printing Los Angeles"],
+    shortAnswer: "Use CMYK (four-color process) for anything with photos, gradients or many colors, which covers most brochures, flyers and catalogs. Use a Pantone (PMS) spot color when one or two brand colors must match exactly on every job, when the color is outside the CMYK range, such as metallics, fluorescents and many bright oranges, greens and blues, or when a one- or two-color job like letterhead, envelopes or carbonless forms is printed offset.",
+    related: [
+      { href: "/brochure-printing-los-angeles", label: "Brochure and booklet printing in Los Angeles" },
+      { href: "/guides/print-ready-file-setup-bleed-safe-zone-300-dpi-cmyk", label: "Guide: how to set up a print-ready file" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Can a digital press print Pantone colors?", a: "Most digital presses print with CMYK toner, so they simulate Pantone colors with the closest CMYK mix; many colors match closely, but metallics, fluorescents and some very bright colors need a real spot ink on an offset press." },
+      { q: "What does the C or U after a Pantone number mean?", a: "C means the color is shown on coated paper and U means uncoated paper, and the same ink looks brighter on coated stock and softer and darker on uncoated stock." },
+      { q: "Is printing with Pantone colors more expensive than CMYK?", a: "Adding a spot color to a full-color job adds an extra ink and plate, so it costs more, but on a one- or two-color offset job spot colors are often the more efficient way to print." },
+      { q: "How do I find the Pantone number for my logo?", a: "Check your brand guidelines or the original logo files from your designer, and if you only have hex or RGB values we can show the closest Pantone and CMYK matches on a proof." },
+      { q: "Why do my printed colors look different from my screen?", a: "Screens mix RGB light, which can show brighter colors than CMYK ink on paper, so vivid greens, blues and oranges usually print a little duller unless a spot color is used." },
+    ],
+    body: `Color is where print jobs most often disappoint, usually because a logo comes out slightly off from the brand color on screen. We do PMS color matching and calibrated proofing for brand work, and this is how we explain the choice between Pantone spot color and CMYK process color to customers.
+## What is the difference between Pantone and CMYK?
+CMYK and Pantone are two different ways of putting color on paper. CMYK, also called four-color process, builds every color from tiny overlapping dots of cyan, magenta, yellow and black ink. Pantone, also called PMS (Pantone Matching System), uses spot colors: inks mixed to a numbered formula before they go on press, so each color prints as one solid ink.
+- CMYK: 4 inks combine to make thousands of colors, ideal for photos and full-color artwork
+- Pantone spot color: each color is its own premixed ink, identified by a number such as PMS 286 C or PMS 485 C
+- Coated vs uncoated: Pantone numbers end in C for coated paper or U for uncoated paper, and the same ink looks different on each
+- Digital presses: most print CMYK toner, so a Pantone color is simulated with the closest CMYK build
+The practical question is not which system is better. It is whether your job needs exact color on one specific element, or good color across a whole page of photos and graphics.
+## When is CMYK the right choice?
+CMYK is the right choice for nearly every full-color job: anything with photographs, gradients, illustrations or more than three or four colors. One set of four plates on offset, or one pass through a digital press, reproduces the entire image, so adding more colors to the design costs nothing extra.
+- Best for: brochures, flyers, postcards, catalogs, menus, posters, booklets and full-color business cards
+- Color accuracy: very good for photos and most everyday colors, though it can shift slightly between presses, papers and print runs
+- Typical use: short and medium runs on digital presses, and long full-color runs on offset
+- Pros: no extra ink cost per color, works on every press, reproduces photos and gradients
+- Cons: cannot reach metallics, fluorescents or some saturated brand colors, and very small colored text built from 4 inks can look slightly soft
+Set up files in CMYK, not RGB, with images at 300 DPI. Bright screen colors such as RGB greens and electric blues will look duller once converted, so judge color on your proof rather than your monitor.
+## When do you need a Pantone spot color?
+You need a Pantone spot color when a specific brand color must look the same on every piece and every reorder, or when the color simply cannot be built from CMYK. Because the ink is mixed to a formula, a spot color prints solid and consistent from the first sheet to the last.
+- Best for: logos and brand colors, letterhead, envelopes, presentation folders, packaging, and one- or two-color forms
+- Color accuracy: the closest match to a brand standard, especially on offset presses
+- Typical use: 1-color and 2-color offset jobs, or 4-color process plus a fifth spot ink for the logo
+- Pros: exact, repeatable color; access to metallic inks such as PMS 877 silver and PMS 871 gold and to fluorescent inks in the PMS 801 to 807 range; crisp solids and fine text
+- Cons: each spot color adds a plate and an ink change on offset, and digital presses can only approximate most PMS colors
+Manufacturer and franchise brand books, including the dealership brand books we print to, usually specify PMS numbers for exactly this reason: the logo has to match across every vendor.
+## How do Pantone and CMYK compare side by side?
+The main differences between Pantone and CMYK come down to color range, consistency and which jobs each suits. Here is how they line up for typical commercial print work:
+- Color range: CMYK covers most photographic colors; Pantone adds metallics, fluorescents and very saturated colors CMYK cannot reach
+- Consistency: Pantone holds a brand color tightly from run to run; CMYK can drift slightly between jobs and paper stocks
+- Photos and gradients: CMYK reproduces them; spot colors on their own cannot reproduce a photograph
+- Number of colors: CMYK prints unlimited colors with 4 inks; every Pantone color is one more ink
+- Short full-color runs: CMYK on a digital press is usually the most economical route
+- Long 1- or 2-color runs: Pantone on offset is often efficient, because only one or two inks are on press
+- Proofing: CMYK proofs well on a calibrated digital proof; a critical Pantone match is best judged against a printed Pantone guide in good light
+If your job has photos and a strict logo color, the answer can be both: 4-color process for the page and a fifth spot ink for the logo.
+## Which should you choose for your print job?
+Choose by what the piece contains and how strict your brand color is. A quick guide by use case:
+- Brochure, flyer or menu with photos: CMYK
+- Full-color business cards in a short run: CMYK on digital, with your brand color converted to its closest CMYK build
+- Letterhead, #10 envelopes and notepads in one or two brand colors: Pantone spot color on offset
+- NCR carbonless forms in one ink color: a single spot ink, often black or a dark blue
+- Packaging, folders or signage where the logo color is non-negotiable: 4-color process plus a Pantone spot color
+- Gold or silver accents: a metallic Pantone ink, or foil stamping when you want real shine
+- Neon color for an event or promotion: a fluorescent Pantone ink
+If you only know your brand colors as hex or RGB values, send those. We convert them and show the closest Pantone and CMYK options on a proof before anything is printed.
+## How should you set up files for Pantone or CMYK printing?
+Set up files in the color system you plan to print, and name spot colors exactly as they appear in the Pantone guide. RGB images and mismatched swatch names are the most common reasons color shifts at press.
+- CMYK jobs: document color mode CMYK, images converted to CMYK at 300 DPI, a rich black such as 60 C, 40 M, 40 Y, 100 K for large black areas, and plain 100 K black for small text
+- Spot color jobs: define each color as a spot swatch with its full Pantone name, such as PANTONE 286 C, and delete unused spot swatches
+- Mixed jobs: keep photos in CMYK and put only the logo, rules or solid panels in the spot swatch
+- Coated or uncoated: choose the C or U version that matches the paper you are printing on
+- Ink coverage: keep total ink under about 300 percent so heavy areas dry properly
+Export a print PDF with fonts embedded and 0.125 inch bleed. We check every file at preflight and flag RGB images or stray spot colors before your proof.`,
+  },
+  {
+    slug: "perforated-window-film-vs-vinyl-decals-vs-static-cling",
+    title: "Perforated window film vs vinyl decals vs static cling vs frosted vinyl: which window graphic should you choose?",
+    description: "How perforated window film, cut and printed vinyl decals, static cling and frosted vinyl compare on visibility, durability, removal and typical use, with a clear pick for storefronts, offices, clinics and vehicles.",
+    date: '2026-11-28',
+    keywords: ["perforated window film vs vinyl", "storefront window graphics", "window cling vs decal", "frosted window vinyl for offices", "window graphics Los Angeles"],
+    shortAnswer: "Choose perforated window film for a full printed graphic across a storefront or vehicle window that people inside can still see through. Choose cut or printed adhesive vinyl for long-lasting logos, store hours and lettering, static cling for short promotions you want to remove and reuse, and frosted vinyl when an office, clinic or conference room needs privacy while still letting light in.",
+    related: [
+      { href: "/large-format-printing-los-angeles", label: "Large format printing and window graphics in Los Angeles" },
+      { href: "/guides/coroplast-vs-foam-board-vs-pvc-vs-aluminum-signs", label: "Guide: coroplast vs foam board vs PVC vs aluminum signs" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Can you see out of perforated window film?", a: "Yes, from inside you see through the tiny holes much like a mesh screen, while from outside the graphic reads as solid, though the view is a little darker and it is harder to see through at night when the inside is lit." },
+      { q: "Should window graphics go on the inside or outside of the glass?", a: "Lettering and decals that face out are often applied to the inside of the glass to protect them from weather and cleaning, while perforated film is usually applied to the outside so the graphic is not dulled by the glass." },
+      { q: "How long do vinyl window graphics last?", a: "Cast vinyl is the long-life option, rated around 5 years outdoors, while calendered vinyl, static cling and perforated film are usually chosen for shorter campaigns and are replaced more often." },
+      { q: "Will window vinyl damage the glass or leave residue?", a: "Removable-adhesive vinyl and static cling come off clean glass without damage, while permanent-adhesive vinyl may leave residue that a glass cleaner or adhesive remover takes off." },
+      { q: "Can window graphics be used on tinted or coated glass?", a: "Often yes, but some low-E and factory tinted glass has rules about applied films, so check with the glass manufacturer or your landlord before covering large areas." },
+    ],
+    body: `Storefront and office glass is some of the most visible space a business has, and the material you choose decides whether the graphic lasts weeks or years, and whether people inside can still see out. We print perforated window film and cut and printed vinyl for storefronts, offices and vehicles, and our team can install window graphics. These are the four materials customers compare most.
+## What are the main types of window graphics?
+The four most common window graphic materials are perforated window film, adhesive vinyl decals and lettering, static cling, and frosted vinyl. They differ in whether you can see through them, how they attach to glass and how long they last.
+- Perforated window film: printed vinyl with thousands of small holes, solid from outside and see-through from inside
+- Adhesive vinyl: cut lettering and logos, or full-color decals printed on white or clear vinyl, held on with adhesive
+- Static cling: a thin flexible film that holds to clean glass without any adhesive
+- Frosted vinyl: a translucent film that looks like etched or sandblasted glass
+The fastest way to narrow the choice is to answer two questions. Does the window need to stay see-through from inside, and will the graphic stay up for a few weeks or a few years?
+## When should you choose perforated window film?
+Choose perforated window film when you want a full-color image across an entire window but still need daylight and a view out. The film is printed on one side and perforated with small holes, so the printed side reads as a solid image from outside while people inside look through the holes.
+- Best for: storefront window takeovers, vehicle rear and side windows, lobby glass, seasonal promotions
+- Durability: good for campaigns of months rather than years; an optically clear laminate helps outdoors by keeping rain and dirt out of the holes
+- Typical use: common vinyl-to-hole ratios are 50/50 and 70/30, with more vinyl giving a stronger image and less see-through
+- Pros: full-color coverage, keeps the view and some daylight, deters glare and adds privacy during the day
+- Cons: reduces incoming light, fine detail and small text lose sharpness through the holes, and the view through it is harder at night when interiors are lit
+Keep body text large, roughly 1 inch tall or more, and avoid hairline rules, because the perforations break up very thin shapes.
+## When are vinyl decals and cut lettering the right choice?
+Vinyl decals and cut lettering are the right choice for permanent or long-term graphics: your logo, business name, store hours, phone number and website. Cut vinyl is plotted from solid-color sheets so only the letters stay on the glass, while printed decals carry full-color artwork on white or clear vinyl.
+- Best for: door and window lettering, store hours, logos, suite numbers, vehicle decals, safety and policy notices
+- Durability: the longest-lasting option; cast vinyl is rated around 5 years outdoors and holds up to sun and cleaning
+- Typical use: cut letters as small as about 1 inch tall on doors, up to large logos across a storefront
+- Pros: crisp edges, clear glass around the letters, long life, available in many colors and in removable or permanent adhesive
+- Cons: not see-through when printed on white vinyl, harder to reposition once applied, and permanent adhesive takes more effort to remove
+For lettering that faces the street, it is often applied to the inside of the glass, reverse-printed or reverse-cut, so window washing and weather never touch it. Keep letter strokes at least about 1/8 inch thick so they cut and weed cleanly.
+## When do static cling or frosted vinyl work better?
+Static cling works better for short promotions you will remove and reuse, and frosted vinyl works better when a room needs privacy but should still feel bright. Static cling holds to clean glass without adhesive, while frosted vinyl is a translucent adhesive film that lets light through but blurs the view.
+- Static cling best for: sale and holiday promotions, parking permits, temporary notices, graphics that move between locations
+- Static cling pros: no adhesive, peels off clean, can often be stored on its backing and reapplied
+- Static cling cons: applied to the inside of the glass only, can loosen in heat or direct sun, not meant for long-term use
+- Frosted vinyl best for: clinic and dental office windows, exam rooms, conference rooms, glass office doors, bathroom windows
+- Frosted vinyl pros: daytime privacy with natural light, clean etched-glass look, logos or patterns can be cut into it
+- Frosted vinyl cons: gives no privacy at night when the room is lit and the outside is dark, and it is not opaque
+A common privacy layout is a frosted band covering roughly 36 to 60 inches above the floor, which blocks the view of seated people while keeping the top of the glass clear.
+## How do the four window graphic materials compare side by side?
+The four materials trade see-through visibility against durability and permanence. Here is how they line up:
+- See-through from inside: perforated film yes; clear vinyl and cut lettering yes around the letters; white decals no; static cling depends on the film; frosted vinyl translucent only
+- Outdoor durability: cast vinyl longest, around 5 years; perforated film medium; static cling short and inside only; frosted vinyl long-lasting indoors
+- Removal: static cling easiest and reusable; removable vinyl clean; permanent vinyl and perforated film take more work
+- Full-color images: perforated film and printed vinyl yes; cut lettering solid colors only; frosted vinyl uses cut patterns rather than full color
+- Privacy: frosted vinyl and perforated film by day; white vinyl full blockout
+- Best placement: perforated film outside the glass; lettering often inside; static cling inside only; frosted vinyl usually inside
+If you need two things at once, combine materials: frosted vinyl for privacy with cut vinyl lettering on top, or perforated film on the glass with cut vinyl hours on the door.
+## Which window graphic should you choose?
+Choose by how long the graphic stays up and whether the window must stay see-through. A quick guide by use case:
+- Storefront window takeover for a season or campaign: perforated window film
+- Business name, logo and store hours on the door: cut vinyl lettering
+- Full-color logo decal on a glass door: printed vinyl on white or clear vinyl
+- Weekend sale or holiday promotion: static cling
+- Clinic, dental office or exam room privacy: frosted vinyl, with cut lettering for the practice name
+- Vehicle rear window graphic: perforated window film
+- Glass office walls or conference rooms: frosted vinyl band or a cut frosted pattern
+Before ordering, measure the visible glass inside the frame, width first then height, and note whether the graphic goes on the inside or the outside. We confirm measurements before production and can site-measure larger installs.`,
+  },
+  {
+    slug: "standard-poster-sizes-11x17-vs-18x24-vs-24x36",
+    title: "What size should a poster be? 11 x 17 vs 18 x 24 vs 24 x 36 vs 27 x 40 compared",
+    description: "Standard poster sizes compared: 11 x 17, 12 x 18, 18 x 24, 24 x 36, 27 x 40 and 36 x 48 inches, with viewing distance, paper and mounting options, file setup and a clear pick for events, storefronts, offices and theaters.",
+    date: '2026-11-28',
+    keywords: ["standard poster sizes", "11x17 vs 18x24 vs 24x36 poster", "27x40 poster size", "best poster size for events", "poster printing Los Angeles"],
+    shortAnswer: "The most common poster sizes are 11 x 17, 18 x 24 and 24 x 36 inches. Choose 11 x 17 for bulletin boards and counters, 18 x 24 for indoor walls, waiting rooms and easels, 24 x 36 for storefront windows, lobbies and event signs read from across a room, and 27 x 40 for movie and theater one-sheets that go in standard poster cases.",
+    related: [
+      { href: "/large-format-printing-los-angeles", label: "Large format and poster printing in Los Angeles" },
+      { href: "/guides/coroplast-vs-foam-board-vs-pvc-vs-aluminum-signs", label: "Guide: rigid sign and mounting materials compared" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What is the most common poster size?", a: "24 x 36 inches is the most common full-size poster, while 18 x 24 is the most common medium size and 11 x 17 is the standard small size." },
+      { q: "Can I scale an 18 x 24 design to 24 x 36?", a: "Not without changes, because 18 x 24 is a 3:4 shape and 24 x 36 is a 2:3 shape, so a 24 x 36 design scales cleanly to 12 x 18 or 16 x 24 instead." },
+      { q: "What size is a movie poster?", a: "A standard one-sheet movie poster is 27 x 40 inches, which is the size most theater and lobby poster cases are built for." },
+      { q: "What resolution does a poster file need?", a: "Small posters viewed up close, such as 11 x 17, should be 300 DPI at final size, while large posters read from a distance print well at 100 to 150 DPI at final size." },
+      { q: "Should a poster be mounted on foam board?", a: "Mount it on 3 mm or 6 mm foam board when it will stand on an easel or lean on a wall without a frame, and leave it unmounted when it goes in a frame, a poster case or a window." },
+    ],
+    body: `Choosing a poster size is really choosing how far away people will be when they read it. We print posters on photo satin, matte poster and backlit film on our in-house wide-format equipment up to 60 inches wide, and these are the sizes customers compare most, with the specs that matter for each.
+## What are the standard poster sizes?
+The standard US poster sizes are 11 x 17, 12 x 18, 18 x 24, 24 x 36 and 27 x 40 inches, with 36 x 48 for large displays. Standard sizes matter because ready-made frames, poster cases and snap frames are built to them, which saves you a custom frame.
+- 11 x 17 inches (tabloid): bulletin boards, counters, break rooms, school hallways
+- 12 x 18 inches: small posters and window signs, the same 2:3 shape as 24 x 36
+- 18 x 24 inches: indoor walls, waiting rooms, easels, menu boards
+- 24 x 36 inches: storefront windows, lobbies, event entrances, retail displays
+- 27 x 40 inches: the movie one-sheet, sized for theater and lobby poster cases
+- 36 x 48 inches: trade show and conference displays, large lobby signs
+International A sizes are also common for files designed abroad: A2 is 16.5 x 23.4 inches and A1 is 23.4 x 33.1 inches. They are slightly narrower than US sizes, so check the size before you buy frames.
+## When is an 11 x 17 or 12 x 18 poster the right size?
+An 11 x 17 or 12 x 18 poster is the right size when people read it from about 3 to 6 feet away, such as on a bulletin board, a counter or a door. It is the most economical poster and the easiest to post in shared spaces with limited room.
+- Best for: event announcements on community boards, classroom and hallway posters, break room notices, counter displays
+- Durability: fine indoors; laminate it if it will be handled or posted for months
+- Typical use: 100 lb gloss text for hanging, or 100 lb cover or 14 pt for stiffer counter signs
+- Pros: lowest cost, fits standard frames and boards, prints on a digital press, easy to post in volume
+- Cons: too small to read from across a room, limited space for detail
+Keep the headline at least about 1 inch tall and limit text to what can be read in a few seconds. Because these sizes are close to sheet sizes, they print with normal bleed and trim like a flyer.
+## When should you choose an 18 x 24 poster?
+Choose an 18 x 24 poster for indoor walls and easels where people read it from about 5 to 10 feet away. It is large enough to stand out in a waiting room, lobby or classroom without overwhelming the wall.
+- Best for: medical and dental waiting rooms, school offices, restaurant specials boards, open house easels, office wayfinding
+- Durability: indoor use; laminate or mount it if it will stand on an easel or be touched
+- Typical use: printed on matte poster or photo satin, framed or mounted to 3 mm foam board for an easel
+- Pros: noticeable from across a room, fits widely available 18 x 24 frames, enough space for photos and a short message
+- Cons: a 3:4 shape, so a design made for 24 x 36 does not scale to it without adjusting the layout
+This size works well for patient education posters and school notices, because it is readable from a chair across the room while still leaving space on the wall.
+## When do you need a 24 x 36 or larger poster?
+You need a 24 x 36 or larger poster when it must be read from 10 feet or more away, through a window or across a lobby or event space. These are wide-format prints, and they often go in a poster case, a window or onto a rigid board.
+- Best for: storefront windows, entrances and lobbies, event signage, retail displays, campus events, trade show walls
+- Durability: indoor paper posters last for months; for windows and busy areas add a laminate, or print on adhesive vinyl or rigid board
+- Typical use: 24 x 36 on photo satin or matte poster, 27 x 40 one-sheets for theater cases, 36 x 48 mounted to 6 mm foam board or PVC for displays
+- Pros: readable from a distance, strong visual impact, standard 24 x 36 and 27 x 40 frames and cases are easy to find
+- Cons: higher cost per piece, needs mounting or a frame to stay flat, and photos need enough resolution at full size
+A common rule of thumb for signs is about 1 inch of letter height for every 10 feet of viewing distance, so a headline meant for 30 feet should be at least 3 inches tall.
+## Which paper or material should you print a poster on?
+Choose the poster material by where it hangs and how it is lit. Paper posters suit frames and short-term walls, while film, vinyl and rigid boards suit windows, backlit cases and freestanding displays.
+- Photo satin: a smooth, slightly glossy finish with rich color, best for photos, retail and lobby posters
+- Matte poster: no glare under bright lights or behind glass, best for text-heavy posters and framed pieces
+- Backlit film: made to be lit from behind in lightboxes and illuminated poster cases
+- Adhesive vinyl: sticks directly to walls, windows or boards, best for long-term placement
+- Mounted to foam board: 3 mm for easels and light display, 6 mm for larger or freestanding pieces
+- Mounted to PVC or aluminum composite: for rigid signs that need to survive heavy handling or outdoor use
+Matte or gloss lamination adds scratch and moisture protection and is worth it for anything touched, posted for months or moved between events.
+## How should you set up a poster file?
+Set up the file at the exact final size, with 0.125 inch bleed on all sides and important text kept at least 0.5 inch inside the trim. Check the shape first, because poster sizes do not all share the same proportions.
+- Proportions: 12 x 18, 16 x 24 and 24 x 36 are all 2:3; 18 x 24 is 3:4; 11 x 17 is its own shape, close to 2:3
+- Resolution: 300 DPI at final size for small posters viewed up close, and 100 to 150 DPI at final size for large posters read from a distance
+- Color: CMYK, with rich black for large dark backgrounds
+- Text: headline sized for the viewing distance, and no body text smaller than about 0.25 inch tall on a large poster
+- Mounted posters: tell us before layout, since mounted boards are trimmed flush and need artwork to run to the edge
+- File format: a print PDF with fonts embedded, or vector artwork, which scales to any size
+Vector art always scales perfectly. For photos, send the largest original you have and we check it at final size before printing, not after.`,
+  },
+  {
     slug: "saddle-stitch-vs-perfect-binding-vs-spiral-vs-wire-o",
     title: "Saddle stitch vs perfect binding vs spiral vs Wire-O: which booklet binding should you choose?",
     description: "How saddle stitch, perfect binding, spiral coil and Wire-O binding compare on page count, lay-flat use, durability and file setup, with a clear pick for programs, catalogs, handbooks and manuals.",
@@ -748,6 +964,7 @@ Before you order, look at the design too. Thin hairlines and very small type rea
     related: [
       { href: "/brochure-printing-los-angeles", label: "Brochure printing in Los Angeles" },
       { href: "/flyer-printing-los-angeles", label: "Flyer printing in Los Angeles" },
+      { href: "/guides/pantone-vs-cmyk-spot-color-vs-process-printing", label: "Guide: Pantone vs CMYK color" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -796,6 +1013,7 @@ File setup is the same for both methods, which makes switching between them easy
     related: [
       { href: "/large-format-printing-los-angeles", label: "Large format printing in Los Angeles" },
       { href: "/banner-printing-los-angeles", label: "Banner printing in Los Angeles" },
+      { href: "/guides/standard-poster-sizes-11x17-vs-18x24-vs-24x36", label: "Guide: standard poster sizes compared" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -803,6 +1021,7 @@ File setup is the same for both methods, which makes switching between them easy
       { q: "What size is a standard yard sign?", a: "The most common yard sign is 18 x 24 inches on 4 mm coroplast, mounted on a metal H-stake that slides into the flutes." },
       { q: "What is aluminum composite material (ACM)?", a: "ACM is two thin aluminum sheets bonded to a solid plastic core, usually 3 mm thick in total, which makes it rigid, flat and weather resistant for long-term outdoor signs." },
       { q: "Which sign material is cheapest?", a: "Coroplast and foam board are usually the lowest cost per sign, PVC is in the middle and aluminum composite costs the most, which is offset by its much longer life outdoors." },
+      { q: "Is PVC or foam board better for indoor signs?", a: "PVC is better for indoor signs that are handled, wiped or kept for years because it is rigid and moisture resistant, while foam board is lighter and lower cost for short-term displays, posters and easel signs." },
     ],
     body: `Rigid signs cover a lot of ground: lobby signs, event easels, yard signs, parking signs and permanent building signs. Four materials handle almost all of them, and each one has a job it does best. We print on all four, and this is how we help customers choose.
 ## Which rigid sign material should I choose?
@@ -998,6 +1217,7 @@ The most common menu sizes are 8.5 x 11 inches, 8.5 x 14 inches (legal) and 11 x
       { q: "How far apart should grommets be on a fence banner?", a: "Grommets are usually placed every 2 to 3 feet along the edges and at every corner, and every 2 feet is safer on windy fences." },
       { q: "Can a mesh banner be printed on both sides?", a: "Not well, because the open weave lets each side show through; a banner seen from both sides should be printed on blockout vinyl." },
       { q: "How long does an outdoor vinyl or mesh banner last?", a: "A well-hung banner commonly lasts a full season or more outdoors; tight mounting and hemmed edges matter more than the material for how long it lasts." },
+      { q: "What kind of banner works best on a temporary fence at an outdoor sporting event?", a: "Mesh banners with hemmed edges and grommets every 2 feet work best on temporary chain-link fences, because wind passes through the weave instead of pulling the fence over." },
     ],
     body: `School banners have to survive wind, sun, zip ties and a full season on a fence. Choosing between 13 oz vinyl and mesh is the first decision, and it depends almost entirely on where the banner will hang.
 ## Should a school banner be vinyl or mesh?
@@ -1049,6 +1269,7 @@ If you are replacing worn banners, measure the old ones and photograph how they 
       { q: "Is matte or gloss more professional?", a: "Neither is more professional by default; matte reads as understated and modern, while gloss suits photo-driven brands that want vivid color." },
       { q: "What does 16 pt mean on a business card?", a: "It means the card stock is about 0.016 inch thick, slightly stiffer than the standard 14 pt card." },
       { q: "What is spot UV on a business card?", a: "Spot UV is a clear, glossy coating applied only to chosen areas such as a logo, creating a shiny contrast against a matte or soft-touch background." },
+      { q: "Should I get glossy or matte business cards for a luxury feel?", a: "For a luxury feel choose matte or soft-touch, on 16 pt or heavier stock, and add spot UV or foil on the logo, since full gloss reads as bright and photographic rather than premium." },
     ],
     body: `The finish is the first thing people feel when you hand them a business card. Matte, gloss and soft-touch each change how a card looks, feels and holds up, and the right choice depends on your design and how the card will be used.
 ## Which business card finish should I choose?
