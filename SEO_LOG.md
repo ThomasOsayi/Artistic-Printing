@@ -234,3 +234,5 @@ Next Thursday (2026-12-03): set A.
 
 **Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 (guide list generated from guides.ts); sitemap.xml 200, 20 guides before this deploy, every URL has a lastmod.
 
+
+**Deploy:** commit 8d12699 deployed; all 3 new guides return 200 and show lastmod 2026-11-28 in sitemap.xml (23 guides) and are listed in llms.txt. Indexing requests left to the daily indexing task.
