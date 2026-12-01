@@ -29,6 +29,10 @@ Running log for the scheduled SEO program (Tue/Thu/Sat). Read before each run so
 | /guides/pantone-vs-cmyk-spot-color-vs-process-printing | Pantone vs CMYK / spot color vs process color (comparison) |
 | /guides/perforated-window-film-vs-vinyl-decals-vs-static-cling | storefront window graphics: perforated film vs vinyl decals vs static cling vs frosted vinyl (comparison) |
 | /guides/standard-poster-sizes-11x17-vs-18x24-vs-24x36 | standard poster sizes: 11x17 vs 18x24 vs 24x36 vs 27x40 (comparison) |
+| /guides/eddm-vs-targeted-direct-mail-which-to-choose | EDDM vs targeted direct mail (comparison) |
+| /guides/postcard-sizes-4x6-vs-5x7-vs-6x9-vs-6x11 | postcard sizes for mailing: 4x6 vs 5x7 vs 6x9 vs 6x11 (comparison; postage class) |
+| /guides/fsc-certified-vs-recycled-vs-standard-paper-printing | FSC-certified vs recycled paper / eco-friendly printing labels (comparison) |
+| /guides/door-hanger-printing-size-paper-and-distribution | door hanger printing (size, stock, die-cut, distribution rules) |
 | Landing pages (Firestore) | healthcare, hospitality, education, automotive printing LA; banner, large format, business card, brochure, flyer printing LA |
 
 ## AI visibility panel (created on first Thursday run)
@@ -236,3 +240,36 @@ Next Thursday (2026-12-03): set A.
 
 
 **Deploy:** commit 8d12699 deployed; all 3 new guides return 200 and show lastmod 2026-11-28 in sitemap.xml (23 guides) and are listed in llms.txt. Indexing requests left to the daily indexing task.
+
+---
+
+## 2026-12-01 (Tue)
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Nov 2 to Nov 29):
+- Clicks 22 (21 last run), impressions 2.86K (2.43K), CTR 0.8% (0.9%), avg position 26.4 (26.2)
+- Generative AI report: 350 AI feature impressions (320 last run) and 3 AI feature clicks. By page: menus guide 71, program guide 51, matte/gloss guide 36, NCR guide 33, sign materials guide 26, digital/offset guide 25, / 21 (2 clicks), thickness guide 12, /healthcare 10 (1 click), dental guide 9
+- Top pages: /about 411 imp (pos 7.8, mostly the unrelated Elmont NY query), / 396 (14 clicks, 31.0), statement guide 241 (16.8), /healthcare 238 (66.5, 1 click), /education 210 (51.9), menus guide 203 (7.2, 1 click), /hospitality 177 (47.5, 1 click), program guide 147 (5.6, 1 click), /contact 137 (9.4, 2 clicks), padded/booked 52 (7.1, 1 click)
+- Opportunity queries (pos 5-25): statement cluster still the biggest ("statement printing and mailing" 100 imp pos 13.0, "statement mailing" 34 at 19.1, "statement printing" 29 at 24.8, "statement mailing services" 13 at 24.3, "printing and mailing statements" 7 at 15.9, "statement insert printing" 3 at 4.0), "school and sporting events vinyl banner printing los angeles" 14 (14.8), snap-set cluster ("snapset forms" 9 at 8.1, "snapset form printing" 8 at 8.4, "snap out form" 7 at 9.9), "foam pvc vs aluminum composite" 5 (13.4), "printing for auto dealerships" 8 (16.4), "educational print fulfillment los angeles ca" 9 (20.1)
+- New signals: "los angeles fsc certified printer" 10 (74.6) -> FSC vs recycled guide; "mesh banner vs vinyl banner" 17 (51.4) and "matte or glossy business cards" cluster ~40 imp (43-63) remain refresh targets once those guides pass 30 days
+- Indexing: 28 indexed, 8 not indexed: 1 x 404 (old spam URL, correct), 7 x crawled - currently not indexed: 4 service landing pages (/business-card, /large-format, /flyer, /brochure, last crawled Jul 19), /favicon.ico and 2 _next static chunks (harmless). Flagged the 4 service pages for the indexing task and for Thomas.
+- Sitemap: Success, 14 discovered, last read Jul 19 2026 (still not re-read). Not resubmitted (no error).
+- Vercel Web Analytics (dashboard, last 7 days): 70 visitors (+19%), 136 page views (+1%), bounce 73%. Top pages: / 22, /contact 12, /services 11, Pantone guide 8, /portfolio 7, /about 6, brochure fold guide 6. Referrers: google.com 8, bing.com 2, duckduckgo.com 2.
+- AI referral traffic (last 7 days): 0 from chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com and claude.ai (previous 7 days: 0).
+
+**Guides published** (2026-12-01):
+- EDDM vs targeted direct mail: which should a Los Angeles business use? (comparison; uses the variable data addressing, presort, CASS and mail drop facts on the live flyer page)
+- 4 x 6 vs 5 x 7 vs 6 x 9 vs 6 x 11 postcards: which size should you print and mail? (comparison; USPS postcard, letter and flat limits)
+- FSC-certified vs recycled vs standard paper: what do eco-friendly print labels actually mean? (comparison; uses the FSC-certified and post-consumer recycled stock facts on the live brochure and hospitality pages; does not claim FSC chain-of-custody certification)
+- How do you print door hangers? Sizes, card stock, die-cut and distribution rules (uses the 4.25 x 11 die-cut door hanger fact on the live flyer page)
+- Cross-links: postcard guide -> EDDM guide; flyer paper weight guide -> postcard guide; door hanger guide -> flyer paper weight guide.
+
+**Refreshed:** none. Oldest guides are from 2026-11-17 (14 days); the refresh rule needs 30+ days. First candidates from Dec 17: statement guide (241 imp, pos 16.8; add "what to ask a statement mailing service" and insert printing), matte/gloss ("matte or glossy business cards" cluster), vinyl/mesh ("mesh banner vs vinyl banner" 17 imp pos 51), sign materials ("is coroplast waterproof", "what is coroplast signs").
+
+**AI visibility fix queue:** empty (first dashboard check runs Thursday 2026-12-03, set A).
+
+**Proposed landing-page updates:** none (Saturday task). Still waiting to be applied at /admin/content-update: batches "SEO meta 2026-11-21" and "SEO meta 2026-11-28".
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 (guide list generated from guides.ts); sitemap.xml 200, 23 guides before this deploy, every URL has a lastmod.
+
+**Mention action suggested:** claim the free chamberofcommerce.com listing for Artistic Printing (Bing showed chamberofcommerce.com for the Pico Blvd query on 2026-11-26): search the business at https://www.chamberofcommerce.com, claim it, and make name, 5878 W Pico Blvd address, phone, hours and website match Google.
+

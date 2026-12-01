@@ -18,6 +18,290 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "eddm-vs-targeted-direct-mail-which-to-choose",
+    title: "EDDM vs targeted direct mail: which should a Los Angeles business use?",
+    description: "How Every Door Direct Mail (EDDM) and addressed, list-based direct mail compare on targeting, piece size, postage class, list work and typical use, with a clear pick for restaurants, clinics, dealerships, schools and service businesses.",
+    date: '2026-12-01',
+    keywords: ["EDDM vs targeted direct mail", "every door direct mail vs mailing list", "EDDM Los Angeles", "saturation mail vs targeted mail", "direct mail postcards Los Angeles"],
+    shortAnswer: "Use Every Door Direct Mail (EDDM) when you want to reach every household or business on chosen mail carrier routes around your location, with no mailing list and no names on the piece. Use targeted, addressed direct mail when you need to reach specific people, such as existing patients, past customers, new movers or a purchased list filtered by age, income or business type, because each piece carries a real name and address.",
+    related: [
+      { href: "/flyer-printing-los-angeles", label: "Flyer, postcard and direct mail printing in Los Angeles" },
+      { href: "/guides/statement-printing-and-mailing-how-it-works", label: "Guide: how statement printing and mailing works" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Do I need a mailing list for EDDM?", a: "No, EDDM delivers to every address on the carrier routes you choose, so the piece is addressed to a generic line such as Local Postal Customer instead of a name." },
+      { q: "Can I send EDDM to only houses or only businesses?", a: "On most routes you can choose residential addresses only or all addresses, but you cannot pick individual homes, which is what a targeted list is for." },
+      { q: "What is the minimum quantity for a direct mail campaign?", a: "EDDM and USPS Marketing Mail mailings generally need at least 200 pieces, and presorted First-Class Mail needs at least 500 pieces, unless a whole small ZIP Code has fewer addresses." },
+      { q: "Can a regular 4 x 6 postcard go out as EDDM?", a: "No, EDDM pieces must be flat-size, so the most common EDDM sizes are 6.25 x 9, 6.25 x 11, 8.5 x 11 and 9 x 12 inches." },
+      { q: "Which is better for a new restaurant or clinic opening nearby?", a: "EDDM is usually the better first mailing for a grand opening, because the goal is to reach everyone within a few blocks or miles of the door." },
+    ],
+    body: `Direct mail still works well for local businesses in Los Angeles, as long as the mailing method matches who you want to reach. We print mailers and handle variable data addressing, postal presorting, CASS certification and the mail drop for addressed campaigns. These are the two approaches customers ask us to compare most.
+## What is the difference between EDDM and targeted direct mail?
+The difference is who receives the piece. Every Door Direct Mail, or EDDM, is a USPS program that delivers a mailer to every address on the carrier routes you select, without names. Targeted direct mail sends each piece to a specific person or business from a mailing list, with a full name and address printed on it.
+- EDDM: you choose neighborhoods by carrier route, and the piece is addressed to a simplified line such as Local Postal Customer
+- Targeted mail: you choose people, from your own customer list or a list rented from a list broker
+- EDDM sizes: flat-size pieces, larger than a standard postcard
+- Targeted sizes: postcards, letter-size pieces in envelopes, self-mailers and larger flats
+Both can work for the same business. The question is whether your best prospects are defined by where they live or by who they are.
+## When does Every Door Direct Mail make sense?
+Every Door Direct Mail makes sense when your customers come from the streets around your location and almost every household nearby is a potential customer. Restaurants, urgent care and dental offices, auto service departments, gyms and home service businesses use it to saturate a few routes around their door.
+- Best for: grand openings, new menus, seasonal promotions, open houses and community events
+- Targeting: by carrier route, with route data on household counts and, on most routes, a residential-only option
+- List work: none, because there are no names or addresses to clean
+- Pros: simple setup, full coverage of a neighborhood, and no list cost
+- Cons: you pay to reach households that will never buy, and you cannot exclude current customers or specific addresses
+Each EDDM mailing generally needs at least 200 pieces, and through the retail option USPS limits drops to 5,000 pieces per day per ZIP Code. Larger campaigns go through a bulk mail entry unit.
+## When is targeted, addressed direct mail the better choice?
+Targeted, addressed direct mail is the better choice when the right audience is a specific group rather than a whole neighborhood. Because every piece carries a name and address, you can mail only existing patients due for a recall, past customers, new movers, a list of businesses by industry, or households filtered by age, income or home ownership.
+- Best for: patient recall and reactivation, service reminders from dealerships, school enrollment, B2B prospecting and customer loyalty offers
+- Targeting: as narrow as your list, down to one person per address
+- List work: addresses are run through CASS certification so they match USPS records, and presorted First-Class mail also needs a move update such as NCOA
+- Pros: less waste, personal greetings and variable offers, and easier tracking with unique codes per segment
+- Cons: needs a clean list, and the cost per piece is usually higher than EDDM
+Variable data printing lets each piece carry a different name, offer or code in the same run, which is how service and recall mailers stay personal.
+## How do EDDM and targeted mail compare side by side?
+EDDM and targeted mail differ most in targeting, list work and piece size. Here is how they compare for a typical local campaign:
+- Targeting: EDDM reaches every address on a carrier route; targeted mail reaches only the names on your list
+- Mailing list: EDDM needs none; targeted mail needs your own list or a rented one, cleaned with CASS and move updates
+- Addressing: EDDM uses a simplified address line; targeted mail prints a full name and address, often with a personalized message
+- Piece size: EDDM must be flat-size, such as 6.25 x 9 or 8.5 x 11 inches; targeted mail can be a 4 x 6 postcard, a letter or a flat
+- Minimums: about 200 pieces for EDDM and Marketing Mail, and 500 for presorted First-Class
+- Waste: EDDM reaches households that are not prospects; targeted mail reaches fewer people with more relevance
+- Tracking: both can use QR codes and offer codes; targeted mail can give each segment its own code
+Many businesses start with EDDM to build awareness, then mail targeted follow-ups to the customers who respond.
+## Which should you choose for your business?
+Choose by how you would describe your best customer. If the honest answer is everyone within a mile or two of the door, choose EDDM. If it is a specific group you can name or list, choose targeted mail. A quick guide by use case:
+- New restaurant or cafe opening: EDDM on the routes around the location
+- Dental or medical practice recall: targeted mail to your own patient list, handled under a business associate agreement when it uses patient data
+- Dealership service department specials: targeted mail to past service customers, with EDDM for a new location launch
+- School enrollment or open house: targeted mail to families in the attendance area if you have a list, EDDM if you do not
+- B2B services such as office cleaning or catering: targeted mail to a list of businesses by industry and size
+- Community events and grand openings: EDDM for broad local reach
+If you are unsure, start small: one or two carrier routes, or one list segment, and measure the response with a unique offer code before rolling out.
+## How should you design and set up a mailer for each method?
+Design every mailer so the offer reads in two or three seconds, because most people decide at the mailbox whether to keep it. Then follow the size and layout rules for the method you choose.
+- EDDM pieces: flat-size, at least one side over 6.125 inches tall, maximum 12 x 15 inches and 3.3 ounces, with space for the EDDM indicia and the simplified address block
+- Targeted postcards: 4 x 6 inches for the First-Class postcard price, or letter sizes such as 5 x 7 and 6 x 9 inches, with the address area on the right half of the back
+- Barcode clear zone: on addressed letter-size pieces, keep the bottom 5/8 inch of the address side, across the right 4.75 inches, free of print
+- Stock: a 14 pt card or 100 lb cover so the piece survives sorting equipment
+- File setup: 0.125 inch bleed, text at least 0.125 inch inside the trim, images at 300 DPI
+- Call to action: one clear offer, a phone number, a short web address or QR code, and a deadline
+Send your list as a CSV or Excel file with separate columns for name, address, city, state and ZIP, and we will merge it into the layout.`,
+  },
+  {
+    slug: "postcard-sizes-4x6-vs-5x7-vs-6x9-vs-6x11",
+    title: "4 x 6 vs 5 x 7 vs 6 x 9 vs 6 x 11 postcards: which size should you print and mail?",
+    description: "How the four most common postcard sizes compare on USPS postage class, space for your message, stock, visibility in the mailbox and typical use, with a clear pick for reminders, promotions, menus, event invitations and real estate mailers.",
+    date: '2026-12-01',
+    keywords: ["postcard sizes", "4x6 vs 6x9 postcard", "best postcard size for direct mail", "USPS postcard size requirements", "postcard printing Los Angeles"],
+    shortAnswer: "Choose a 4 x 6 inch postcard when you want the lowest postage, because it is the only one of these four sizes that qualifies for the First-Class postcard price. Choose 5 x 7 for invitations and short promotions that need a little more room, 6 x 9 for most marketing mailers, and 6 x 11 when you want the biggest piece that still mails at letter-size postage and stands out most in the mailbox.",
+    related: [
+      { href: "/flyer-printing-los-angeles", label: "Flyer and postcard printing in Los Angeles" },
+      { href: "/guides/eddm-vs-targeted-direct-mail-which-to-choose", label: "Guide: EDDM vs targeted direct mail" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What is the largest postcard that mails at the postcard price?", a: "The USPS First-Class postcard price applies only up to 4.25 x 6 inches and 0.016 inch thick, with a minimum of 3.5 x 5 inches and 0.007 inch thick." },
+      { q: "Is a 6 x 9 postcard a letter or a flat?", a: "A 6 x 9 inch postcard is letter-size mail, because letters can be up to 6.125 x 11.5 inches and 0.25 inch thick." },
+      { q: "What paper should a mailed postcard be printed on?", a: "A 14 pt card stock or 100 lb cover is the usual choice, stiff enough to survive postal sorting machines without bending." },
+      { q: "Can I use a 6 x 9 or 6 x 11 postcard for EDDM?", a: "EDDM pieces must be flat-size with one side over 6.125 inches tall, so the common EDDM postcard sizes are 6.25 x 9 and 6.25 x 11 rather than 6 x 9 or 6 x 11." },
+      { q: "How much blank space does the address side need?", a: "Leave roughly the right half of the back for the address, postage indicia and barcode, and keep the bottom 5/8 inch clear across the right 4.75 inches." },
+    ],
+    body: `Postcard size affects three things at once: how much you can say, how much attention the piece gets in the mailbox and which postage price applies. We print postcards from 4 x 6 and 5 x 7 inches up to larger custom sizes, and handle addressing and the mail drop for mailed campaigns. These are the four sizes customers compare most.
+## What are the standard postcard sizes?
+The four standard postcard sizes for marketing are 4 x 6, 5 x 7, 6 x 9 and 6 x 11 inches. They all print efficiently on standard press sheets, and they cover everything from appointment reminders to full-size promotional mailers.
+- 4 x 6 inches: the classic postcard, and the only one of the four that qualifies for the First-Class postcard price
+- 5 x 7 inches: the size of a greeting card, popular for invitations and save-the-dates
+- 6 x 9 inches: the most common size for marketing mailers, with room for a photo, offer and map
+- 6 x 11 inches: the largest common letter-size postcard, often called a jumbo postcard
+USPS treats any card larger than 4.25 x 6 inches as a letter, up to 6.125 x 11.5 inches. Above that it becomes a flat, which is the class used for Every Door Direct Mail pieces such as 6.25 x 9 and 6.25 x 11 inches. Knowing which class your size falls into is the first step in budgeting a mailing.
+## When is a 4 x 6 postcard the right choice?
+A 4 x 6 postcard is the right choice when the message is short and postage cost matters most. It is the only one of these sizes that qualifies for the USPS First-Class postcard price, which is lower than the letter price, so it is the standard for reminders and frequent mailings.
+- Best for: appointment and recall reminders, thank-you cards, change-of-address notices, short offers and loyalty mailings
+- Postage: the postcard price applies between 3.5 x 5 and 4.25 x 6 inches, and between 0.007 and 0.016 inch thick
+- Stock: 14 pt card is a safe choice; very thick stocks can push past the 0.016 inch limit
+- Pros: lowest postage, easy to file on a fridge or desk, also works as a handout at the counter
+- Cons: limited space, and it can be lost among larger mail
+Keep the front to one image and one headline, and put the details, address and offer code on the back.
+## When should you choose a 5 x 7 postcard?
+Choose a 5 x 7 postcard when a 4 x 6 feels cramped but the piece is still personal rather than promotional. It is the standard size for invitations and announcements, and it fits A7 envelopes when you want to mail it sealed.
+- Best for: event invitations, save-the-dates, open house and grand opening announcements, holiday cards from a business
+- Postage: mailed as a letter, since it is larger than 4.25 x 6 inches
+- Stock: 14 pt card or 100 lb cover, with a matte or uncoated finish if people will write on it
+- Pros: about 46 percent more area than a 4 x 6, feels like a card rather than an ad, fits standard A7 envelopes
+- Cons: pays letter postage without being much more visible than a 4 x 6 in the mailbox
+For schools, clinics and hotels, a 5 x 7 is also a practical handout size for a front desk, with a calendar, map or QR code on the back.
+## When are 6 x 9 and 6 x 11 postcards worth it?
+Larger 6 x 9 and 6 x 11 postcards are worth it when the mailer has to compete for attention and carry a full offer. They pay the same letter-size postage as a 5 x 7, so the extra space and visibility cost only a little more in paper.
+- 6 x 9 best for: restaurant and takeout promotions, service department specials, real estate listings, seasonal sales
+- 6 x 11 best for: menus, multi-offer coupons, before-and-after photos, and campaigns where standing out matters most
+- Postage: both are letter-size, within the 6.125 x 11.5 inch letter maximum
+- Stock: 14 pt or 16 pt card, often with a gloss or UV coating on the front for strong photos
+- Pros: more room for photos, maps and multiple offers, and a bigger presence in a stack of mail
+- Cons: more paper per piece, and the address side still needs a large clear area
+A 6 x 11 is usually the strongest letter-size choice for a single important mailing, such as a grand opening.
+## How do the four sizes compare side by side?
+The four sizes trade postage cost against space and visibility. Here is how they compare for a typical mailing:
+- Postage class: 4 x 6 qualifies for the First-Class postcard price; 5 x 7, 6 x 9 and 6 x 11 mail as letters
+- Usable area per side: 24 square inches for 4 x 6, 35 for 5 x 7, 54 for 6 x 9 and 66 for 6 x 11
+- Mailbox visibility: lowest for 4 x 6, highest for 6 x 11
+- Typical message: one reminder or offer on a 4 x 6; an invitation on a 5 x 7; a full promotion on a 6 x 9; several offers or a mini menu on a 6 x 11
+- Typical stock: 14 pt card for all four, with 16 pt for a heavier feel on the larger sizes
+- EDDM: none of the four qualifies as-is; use 6.25 x 9 or 6.25 x 11 for EDDM
+Our quick recommendation: 4 x 6 for frequent reminders, 6 x 9 for most marketing, and 6 x 11 when one mailing has to make a big impression.
+## How should you lay out a postcard for mailing?
+Lay out a mailed postcard so the address side meets USPS rules and the front sells the offer at a glance. A good layout keeps the right half of the back for postal use and gives the front one clear message.
+- Address area: the right half of the back, with the address block starting at least about 0.5 inch from the right edge
+- Postage: the stamp or permit indicia in the top right corner
+- Barcode clear zone: keep the bottom 5/8 inch clear across the right 4.75 inches, with no text, images or dark background color there
+- Bleed and safe zone: 0.125 inch bleed on all sides, and text at least 0.125 inch inside the trim
+- Images: 300 DPI at printed size, in CMYK
+- Front: one headline, one image and one call to action such as a phone number, short web address or QR code
+For addressed mailings, send the list as a CSV or Excel file with separate columns for each address line, and we will merge it into the layout.`,
+  },
+  {
+    slug: "fsc-certified-vs-recycled-vs-standard-paper-printing",
+    title: "FSC-certified vs recycled vs standard paper: what do eco-friendly print labels actually mean?",
+    description: "How FSC-certified, post-consumer recycled and standard printing papers compare on sourcing, look, feel, print quality and labeling rules, with a clear pick for menus, brochures, business cards, packaging and school and healthcare print.",
+    date: '2026-12-01',
+    keywords: ["FSC certified paper printing", "recycled vs FSC paper", "post-consumer recycled paper printing", "eco-friendly printing Los Angeles", "FSC Mix vs FSC Recycled"],
+    shortAnswer: "FSC-certified paper comes from forests and supply chains audited by the Forest Stewardship Council, while recycled paper is made partly or fully from used paper, measured as a percentage of post-consumer waste. Choose FSC-certified stock when you want verified responsible sourcing with the brightest, smoothest print surface, choose a high post-consumer recycled stock when reducing virgin fiber matters most, and remember that an FSC logo can only appear on the printed piece when the printer holds its own FSC chain-of-custody certification.",
+    related: [
+      { href: "/brochure-printing-los-angeles", label: "Brochure and booklet printing in Los Angeles" },
+      { href: "/hospitality-printing-los-angeles", label: "Hospitality printing in Los Angeles" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Is FSC paper the same as recycled paper?", a: "No, FSC certification is about responsible sourcing through an audited supply chain, while recycled paper is about reusing fiber, though an FSC Recycled label covers paper that is 100 percent recycled." },
+      { q: "What does post-consumer waste mean on a paper label?", a: "Post-consumer waste is fiber from paper that people already used and recycled, such as office paper and mail, as opposed to trimmings left over at the paper mill." },
+      { q: "Does recycled paper print worse than new paper?", a: "Modern recycled stocks print well for most jobs, though high-recycled papers can be slightly less bright and less smooth, which shows mostly in large photos and solid color areas." },
+      { q: "Can I put the FSC logo on my brochure?", a: "Only if the printer that produces it holds an FSC chain-of-custody certificate and the job uses eligible FSC paper, because each label carries that certificate's license code; otherwise you can describe the paper without the logo." },
+      { q: "Is eco-friendly paper available for menus and packaging?", a: "Yes, FSC-certified and post-consumer recycled stocks are available for menus, takeout packaging, brochures and most marketing pieces." },
+    ],
+    body: `More of our customers, from restaurants to schools and clinics, ask for eco-friendly paper, and the labels on paper can be confusing. We stock FSC-certified and post-consumer recycled paper options for menus, packaging, brochures and marketing materials. This is how we explain what the labels mean and how to choose.
+## What is the difference between FSC-certified, recycled and standard paper?
+The difference is where the fiber comes from and who verified it. FSC-certified paper is made from fiber tracked through a supply chain audited against Forest Stewardship Council standards. Recycled paper contains fiber from used paper, stated as a percentage. Standard paper is made from virgin fiber without a sourcing certification on the label.
+- FSC-certified: sourcing verified by independent audits from the forest through the paper mill and merchant
+- Recycled: contains a stated share of recycled fiber, such as 30 percent or 100 percent post-consumer waste
+- Standard: virgin fiber paper, often with the brightest and smoothest surface at the lowest cost
+- Overlap: a paper can be both FSC-certified and recycled, which is what the FSC Recycled and FSC Mix labels cover
+None of these choices limits what we can print. Most stocks come in the same text and cover weights, coated and uncoated, so you can usually keep your design and just change the paper.
+## What do the FSC 100%, FSC Mix and FSC Recycled labels mean?
+The three FSC labels describe what the fiber in the product is made of. All three mean the material was tracked through FSC-certified companies, but each covers a different mix of fiber sources.
+- FSC 100%: all fiber comes from FSC-certified forests
+- FSC Mix: a combination of FSC-certified fiber, recycled fiber and controlled wood, which is virgin fiber checked to exclude illegally harvested and other unacceptable sources
+- FSC Recycled: 100 percent recycled fiber, verified as genuinely recycled
+- Most common for print: FSC Mix, which covers a large share of the coated and uncoated papers that commercial printers stock
+To print the FSC logo on your piece, every company that takes ownership of the paper, including the printer, must hold an FSC chain-of-custody certificate, and the label carries that license code. If you need the logo on a job, tell us at quote time so we can confirm what can be labeled. If you only want responsibly sourced paper without the logo, you can choose an FSC stock and describe it in your own words, without the logo or a certification claim.
+## What does post-consumer recycled paper mean?
+Post-consumer recycled paper is made with fiber from paper that people already used and put in the recycling bin, such as office paper, mail and magazines. Labels state it as a percentage, for example 30 percent or 100 percent post-consumer waste, often written as PCW.
+- Post-consumer waste: used paper collected after it reached a customer
+- Pre-consumer waste: trimmings and offcuts from paper mills and converters, which some papers also count as recycled content
+- Typical options: 10, 30, 50 and 100 percent post-consumer content in text and cover weights
+- Look: higher recycled content can mean a slightly warmer white, a little less brightness and occasional small flecks, especially in uncoated stocks
+- Best for: letterhead, envelopes, notepads, newsletters, school handouts, annual reports and any job where an uncoated, natural feel suits the brand
+When a label says recycled without a percentage, ask for the actual post-consumer number, since that is the figure that matters most for reducing new fiber.
+## How do FSC, recycled and standard papers compare side by side?
+FSC-certified, recycled and standard papers differ most in sourcing verification, appearance and how the claim can be used. Here is how they compare for typical commercial printing:
+- Sourcing: FSC is verified by audits; recycled is measured by fiber content; standard carries no sourcing claim
+- Brightness and smoothness: FSC Mix and standard coated papers are the brightest and smoothest; high post-consumer stocks can be slightly warmer and softer
+- Photos and solid colors: best on bright coated FSC or standard stocks; very good on most recycled coated stocks
+- Writing and stamping: uncoated recycled stocks take pen, pencil and stamps well, which suits forms and notepads
+- Labeling: FSC logo only with chain-of-custody certification at every step; recycled content can be stated as a percentage when it is accurate
+- Availability: FSC-certified and recycled options exist in most common weights, from 70 lb text to 100 lb cover and heavier card stocks
+Our quick recommendation: FSC Mix coated stock for photo-heavy brochures, and a 30 to 100 percent post-consumer uncoated stock for stationery and forms.
+## Which paper should you choose for your print job?
+Choose by what your customers will notice and what you want to say about the piece. A quick guide by use case:
+- Brochures, catalogs and lookbooks with photos: FSC-certified coated stock, such as a 100 lb gloss or 80 lb matte text
+- Restaurant menus and takeout packaging: FSC-certified or post-consumer recycled stock; for menus that get handled all day, compare with synthetic paper
+- Letterhead, envelopes and notepads: 30 to 100 percent post-consumer uncoated stock
+- Business cards: an FSC-certified uncoated or cotton-look stock for a natural feel
+- School newsletters, handbooks and flyers: recycled text stock, which is easy to read and takes pen notes
+- Healthcare forms and handouts: recycled uncoated stock for anything patients write on
+- Packaging and retail boxes: FSC-certified paperboard, since packaging is often where customers look for the label
+If you are not sure, send us the piece you print today. We can suggest the closest FSC-certified or recycled match to the look and feel you already use.
+## How do you make honest eco claims on printed materials?
+Make claims that are specific, accurate and limited to what you can document. Vague phrases such as eco-friendly or green paper are less useful to customers than a precise statement about the paper used.
+- Be specific: say printed on paper with 30 percent post-consumer recycled content, rather than printed on eco paper
+- Keep the FSC logo for certified jobs: use it only when the printer confirms the job can carry the label with its license code
+- Avoid overstating: recycled paper does not make the whole piece recyclable if it has heavy lamination or foil
+- Consider finishing: uncoated and aqueous-coated papers are generally easier to recycle than plastic laminated pieces
+- Keep records: save the paper name and certification details from your quote for future reorders
+The Federal Trade Commission Green Guides set out how environmental marketing claims should be qualified in the United States, and they are worth a quick read before printing claims on packaging or ads.`,
+  },
+  {
+    slug: "door-hanger-printing-size-paper-and-distribution",
+    title: "How do you print door hangers? Sizes, card stock, die-cut and distribution rules",
+    description: "A practical guide to door hanger printing: standard 3.5 x 8.5 and 4.25 x 11 inch sizes, 14 pt and 16 pt card stock, the die-cut hook, perforated tear-off coupons, file setup and the rules for distributing them, including why they never go in mailboxes.",
+    date: '2026-12-01',
+    keywords: ["door hanger printing", "door hanger size", "door hanger paper stock", "door hanger distribution rules", "door hangers Los Angeles"],
+    shortAnswer: "Most door hangers are printed at 4.25 x 11 inches, or 3.5 x 8.5 inches for a smaller run, on 14 pt or 16 pt card stock with a die-cut hole that slips over a doorknob. Print full color on both sides, put the offer and phone number in the top half, add a perforated tear-off coupon if you want a keepsake, and hang them on doors only, never in or on a mailbox, because federal law reserves mailboxes for postage-paid mail.",
+    related: [
+      { href: "/flyer-printing-los-angeles", label: "Flyer and door hanger printing in Los Angeles" },
+      { href: "/guides/best-paper-weight-for-flyers-text-vs-cover-stock", label: "Guide: best paper weight for flyers" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What is the standard size of a door hanger?", a: "The most common door hanger size is 4.25 x 11 inches, with 3.5 x 8.5 inches as a smaller, lower-cost option." },
+      { q: "What paper weight is best for door hangers?", a: "Use 14 pt or 16 pt card stock, which is stiff enough to stay on a doorknob without curling or falling off in wind." },
+      { q: "Can I put door hangers in mailboxes?", a: "No, placing unstamped material in or on a mailbox violates federal law in the United States, so hang them on door handles or knobs instead." },
+      { q: "How big is the door hanger hole?", a: "The die-cut hole is usually about 1.25 to 1.5 inches across, with a slit to the edge so it slips over a doorknob or lever handle." },
+      { q: "Can a door hanger include a tear-off coupon?", a: "Yes, a perforation across the bottom third creates a tear-off coupon or business card the customer can keep after the hanger comes off the door." },
+    ],
+    body: `Door hangers are one of the few printed pieces that are almost guaranteed to be handled, because someone has to take them off the door. We print door hangers die-cut from card stock, a common choice for neighborhood service businesses and restaurant delivery promotions across Los Angeles. This is how we explain sizes, stock and distribution to customers.
+## What size should a door hanger be?
+Most door hangers should be 4.25 x 11 inches, which is the standard size and gives enough room for a strong headline, photo and offer on each side. A 3.5 x 8.5 inch hanger is the common smaller size and works for simple messages and larger quantities.
+- 4.25 x 11 inches: the standard size, with room for a photo, an offer and a tear-off coupon
+- 3.5 x 8.5 inches: the compact size, good for short reminders and lower paper cost
+- Custom sizes: possible with a custom die, usually only worth it for large or repeat runs
+- Hook: a die-cut hole near the top, about 1.25 to 1.5 inches wide, with a slit to the edge
+The top 2 to 2.5 inches of the hanger is taken up by the hole and the area around it, so plan your layout below that line. On a 4.25 x 11 hanger that still leaves roughly 8.5 inches of height for your message on each side.
+## What card stock should door hangers be printed on?
+Door hangers should be printed on 14 pt or 16 pt card stock. Lighter papers curl, tear at the hook and blow off doors, while a stiff card stays put and survives being handled by the person who finds it.
+- 14 pt card: the standard choice, sturdy and economical for neighborhood drops
+- 16 pt card: a stiffer, more premium feel, good for real estate, dental and medical offices and upscale restaurants
+- Gloss or UV coating: makes photos and food images pop and resists light moisture from morning dew or sprinklers
+- Matte or uncoated: easier to write on, useful when your team handwrites a note such as sorry we missed you or the technician's name
+- Printing: full color on both sides (4/4), since people often see the back first when they pull the hanger off
+For outdoor distribution in hot weather, coated stocks hold up better than uncoated ones over a full day on the door.
+## Should you add a tear-off coupon or perforation?
+Add a tear-off coupon when you want the customer to keep part of the hanger after they throw the rest away. A perforation across the bottom third turns that section into a coupon, appointment card or magnet-size reminder with your phone number.
+- Coupon: a discount, free add-on or first-visit offer with an expiration date and a unique code to track response
+- Business card: a 3.5 x 2 inch section with your contact details that fits in a wallet
+- Appointment reminder: a section for the date and time of the next service, common for lawn care, pest control and auto service
+- Placement: keep the perforated section at the bottom, so the hook stays attached when the coupon is torn off
+- Both sides: print the coupon terms on the back of the tear-off so they stay with the coupon
+A tracked coupon code is also the simplest way to measure which neighborhoods respond, which helps you decide where to hang the next batch.
+## What should a door hanger say?
+A door hanger should answer three questions within seconds: who you are, what you are offering and how to respond. People read it standing at their door, so one clear offer works better than a list of every service.
+- Top half: logo, a short headline and the main offer, readable from a few feet away
+- Middle: two to four short benefit lines or a single strong photo
+- Bottom: phone number, short web address or QR code, and the offer deadline
+- Back: service area, hours, a short list of services, and the coupon terms
+- Local proof: your neighborhood, street or cross streets, so it is clearly a local business
+- Language: consider a bilingual English and Spanish version for many Los Angeles neighborhoods
+Restaurants often use door hangers as a mini menu with a delivery or pickup offer, while service businesses use them to announce they are working on the street that week.
+## How do you distribute door hangers legally?
+Distribute door hangers by hand, hanging them on door handles, knobs or gates, and never placing them in or on a mailbox. In the United States, federal law (18 U.S.C. 1725) prohibits putting mailable matter without postage in a mailbox, which includes on the box, under the flag or inside the slot.
+- Doors only: hang on the front door handle or knob, or a gate latch when the door is behind a locked gate
+- Respect signs: skip homes and buildings posted with no solicitation or no handbills signs
+- Apartment buildings: get permission from the property manager before entering a building or leaving hangers in common areas
+- Local rules: some cities regulate handbill distribution, so check the rules where you plan to hang them
+- Timing: avoid rainy or very windy days, and hang them in the morning or early evening when people are home to see them
+- Coverage: plan routes by street so you can match responses to the neighborhoods you covered
+If you want to reach every home without walking routes, a flat-size mailer through Every Door Direct Mail is the postal alternative.
+## How do you set up a door hanger file for printing?
+Set up a door hanger file at the finished size with bleed, and use the printer's die-line template so the hook and any perforation land in the right place. Artwork that ignores the die line is the most common reason a door hanger needs to be redone.
+- Size: 4.25 x 11 or 3.5 x 8.5 inches, plus 0.125 inch bleed on every edge
+- Die line: place the hook and slit from the template on a separate layer, set as a spot color, not printed
+- Safe zone: keep text at least 0.125 to 0.25 inch inside the trim and away from the hook area
+- Perforation: mark the perforation line on the die-line layer, and keep text at least 0.125 inch away from it
+- Images: 300 DPI at printed size, in CMYK
+- Quantities: common runs are 500, 1,000, 2,500 and 5,000 for neighborhood campaigns
+Send a print-ready PDF with fonts embedded, and we will check the die line and bleed at preflight before your proof.`,
+  },
+  {
     slug: "pantone-vs-cmyk-spot-color-vs-process-printing",
     title: "Pantone vs CMYK: when do you need a spot color, and when is four-color process enough?",
     description: "How Pantone (PMS) spot colors and CMYK four-color process compare on color accuracy, range, consistency and the jobs each suits, with a clear pick for brochures, business cards, letterhead, forms and packaging.",
@@ -529,6 +813,7 @@ If you send equal panels, we correct the widths and send a proof showing how the
     related: [
       { href: "/flyer-printing-los-angeles", label: "Flyer printing in Los Angeles" },
       { href: "/guides/digital-vs-offset-printing-which-to-choose", label: "Guide: digital vs offset printing" },
+      { href: "/guides/postcard-sizes-4x6-vs-5x7-vs-6x9-vs-6x11", label: "Guide: which postcard size to mail" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
