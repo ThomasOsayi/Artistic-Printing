@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { collection, getDocs, query, where, limit } from 'firebase/firestore'
 import { db } from '@/lib/firebase'
 import { SeoPage } from '@/components/seo-page'
+import { applyCorrections } from '@/lib/page-content-updates'
 import type { PageContent } from '@/lib/admin-data'
 
 const SITE_URL = 'https://www.artisticprinting.com'
@@ -43,7 +44,7 @@ async function getPage(slug: string): Promise<PageContent | null> {
     const docSnap = snapshot.docs[0]
     const data = docSnap.data() as PageContent
     if (!data.published) return null
-    return { ...data, id: docSnap.id }
+    return applyCorrections({ ...data, id: docSnap.id })
   } catch (err) {
     console.error('[slug] getPage failed:', err)
     return null

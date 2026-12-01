@@ -97,6 +97,8 @@ export const CONTENT_UPDATES: ContentUpdate[] = [
     },
   },
   // ─── Batch: client-requested removals (Dec 2026) ─────────────────────
+  // Also applied at render time (see CLIENT_CORRECTIONS below) so the live
+  // site is correct even before this batch is run from /admin.
   // Artistic never produced custom packaging (bags, napkins, coasters, food
   // packaging, gift card holders) or vehicle wraps. Emails from
   // design@artisticprinting.com, Apr 30 and May 5 2026.
@@ -131,6 +133,22 @@ export const CONTENT_UPDATES: ContentUpdate[] = [
     fields: { sections: { heroImage: '/images/business-cards.jpg' } },
   },
 ]
+
+/**
+ * Corrections the client asked for, merged over the Firestore doc at render
+ * time in [slug]/page.tsx. Safe to keep after the admin batch has run: the
+ * values are identical.
+ */
+export const CLIENT_CORRECTIONS: Record<string, FieldUpdates> = Object.fromEntries(
+  CONTENT_UPDATES.filter((u) => u.label.includes('remove') || u.label.includes('hero photo')).map((u) => [u.id, u.fields]),
+)
+
+export function applyCorrections<T extends { id: string; sections?: Record<string, string> }>(page: T): T {
+  const fix = CLIENT_CORRECTIONS[page.id]
+  if (!fix) return page
+  const { sections, ...rest } = fix
+  return { ...page, ...rest, sections: { ...(page.sections ?? {}), ...(sections ?? {}) } }
+}
 
 export interface UpdateResult {
   id: string
