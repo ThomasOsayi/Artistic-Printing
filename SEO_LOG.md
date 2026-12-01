@@ -273,3 +273,5 @@ Next Thursday (2026-12-03): set A.
 
 **Mention action suggested:** claim the free chamberofcommerce.com listing for Artistic Printing (Bing showed chamberofcommerce.com for the Pico Blvd query on 2026-11-26): search the business at https://www.chamberofcommerce.com, claim it, and make name, 5878 W Pico Blvd address, phone, hours and website match Google.
 
+
+**Deploy:** commit 62d2af9 deployed; all 4 new guides return 200, show lastmod 2026-12-01 in sitemap.xml (27 guides) and are listed in llms.txt. Indexing requests left to the daily indexing task.
