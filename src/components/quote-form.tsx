@@ -1,41 +1,44 @@
 "use client"
 
-import { useState, FormEvent } from 'react'
-import { Button } from '@/components/ui/button'
-import { Input } from '@/components/ui/input'
-import { Textarea } from '@/components/ui/textarea'
+import { useId, useState, type FormEvent } from 'react'
 import { collection, addDoc, serverTimestamp } from 'firebase/firestore'
 import { db } from '@/lib/firebase'
+import { CONTACT, QUOTE_OPTIONS } from '@/lib/site-content'
 
 interface QuoteFormProps {
-  variant?: 'light' | 'dark'
-  className?: string
+  /** Pre-selects the "Printing" field, e.g. on a service page. */
+  defaultService?: string
 }
 
-export function QuoteForm({ variant = 'light', className = '' }: QuoteFormProps) {
-  const [isSubmitting, setIsSubmitting] = useState(false)
-  const [submitMessage, setSubmitMessage] = useState('')
-
-  const inputClasses =
-    variant === 'dark'
-      ? 'bg-slate-900 border-slate-700 text-white placeholder:text-slate-500'
-      : 'bg-white border-slate-200'
+/**
+ * Quote request styled as a three-part carbonless job ticket.
+ * Writes to Firestore `quotes` and fires the Resend notification.
+ * (Fixes the old bug where `company` was always sent as an empty string.)
+ */
+export function QuoteForm({ defaultService }: QuoteFormProps) {
+  const uid = useId()
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    setIsSubmitting(true)
-    setSubmitMessage('')
-
+    setStatus('sending')
     const form = e.currentTarget
-    const formData = new FormData(form)
+    const fd = new FormData(form)
+    const fullName = String(fd.get('name') || '').trim()
+    const [firstName, ...rest] = fullName.split(/\s+/)
+    const service = String(fd.get('service') || '')
+    const quantity = String(fd.get('quantity') || '')
+    const details = String(fd.get('details') || '')
 
     const quoteData = {
-      firstName: formData.get('firstName') as string,
-      lastName: formData.get('lastName') as string,
-      email: formData.get('email') as string,
-      phone: formData.get('phone') as string,
-      company: '',
-      message: formData.get('projectDetails') as string,
+      firstName: firstName || fullName,
+      lastName: rest.join(' '),
+      email: String(fd.get('email') || ''),
+      phone: String(fd.get('phone') || ''),
+      company: String(fd.get('company') || ''),
+      service,
+      quantity,
+      message: details,
       status: 'new',
     }
 
@@ -45,76 +48,65 @@ export function QuoteForm({ variant = 'light', className = '' }: QuoteFormProps)
         createdAt: serverTimestamp(),
         updatedAt: serverTimestamp(),
       })
-
-      // Send email notification (fire-and-forget — don't block the success message)
       fetch('/api/send-quote-notification', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(quoteData),
       }).catch((err) => console.error('Email notification failed:', err))
-
-      setSubmitMessage("Thank you! We'll get back to you within 24 hours.")
+      setStatus('sent')
       form.reset()
     } catch {
-      setSubmitMessage('Something went wrong. Please call us at (323) 939-8911.')
-    } finally {
-      setIsSubmitting(false)
+      setStatus('error')
     }
   }
 
+  const id = (n: string) => `${uid}-${n}`
+
   return (
-    <form className={`space-y-4 ${className}`} onSubmit={handleSubmit}>
-      {/* FIXED: grid-cols-1 on mobile, 2 cols on sm+ */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <Input
-          name="firstName"
-          placeholder="First Name"
-          className={inputClasses}
-          required
-        />
-        <Input
-          name="lastName"
-          placeholder="Last Name"
-          className={inputClasses}
-          required
-        />
-      </div>
-      <Input
-        name="email"
-        type="email"
-        placeholder="Email"
-        className={inputClasses}
-        required
-      />
-      <Input
-        name="phone"
-        type="tel"
-        placeholder="Phone"
-        className={inputClasses}
-        required
-      />
-      <Textarea
-        name="projectDetails"
-        placeholder="Tell us about your project..."
-        className={`${inputClasses} min-h-[100px]`}
-        required
-      />
-      {submitMessage && (
-        <div className={`p-3 rounded-md text-sm ${
-          submitMessage.includes('Thank you')
-            ? variant === 'dark'
-              ? 'bg-green-900/30 text-green-300'
-              : 'bg-green-50 text-green-700'
-            : variant === 'dark'
-              ? 'bg-red-900/30 text-red-300'
-              : 'bg-red-50 text-red-700'
-        }`}>
-          {submitMessage}
+    <div className="ap-ncr">
+      <form onSubmit={handleSubmit} style={{ background: 'var(--ap-paper)', border: '2px solid var(--ap-k)' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: 12, padding: 14, borderBottom: '2px dashed var(--ap-k)' }}>
+          <span className="ap-lab">Quote request / Job ticket</span>
+          <span className="ap-lab" style={{ fontWeight: 500 }}>Copy 1 of 3 / White: Artistic</span>
         </div>
-      )}
-      <Button type="submit" disabled={isSubmitting} className="w-full bg-cyan-500 hover:bg-cyan-600 text-white">
-        {isSubmitting ? 'Submitting...' : 'Submit Request'}
-      </Button>
-    </form>
+        <div className="ap-g-form">
+          <div className="ap-box"><label htmlFor={id('name')}>Name</label><input id={id('name')} name="name" type="text" autoComplete="name" required /></div>
+          <div className="ap-box"><label htmlFor={id('co')}>Company</label><input id={id('co')} name="company" type="text" autoComplete="organization" /></div>
+          <div className="ap-box"><label htmlFor={id('email')}>Email</label><input id={id('email')} name="email" type="email" autoComplete="email" required /></div>
+          <div className="ap-box"><label htmlFor={id('phone')}>Phone</label><input id={id('phone')} name="phone" type="tel" autoComplete="tel" required /></div>
+          <div className="ap-box">
+            <label htmlFor={id('what')}>Printing</label>
+            <select id={id('what')} name="service" defaultValue={defaultService || QUOTE_OPTIONS[0]}>
+              {QUOTE_OPTIONS.map((o) => <option key={o}>{o}</option>)}
+            </select>
+          </div>
+          <div className="ap-box"><label htmlFor={id('qty')}>Quantity</label><input id={id('qty')} name="quantity" type="text" placeholder="500" /></div>
+          <div className="ap-box" style={{ gridColumn: '1 / -1' }}>
+            <label htmlFor={id('msg')}>Details</label>
+            <textarea id={id('msg')} name="details" rows={4} placeholder="Size, paper, parts, deadline" required />
+          </div>
+        </div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 16, padding: '20px 14px 14px' }}>
+          <p style={{ margin: 0, fontWeight: 500, maxWidth: 360 }}>
+            Have a file? Email it to <a className="ap-link" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+          </p>
+          <button type="submit" className="ap-btn ap-btn-k" disabled={status === 'sending'}>
+            {status === 'sending' ? 'Sending...' : 'Send for a quote'}
+          </button>
+        </div>
+        <div aria-live="polite">
+          {status === 'sent' && (
+            <p style={{ margin: 0, padding: '14px', borderTop: '2px solid var(--ap-k)', background: 'var(--ap-y)', fontWeight: 600 }}>
+              Got it. We will reply within one business day.
+            </p>
+          )}
+          {status === 'error' && (
+            <p style={{ margin: 0, padding: '14px', borderTop: '2px solid var(--ap-k)', background: 'var(--ap-pink)', fontWeight: 600 }}>
+              Something went wrong. Please call us at {CONTACT.phone}.
+            </p>
+          )}
+        </div>
+      </form>
+    </div>
   )
 }

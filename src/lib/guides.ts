@@ -20,7 +20,7 @@ export const guides: Guide[] = [
   {
     slug: "pantone-vs-cmyk-spot-color-vs-process-printing",
     title: "Pantone vs CMYK: when do you need a spot color, and when is four-color process enough?",
-    description: "How Pantone (PMS) spot colors and CMYK four-color process compare on color accuracy, range, consistency and the jobs each suits, with a clear pick for brochures, business cards, letterhead, forms and packaging.",
+    description: "How Pantone (PMS) spot colors and CMYK four-color process compare on color accuracy, range, consistency and the jobs each suits, with a clear pick for brochures, business cards, letterhead and forms.",
     date: '2026-11-28',
     keywords: ["pantone vs cmyk", "spot color vs process color", "PMS color matching printing", "brand color printing", "Pantone printing Los Angeles"],
     shortAnswer: "Use CMYK (four-color process) for anything with photos, gradients or many colors, which covers most brochures, flyers and catalogs. Use a Pantone (PMS) spot color when one or two brand colors must match exactly on every job, when the color is outside the CMYK range, such as metallics, fluorescents and many bright oranges, greens and blues, or when a one- or two-color job like letterhead, envelopes or carbonless forms is printed offset.",
@@ -54,7 +54,7 @@ CMYK is the right choice for nearly every full-color job: anything with photogra
 Set up files in CMYK, not RGB, with images at 300 DPI. Bright screen colors such as RGB greens and electric blues will look duller once converted, so judge color on your proof rather than your monitor.
 ## When do you need a Pantone spot color?
 You need a Pantone spot color when a specific brand color must look the same on every piece and every reorder, or when the color simply cannot be built from CMYK. Because the ink is mixed to a formula, a spot color prints solid and consistent from the first sheet to the last.
-- Best for: logos and brand colors, letterhead, envelopes, presentation folders, packaging, and one- or two-color forms
+- Best for: logos and brand colors, letterhead, envelopes, presentation folders, and one- or two-color forms
 - Color accuracy: the closest match to a brand standard, especially on offset presses
 - Typical use: 1-color and 2-color offset jobs, or 4-color process plus a fifth spot ink for the logo
 - Pros: exact, repeatable color; access to metallic inks such as PMS 877 silver and PMS 871 gold and to fluorescent inks in the PMS 801 to 807 range; crisp solids and fine text
@@ -76,7 +76,7 @@ Choose by what the piece contains and how strict your brand color is. A quick gu
 - Full-color business cards in a short run: CMYK on digital, with your brand color converted to its closest CMYK build
 - Letterhead, #10 envelopes and notepads in one or two brand colors: Pantone spot color on offset
 - NCR carbonless forms in one ink color: a single spot ink, often black or a dark blue
-- Packaging, folders or signage where the logo color is non-negotiable: 4-color process plus a Pantone spot color
+- Folders or signage where the logo color is non-negotiable: 4-color process plus a Pantone spot color
 - Gold or silver accents: a metallic Pantone ink, or foil stamping when you want real shine
 - Neon color for an event or promotion: a fluorescent Pantone ink
 If you only know your brand colors as hex or RGB values, send those. We convert them and show the closest Pantone and CMYK options on a proof before anything is printed.
@@ -634,8 +634,8 @@ Hotel restaurants, bars and pool areas need menus and table pieces that can chan
 - Bar and pool menus: synthetic or laminated, because they get wet
 - Table tents: specials, happy hour and events, about 4 x 6 inches folded
 - Wine lists and dessert cards: short runs on premium uncoated or cotton stock
-- Takeout packaging and stickers for grab-and-go items
-- Gift cards and gift certificates for the restaurant or spa
+- Stickers and labels for grab-and-go items
+- Gift certificates for the restaurant or spa
 Print items with prices in smaller quantities so a price change does not leave you with boxes of outdated menus. Permanent pieces, such as the menu cover or the table tent design, can be printed in larger runs.
 ## What do hotel meetings and events need printed?
 Meetings, weddings and conferences need signage that guides guests and print that carries the event brand. Most of it is printed per event, so fast, accurate reprints matter more than large runs.
@@ -742,7 +742,7 @@ Send your PDF with the finished size and any fold or finishing notes, and review
     keywords: ["padded vs booked carbonless forms", "carbonless form books", "snap-set forms", "NCR form pads", "carbonless forms Los Angeles"],
     shortAnswer: "Order booked forms when a copy must stay behind as a permanent record, such as field receipts or delivery tickets. Order padded forms for counter or desk use where every copy of the set leaves the pad. Order snap-sets when one person fills out the form and the copies are split between departments right away.",
     related: [
-      { href: "/guides/ncr-carbonless-forms-how-many-parts", label: "Guide: 2, 3 or 4 part carbonless forms" },
+      { href: "/carbonless-forms-printing-los-angeles", label: "Carbonless form printing in Los Angeles" },
       { href: "/automotive-printing-los-angeles", label: "Automotive printing in Los Angeles" },
       { href: "/healthcare-printing-los-angeles", label: "Healthcare printing in Los Angeles" },
       { href: "/contact", label: "Request a quote" },
@@ -987,7 +987,7 @@ Digital printing is the better choice when the quantity is small, the deadline i
 Digital is also the practical way to print a few versions of the same piece, such as flyers for several locations, without paying for separate plates.
 ## When is offset printing the better choice?
 Offset printing is the better choice for long runs, exact brand colors and jobs where paper choice is part of the design.
-- Best for: large brochure and catalog runs, letterhead and envelopes with a Pantone logo, forms printed by the thousand, packaging
+- Best for: large brochure and catalog runs, letterhead and envelopes with a Pantone logo, forms printed by the thousand
 - Typical quantities: from about a thousand pieces upward, though the crossover point depends on size, colors and paper
 - Color: CMYK plus true Pantone spot color inks, and coatings such as aqueous or varnish
 - Pros: lowest cost per piece at volume, exact spot color matching, consistent large solid areas, wide range of papers, including uncoated and textured stocks
@@ -1061,7 +1061,7 @@ Set up the file at the exact finished size, add 0.125 inch bleed on every edge w
     shortAnswer: "Most dealerships need window addendum stickers, deal jackets and sales forms for the sales floor and F&I office, multi-part repair orders, key tags, mirror hangers and paper floor mats for the service drive, and brochures, mailers and banners for marketing. Keep a reorder list by department so nothing runs out on a busy weekend.",
     related: [
       { href: "/automotive-printing-los-angeles", label: "Automotive and dealership printing" },
-      { href: "/guides/ncr-carbonless-forms-how-many-parts", label: "Guide: 2, 3 or 4 part carbonless forms" },
+      { href: "/carbonless-forms-printing-los-angeles", label: "Carbonless form printing in Los Angeles" },
       { href: "/guides/statement-printing-and-mailing-how-it-works", label: "Guide: statement printing and mailing" },
       { href: "/contact", label: "Request a quote" },
     ],
@@ -1316,7 +1316,7 @@ A standard US business card is 3.5 x 2 inches. Set up your file at 3.75 x 2.25 i
     shortAnswer: "Most dental offices print a new patient registration form, medical and dental history forms, a HIPAA notice of privacy practices acknowledgment, a financial policy, procedure consent forms and lab prescriptions, plus appointment cards and recall postcards. Clipboard forms usually print on 8.5 x 11 inch paper, and lab prescriptions work best as 2-part or 3-part carbonless sets.",
     related: [
       { href: "/healthcare-printing-los-angeles", label: "Healthcare and dental printing" },
-      { href: "/guides/ncr-carbonless-forms-how-many-parts", label: "Choosing 2, 3 or 4-part carbonless forms" },
+      { href: "/carbonless-forms-printing-los-angeles", label: "Carbonless form printing in Los Angeles" },
       { href: "/guides/hipaa-print-vendor-business-associate-agreement", label: "Guide: HIPAA and your print vendor" },
       { href: "/contact", label: "Request a quote" },
     ],

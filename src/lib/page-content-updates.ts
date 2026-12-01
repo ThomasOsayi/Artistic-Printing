@@ -1,6 +1,9 @@
 import { doc, getDoc, updateDoc, serverTimestamp } from 'firebase/firestore'
 import { db } from './firebase'
 import type { PageContent } from './admin-data'
+import { SEED_PAGES } from './page-content-seed'
+import { SERVICE_SEED_PAGES } from './service-content-seed'
+
 
 /**
  * Explicit, one-off content updates for docs that ALREADY EXIST in Firestore.
@@ -20,6 +23,16 @@ import type { PageContent } from './admin-data'
 
 // Any subset of PageContent fields, keyed by doc ID.
 type FieldUpdates = Partial<Omit<PageContent, 'id'>>
+
+// Pull corrected fields straight from the seed files so the live docs and the
+// seeds cannot drift apart.
+function fromSeed(id: string, keys: (keyof PageContent)[]): FieldUpdates {
+  const page = [...SEED_PAGES, ...SERVICE_SEED_PAGES].find((p) => p.id === id)
+  if (!page) throw new Error(`No seed page with id ${id}`)
+  const out: Record<string, unknown> = {}
+  for (const k of keys) out[k] = page[k as keyof typeof page]
+  return out as FieldUpdates
+}
 
 export interface ContentUpdate {
   id: string
@@ -82,6 +95,40 @@ export const CONTENT_UPDATES: ContentUpdate[] = [
       metaDescription:
         'Medical and healthcare printing in LA: patient intake and NCR forms, consents, prescription pads, signage and bilingual materials. HIPAA-aware, BAA available.',
     },
+  },
+  // ─── Batch: client-requested removals (Dec 2026) ─────────────────────
+  // Artistic never produced custom packaging (bags, napkins, coasters, food
+  // packaging, gift card holders) or vehicle wraps. Emails from
+  // design@artisticprinting.com, Apr 30 and May 5 2026.
+  {
+    id: 'industry-hospitality-printing-los-angeles',
+    label: 'Hospitality (remove packaging, napkins, coasters)',
+    fields: {
+      ...fromSeed('industry-hospitality-printing-los-angeles', ['metaDescription', 'h1', 'heroSubtitle', 'complianceCards', 'printItems', 'faqs']),
+    },
+  },
+  {
+    id: 'industry-automotive-printing-los-angeles',
+    label: 'Automotive (remove vehicle wraps)',
+    fields: {
+      ...fromSeed('industry-automotive-printing-los-angeles', ['metaDescription', 'heroSubtitle', 'printItems', 'faqs']),
+      // Hero was a London Underground sign; use a dealership showroom.
+      sections: { heroImage: '/images/automotive.jpg' },
+    },
+  },
+  {
+    id: 'service-large-format-printing-los-angeles',
+    label: 'Large format (remove vehicle wraps, add wallpapers)',
+    fields: {
+      ...fromSeed('service-large-format-printing-los-angeles', ['metaDescription', 'heroSubtitle', 'complianceCards', 'specRows', 'printItems', 'faqs']),
+      // Hero was a circuit-board stock photo; use the wide format printer shot.
+      sections: { heroImage: '/images/banner.jpg' },
+    },
+  },
+  {
+    id: 'service-business-card-printing-los-angeles',
+    label: 'Business cards (hero photo shows actual cards)',
+    fields: { sections: { heroImage: '/images/business-cards.jpg' } },
   },
 ]
 

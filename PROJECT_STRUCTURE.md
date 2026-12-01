@@ -437,3 +437,23 @@ npm run lint     # Run ESLint
 - **Hours:** Mon–Fri 8am–6pm, Sat 9am–2pm
 - **Founded:** Documented as **1995** in root layout `FOUNDING_YEAR` (homepage, footer, schema, About layout). About page body and some industry seed strings still say **2010** — treat as unresolved until confirmed.
 - **Focus industries:** Healthcare, Hospitality, Education, Automotive (+ Finance, Media, Retail on portfolio)
+
+---
+
+## Redesign: "Process Color" (Dec 2026)
+
+- Design tokens and classes: `src/app/globals.css` (section "ARTISTIC PRINTING DESIGN SYSTEM", `ap-` prefix). Fonts: Big Shoulders (display) + Archivo (body) via `next/font` in `src/app/layout.tsx`.
+- All public copy: `src/lib/site-content.ts`. Shared sections: `src/components/site/blocks.tsx`.
+- SEO pages (`[slug]`, industry + service) render with `src/components/seo-page.tsx`. Same Firestore field contract as before.
+- New static page: `/carbonless-forms-printing-los-angeles` (Phase 3 priority), in the sitemap and llms.txt.
+- New logo (from design@artisticprinting.com, Nov 19 2026): `public/logo-badge.png`, `public/logo-full.png`. `logo-header.png` now holds the new badge so old links keep working. Favicons regenerated.
+- Removed at the client's request (emails Apr 30 and May 5 2026): custom packaging (bags, napkins, coasters, food packaging, gift card holders) and vehicle wraps. `seo-page.tsx` also filters these from Firestore content at render time as a safety net.
+- After deploy: sign in and run `/admin/content-update` once to push the corrected hospitality, automotive, large format and business card docs to Firestore.
+- `/admin/site-images` no longer drives public images; photos live in `public/images/` (stock stand-ins until real shop photos arrive).
+
+### Mock data still on the site (all in [brackets])
+- Google rating and review count (proof line)
+- Home case study: client, numbers, quote
+- Business account features: confirm which are offered
+- Team roles on /about, and the account-team photo on the home page
+- Carbonless page: turnaround and minimum order
