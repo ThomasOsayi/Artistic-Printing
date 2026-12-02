@@ -453,7 +453,7 @@ npm run lint     # Run ESLint
 
 ### Mock data still on the site (all in [brackets])
 - Google rating and review count (proof line)
-- Home case study: client, numbers, quote
+- Home case study: removed from the page until a real job is written up (data stub in site-content.ts)
 - Business account features: confirm which are offered
 - Team roles on /about, and the account-team photo on the home page
 - Carbonless page: turnaround and minimum order

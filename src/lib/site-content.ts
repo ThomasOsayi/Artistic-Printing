@@ -40,6 +40,8 @@ export const PROOF_LINE = [
   'Most jobs 24 to 48 hrs',
 ]
 
+// Not shown on the site yet. Fill in from a real job (with the client's OK),
+// then add the case study section back to the home page.
 export const CASE_STUDY = {
   heading: '[Clinic name] swapped photocopies for numbered NCR sets.',
   body: "[Two sentences on the problem, what Artistic printed, and what changed for the front desk. Written from a real job, with the client's OK.]",

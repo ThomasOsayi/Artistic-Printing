@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import {
-  ACCOUNT_FEATURES, CASE_STUDY, CONTACT, INDUSTRIES, PROOF_LINE, SERVICES,
+  ACCOUNT_FEATURES, CONTACT, INDUSTRIES, PROOF_LINE, SERVICES,
 } from '@/lib/site-content'
 import {
   ClientsList, DeliveryArea, GuidesStrip, ProofLine, QuoteSection, SectionHead, WorkGrid,
@@ -51,29 +51,6 @@ export default function HomePage() {
       </section>
 
       <ProofLine items={PROOF_LINE} />
-
-      {/* ─── CASE STUDY (proof first) ─── */}
-      <section style={{ padding: '100px 0', borderBottom: '2px solid var(--ap-k)' }}>
-        <div className="ap-wrap ap-g-split" style={{ alignItems: 'center' }}>
-          <div>
-            <p className="ap-lab" style={{ margin: '0 0 22px' }}><span className="ap-tag" style={{ background: 'var(--ap-c)' }}>Case study</span></p>
-            <h2 className="ap-d" style={{ margin: '0 0 24px', fontSize: 'clamp(48px, 5.4vw, 88px)' }}>{CASE_STUDY.heading}</h2>
-            <p style={{ margin: '0 0 28px', maxWidth: 560, fontWeight: 500 }}>{CASE_STUDY.body}</p>
-          </div>
-          <div className="ap-grid ap-cols-2">
-            {CASE_STUDY.stats.map((s) => (
-              <div key={s.label} style={{ padding: 28 }}>
-                <p className="ap-d" style={{ margin: 0, fontSize: 'clamp(56px, 6vw, 88px)' }}>{s.value}</p>
-                <p className="ap-lab" style={{ margin: '10px 0 0', fontWeight: 600 }}>{s.label}</p>
-              </div>
-            ))}
-            <blockquote style={{ gridColumn: '1 / -1', margin: 0, padding: 28, background: 'var(--ap-k)', color: 'var(--ap-paper)' }}>
-              <p style={{ margin: '0 0 14px', fontSize: 20, fontWeight: 500 }}>“{CASE_STUDY.quote}”</p>
-              <p className="ap-lab" style={{ margin: 0, fontWeight: 500, color: 'var(--ap-y)' }}>{CASE_STUDY.attribution}</p>
-            </blockquote>
-          </div>
-        </div>
-      </section>
 
       <WorkGrid intro="Real jobs, shot flat. Forms for clinics, menus for restaurants, signs for showrooms. Tap a piece to see the service." />
 
