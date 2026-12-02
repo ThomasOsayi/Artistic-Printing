@@ -163,7 +163,7 @@ For addressed mailings, send the list as a CSV or Excel file with separate colum
   {
     slug: "fsc-certified-vs-recycled-vs-standard-paper-printing",
     title: "FSC-certified vs recycled vs standard paper: what do eco-friendly print labels actually mean?",
-    description: "How FSC-certified, post-consumer recycled and standard printing papers compare on sourcing, look, feel, print quality and labeling rules, with a clear pick for menus, brochures, business cards, packaging and school and healthcare print.",
+    description: "How FSC-certified, post-consumer recycled and standard printing papers compare on sourcing, look, feel, print quality and labeling rules, with a clear pick for menus, brochures, business cards, stationery and school and healthcare print.",
     date: '2026-12-01',
     keywords: ["FSC certified paper printing", "recycled vs FSC paper", "post-consumer recycled paper printing", "eco-friendly printing Los Angeles", "FSC Mix vs FSC Recycled"],
     shortAnswer: "FSC-certified paper comes from forests and supply chains audited by the Forest Stewardship Council, while recycled paper is made partly or fully from used paper, measured as a percentage of post-consumer waste. Choose FSC-certified stock when you want verified responsible sourcing with the brightest, smoothest print surface, choose a high post-consumer recycled stock when reducing virgin fiber matters most, and remember that an FSC logo can only appear on the printed piece when the printer holds its own FSC chain-of-custody certification.",
@@ -177,9 +177,9 @@ For addressed mailings, send the list as a CSV or Excel file with separate colum
       { q: "What does post-consumer waste mean on a paper label?", a: "Post-consumer waste is fiber from paper that people already used and recycled, such as office paper and mail, as opposed to trimmings left over at the paper mill." },
       { q: "Does recycled paper print worse than new paper?", a: "Modern recycled stocks print well for most jobs, though high-recycled papers can be slightly less bright and less smooth, which shows mostly in large photos and solid color areas." },
       { q: "Can I put the FSC logo on my brochure?", a: "Only if the printer that produces it holds an FSC chain-of-custody certificate and the job uses eligible FSC paper, because each label carries that certificate's license code; otherwise you can describe the paper without the logo." },
-      { q: "Is eco-friendly paper available for menus and packaging?", a: "Yes, FSC-certified and post-consumer recycled stocks are available for menus, takeout packaging, brochures and most marketing pieces." },
+      { q: "Is eco-friendly paper available for menus?", a: "Yes, FSC-certified and post-consumer recycled stocks are available for menus, brochures, stationery and most marketing pieces." },
     ],
-    body: `More of our customers, from restaurants to schools and clinics, ask for eco-friendly paper, and the labels on paper can be confusing. We stock FSC-certified and post-consumer recycled paper options for menus, packaging, brochures and marketing materials. This is how we explain what the labels mean and how to choose.
+    body: `More of our customers, from restaurants to schools and clinics, ask for eco-friendly paper, and the labels on paper can be confusing. We stock FSC-certified and post-consumer recycled paper options for menus, brochures, stationery and marketing materials. This is how we explain what the labels mean and how to choose.
 ## What is the difference between FSC-certified, recycled and standard paper?
 The difference is where the fiber comes from and who verified it. FSC-certified paper is made from fiber tracked through a supply chain audited against Forest Stewardship Council standards. Recycled paper contains fiber from used paper, stated as a percentage. Standard paper is made from virgin fiber without a sourcing certification on the label.
 - FSC-certified: sourcing verified by independent audits from the forest through the paper mill and merchant
@@ -214,12 +214,11 @@ Our quick recommendation: FSC Mix coated stock for photo-heavy brochures, and a 
 ## Which paper should you choose for your print job?
 Choose by what your customers will notice and what you want to say about the piece. A quick guide by use case:
 - Brochures, catalogs and lookbooks with photos: FSC-certified coated stock, such as a 100 lb gloss or 80 lb matte text
-- Restaurant menus and takeout packaging: FSC-certified or post-consumer recycled stock; for menus that get handled all day, compare with synthetic paper
+- Restaurant menus and table tents: FSC-certified or post-consumer recycled stock; for menus that get handled all day, compare with synthetic paper
 - Letterhead, envelopes and notepads: 30 to 100 percent post-consumer uncoated stock
 - Business cards: an FSC-certified uncoated or cotton-look stock for a natural feel
 - School newsletters, handbooks and flyers: recycled text stock, which is easy to read and takes pen notes
 - Healthcare forms and handouts: recycled uncoated stock for anything patients write on
-- Packaging and retail boxes: FSC-certified paperboard, since packaging is often where customers look for the label
 If you are not sure, send us the piece you print today. We can suggest the closest FSC-certified or recycled match to the look and feel you already use.
 ## How do you make honest eco claims on printed materials?
 Make claims that are specific, accurate and limited to what you can document. Vague phrases such as eco-friendly or green paper are less useful to customers than a precise statement about the paper used.
@@ -228,7 +227,7 @@ Make claims that are specific, accurate and limited to what you can document. Va
 - Avoid overstating: recycled paper does not make the whole piece recyclable if it has heavy lamination or foil
 - Consider finishing: uncoated and aqueous-coated papers are generally easier to recycle than plastic laminated pieces
 - Keep records: save the paper name and certification details from your quote for future reorders
-The Federal Trade Commission Green Guides set out how environmental marketing claims should be qualified in the United States, and they are worth a quick read before printing claims on packaging or ads.`,
+The Federal Trade Commission Green Guides set out how environmental marketing claims should be qualified in the United States, and they are worth a quick read before printing claims on brochures, menus or ads.`,
   },
   {
     slug: "door-hanger-printing-size-paper-and-distribution",
@@ -304,7 +303,7 @@ Send a print-ready PDF with fonts embedded, and we will check the die line and b
   {
     slug: "pantone-vs-cmyk-spot-color-vs-process-printing",
     title: "Pantone vs CMYK: when do you need a spot color, and when is four-color process enough?",
-    description: "How Pantone (PMS) spot colors and CMYK four-color process compare on color accuracy, range, consistency and the jobs each suits, with a clear pick for brochures, business cards, letterhead, forms and packaging.",
+    description: "How Pantone (PMS) spot colors and CMYK four-color process compare on color accuracy, range, consistency and the jobs each suits, with a clear pick for brochures, business cards, letterhead and forms.",
     date: '2026-11-28',
     keywords: ["pantone vs cmyk", "spot color vs process color", "PMS color matching printing", "brand color printing", "Pantone printing Los Angeles"],
     shortAnswer: "Use CMYK (four-color process) for anything with photos, gradients or many colors, which covers most brochures, flyers and catalogs. Use a Pantone (PMS) spot color when one or two brand colors must match exactly on every job, when the color is outside the CMYK range, such as metallics, fluorescents and many bright oranges, greens and blues, or when a one- or two-color job like letterhead, envelopes or carbonless forms is printed offset.",
@@ -338,7 +337,7 @@ CMYK is the right choice for nearly every full-color job: anything with photogra
 Set up files in CMYK, not RGB, with images at 300 DPI. Bright screen colors such as RGB greens and electric blues will look duller once converted, so judge color on your proof rather than your monitor.
 ## When do you need a Pantone spot color?
 You need a Pantone spot color when a specific brand color must look the same on every piece and every reorder, or when the color simply cannot be built from CMYK. Because the ink is mixed to a formula, a spot color prints solid and consistent from the first sheet to the last.
-- Best for: logos and brand colors, letterhead, envelopes, presentation folders, packaging, and one- or two-color forms
+- Best for: logos and brand colors, letterhead, envelopes, presentation folders, and one- or two-color forms
 - Color accuracy: the closest match to a brand standard, especially on offset presses
 - Typical use: 1-color and 2-color offset jobs, or 4-color process plus a fifth spot ink for the logo
 - Pros: exact, repeatable color; access to metallic inks such as PMS 877 silver and PMS 871 gold and to fluorescent inks in the PMS 801 to 807 range; crisp solids and fine text
@@ -360,7 +359,7 @@ Choose by what the piece contains and how strict your brand color is. A quick gu
 - Full-color business cards in a short run: CMYK on digital, with your brand color converted to its closest CMYK build
 - Letterhead, #10 envelopes and notepads in one or two brand colors: Pantone spot color on offset
 - NCR carbonless forms in one ink color: a single spot ink, often black or a dark blue
-- Packaging, folders or signage where the logo color is non-negotiable: 4-color process plus a Pantone spot color
+- Folders or signage where the logo color is non-negotiable: 4-color process plus a Pantone spot color
 - Gold or silver accents: a metallic Pantone ink, or foil stamping when you want real shine
 - Neon color for an event or promotion: a fluorescent Pantone ink
 If you only know your brand colors as hex or RGB values, send those. We convert them and show the closest Pantone and CMYK options on a proof before anything is printed.
@@ -919,8 +918,8 @@ Hotel restaurants, bars and pool areas need menus and table pieces that can chan
 - Bar and pool menus: synthetic or laminated, because they get wet
 - Table tents: specials, happy hour and events, about 4 x 6 inches folded
 - Wine lists and dessert cards: short runs on premium uncoated or cotton stock
-- Takeout packaging and stickers for grab-and-go items
-- Gift cards and gift certificates for the restaurant or spa
+- Stickers and labels for grab-and-go items
+- Gift certificates for the restaurant or spa
 Print items with prices in smaller quantities so a price change does not leave you with boxes of outdated menus. Permanent pieces, such as the menu cover or the table tent design, can be printed in larger runs.
 ## What do hotel meetings and events need printed?
 Meetings, weddings and conferences need signage that guides guests and print that carries the event brand. Most of it is printed per event, so fast, accurate reprints matter more than large runs.
@@ -1027,7 +1026,7 @@ Send your PDF with the finished size and any fold or finishing notes, and review
     keywords: ["padded vs booked carbonless forms", "carbonless form books", "snap-set forms", "NCR form pads", "carbonless forms Los Angeles"],
     shortAnswer: "Order booked forms when a copy must stay behind as a permanent record, such as field receipts or delivery tickets. Order padded forms for counter or desk use where every copy of the set leaves the pad. Order snap-sets when one person fills out the form and the copies are split between departments right away.",
     related: [
-      { href: "/guides/ncr-carbonless-forms-how-many-parts", label: "Guide: 2, 3 or 4 part carbonless forms" },
+      { href: "/carbonless-forms-printing-los-angeles", label: "Carbonless form printing in Los Angeles" },
       { href: "/automotive-printing-los-angeles", label: "Automotive printing in Los Angeles" },
       { href: "/healthcare-printing-los-angeles", label: "Healthcare printing in Los Angeles" },
       { href: "/contact", label: "Request a quote" },
@@ -1272,7 +1271,7 @@ Digital printing is the better choice when the quantity is small, the deadline i
 Digital is also the practical way to print a few versions of the same piece, such as flyers for several locations, without paying for separate plates.
 ## When is offset printing the better choice?
 Offset printing is the better choice for long runs, exact brand colors and jobs where paper choice is part of the design.
-- Best for: large brochure and catalog runs, letterhead and envelopes with a Pantone logo, forms printed by the thousand, packaging
+- Best for: large brochure and catalog runs, letterhead and envelopes with a Pantone logo, forms printed by the thousand
 - Typical quantities: from about a thousand pieces upward, though the crossover point depends on size, colors and paper
 - Color: CMYK plus true Pantone spot color inks, and coatings such as aqueous or varnish
 - Pros: lowest cost per piece at volume, exact spot color matching, consistent large solid areas, wide range of papers, including uncoated and textured stocks
@@ -1346,7 +1345,7 @@ Set up the file at the exact finished size, add 0.125 inch bleed on every edge w
     shortAnswer: "Most dealerships need window addendum stickers, deal jackets and sales forms for the sales floor and F&I office, multi-part repair orders, key tags, mirror hangers and paper floor mats for the service drive, and brochures, mailers and banners for marketing. Keep a reorder list by department so nothing runs out on a busy weekend.",
     related: [
       { href: "/automotive-printing-los-angeles", label: "Automotive and dealership printing" },
-      { href: "/guides/ncr-carbonless-forms-how-many-parts", label: "Guide: 2, 3 or 4 part carbonless forms" },
+      { href: "/carbonless-forms-printing-los-angeles", label: "Carbonless form printing in Los Angeles" },
       { href: "/guides/statement-printing-and-mailing-how-it-works", label: "Guide: statement printing and mailing" },
       { href: "/contact", label: "Request a quote" },
     ],
@@ -1601,7 +1600,7 @@ A standard US business card is 3.5 x 2 inches. Set up your file at 3.75 x 2.25 i
     shortAnswer: "Most dental offices print a new patient registration form, medical and dental history forms, a HIPAA notice of privacy practices acknowledgment, a financial policy, procedure consent forms and lab prescriptions, plus appointment cards and recall postcards. Clipboard forms usually print on 8.5 x 11 inch paper, and lab prescriptions work best as 2-part or 3-part carbonless sets.",
     related: [
       { href: "/healthcare-printing-los-angeles", label: "Healthcare and dental printing" },
-      { href: "/guides/ncr-carbonless-forms-how-many-parts", label: "Choosing 2, 3 or 4-part carbonless forms" },
+      { href: "/carbonless-forms-printing-los-angeles", label: "Carbonless form printing in Los Angeles" },
       { href: "/guides/hipaa-print-vendor-business-associate-agreement", label: "Guide: HIPAA and your print vendor" },
       { href: "/contact", label: "Request a quote" },
     ],

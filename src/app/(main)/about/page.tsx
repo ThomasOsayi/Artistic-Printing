@@ -1,432 +1,104 @@
-'use client'
-
-import { useEffect, useState } from 'react'
 import Link from 'next/link'
-import { Button } from '@/components/ui/button'
-import { Badge } from '@/components/ui/badge'
-import { useSiteImages } from '@/hooks/use-site-images'
-import { useScrollReveal } from '@/hooks/use-scroll-reveal'
-import {
-  ArrowRight,
-  Phone,
-  Award,
-  Clock,
-  Users,
-  Calendar,
-  Printer,
-  Shield,
-  DollarSign,
-  MapPin,
-  Mail,
-} from 'lucide-react'
+import Image from 'next/image'
+import { Breadcrumb, ClientsList, DeliveryArea, QuoteSection } from '@/components/site/blocks'
+import { CONTACT } from '@/lib/site-content'
 
-const stats = [
-  { value: '15+', label: 'Years in Business', icon: Calendar },
-  { value: '24-48hr', label: 'Turnaround', icon: Users },
-  { value: '10M+', label: 'Prints Delivered', icon: Printer },
-  { value: '100%', label: 'Satisfaction Rate', icon: Award },
+// Metadata lives in ./layout.tsx.
+// Removed from the old page: the 2010 founding date and timeline (conflicted
+// with 1995), and unverified stats (10M+ prints, 500+ businesses, 5,000 sq ft).
+// The timeline returns once Estevan sends real milestone dates.
+// MOCK: team roles carried over from the old page, marked [confirm].
+
+const TEAM = [
+  { name: 'Estevan', role: '[Confirm role]' },
+  { name: 'Kassa', role: 'Business development [confirm]' },
+  { name: 'Marcel', role: 'Marketing [confirm]' },
+  { name: 'João Serro', role: 'Graphic & web design consultant [confirm]' },
 ]
 
-const avatarColors = [
-  'from-cyan-500 to-blue-600',
-  'from-purple-500 to-pink-600',
-  'from-amber-500 to-orange-600',
-  'from-teal-500 to-emerald-600',
+const VALUES = [
+  { title: 'Checked before it leaves', body: 'Every job is inspected on the shop floor before it is packed. If it is not right, it does not go out.' },
+  { title: 'On the date we said', body: 'We give you a real date and keep it. Free pickup and delivery anywhere in Los Angeles.' },
+  { title: 'Fair, clear pricing', body: 'Competitive rates with no hidden fees. A transparent quote every time.' },
 ]
-
-function getInitials(name: string) {
-  return name.split(' ').map(w => w[0]).join('').toUpperCase()
-}
-
-const team = [
-  {
-    name: 'Kassa',
-    role: 'Business Developer & Founder',
-    bio: 'Founded Artistic Printing in 2010 with a vision to bring quality printing to LA businesses.',
-  },
-  {
-    name: 'Marcel',
-    role: 'Marketing Manager',
-    bio: 'Builds relationships with clients and ensures their needs are always met.',
-  },
-  {
-    name: 'Estevan',
-    role: 'Lead Designer',
-    bio: 'Transforms ideas into stunning print-ready designs with 10+ years of experience.',
-  },
-  {
-    name: 'João Serro',
-    role: 'Consultant, Graphic & Web Design',
-    bio: 'Provides expert guidance on branding and digital integration for print projects.',
-  },
-]
-
-const values = [
-  {
-    icon: Shield,
-    title: 'Quality First',
-    description: 'Every print job is inspected before it leaves our facility. We never compromise on quality.',
-    color: 'from-cyan-500 to-blue-600',
-  },
-  {
-    icon: Clock,
-    title: 'On-Time Delivery',
-    description: 'We meet deadlines. Period. Free pickup and delivery anywhere in Los Angeles.',
-    color: 'from-purple-500 to-pink-600',
-  },
-  {
-    icon: DollarSign,
-    title: 'Fair Pricing',
-    description: 'Competitive rates with no hidden fees or surprises. Transparent quotes every time.',
-    color: 'from-amber-500 to-orange-600',
-  },
-]
-
-const timeline = [
-  { year: '2010', title: 'Founded', desc: 'Started as a small shop on Pico Boulevard' },
-  { year: '2013', title: 'Expansion', desc: 'Added large format printing capabilities' },
-  { year: '2016', title: 'Healthcare Focus', desc: 'Became preferred vendor for major hospitals' },
-  { year: '2020', title: 'Digital Upgrade', desc: 'Invested in state-of-the-art digital presses' },
-  { year: '2026', title: 'Today', desc: 'Serving 500+ businesses across Los Angeles' },
-]
-
-const facilityImages = [
-  { label: 'Digital Press Room' },
-  { label: 'Offset Printing' },
-  { label: 'Design Studio' },
-  { label: 'Finishing Area' },
-]
-
-const facilityKeys = ['about-facility-digital', 'about-facility-offset', 'about-facility-design', 'about-facility-finishing']
 
 export default function AboutPage() {
-  const { getImageUrl } = useSiteImages('about')
-  const [heroMounted, setHeroMounted] = useState(false)
-  const storyRef = useScrollReveal()
-  const timelineRef = useScrollReveal()
-  const teamRef = useScrollReveal()
-  const facilityRef = useScrollReveal()
-  const valuesRef = useScrollReveal()
-  const ctaRef = useScrollReveal()
-
-  useEffect(() => {
-    const t = setTimeout(() => setHeroMounted(true), 100)
-    return () => clearTimeout(t)
-  }, [])
-
   return (
-    <div>
-      {/* ═══════════ HERO SECTION ═══════════ */}
-      <section className="relative py-24 bg-slate-900 text-white overflow-hidden">
-        <div className="absolute inset-0">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={getImageUrl('about-hero-bg') || 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80'}
-            alt=""
-            className={`w-full h-full object-cover transition-all duration-[2s] ease-out ${heroMounted ? 'opacity-30 scale-100' : 'opacity-0 scale-105'}`}
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/95 to-slate-900/80" />
-        </div>
-
-        <div className="absolute top-0 right-1/4 w-[400px] h-[400px] bg-cyan-500/20 rounded-full blur-[100px] animate-float-slow" />
-        <div className="absolute bottom-0 left-1/4 w-[300px] h-[300px] bg-purple-500/15 rounded-full blur-[80px] animate-float-slower" />
-
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-          <div className="max-w-3xl">
-            <Badge
-              className={`bg-cyan-500/20 text-cyan-400 border-cyan-500/30 mb-6 transition-all duration-700 ${heroMounted ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}
-              style={{ transitionDelay: '0.2s' }}
-            >
-              Family-Owned Since 2010
-            </Badge>
-            <h1
-              className={`text-4xl sm:text-5xl lg:text-6xl font-bold mb-6 leading-tight transition-all duration-700 ${heroMounted ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}
-              style={{ transitionDelay: '0.35s' }}
-            >
-              About{' '}
-              <span className="bg-gradient-to-r from-cyan-400 to-teal-400 bg-clip-text text-transparent">
-                Us
-              </span>
-            </h1>
-            <p
-              className={`text-xl text-slate-300 leading-relaxed max-w-2xl transition-all duration-700 ${heroMounted ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}`}
-              style={{ transitionDelay: '0.5s' }}
-            >
-              Family-owned and operated since 2010, serving Los Angeles businesses with
-              pride, precision, and a personal touch that big print shops can&apos;t match.
+    <main className="ap">
+      <section style={{ background: 'var(--ap-pink)', borderBottom: '2px solid var(--ap-k)' }}>
+        <div className="ap-g-hero">
+          <div className="ap-wrap" style={{ width: '100%', maxWidth: 'none', margin: 0, paddingTop: 48, paddingBottom: 64, display: 'flex', flexDirection: 'column', gap: 40 }}>
+            <Breadcrumb crumbs={[{ label: 'Home', href: '/' }, { label: 'About' }]} />
+            <h1 className="ap-d" style={{ margin: 0, fontSize: 'clamp(60px, 9vw, 152px)' }}>A family print shop on Pico <span className="ap-tape">since 1995.</span></h1>
+            <p style={{ margin: 0, maxWidth: 560, fontSize: 19, fontWeight: 500 }}>
+              Family owned and operated, printing for Los Angeles businesses with a personal touch that big print chains cannot match.
             </p>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
+              <Link href="/portfolio" className="ap-btn ap-btn-k">See the work</Link>
+              <Link href="#quote" className="ap-btn ap-btn-o">Get a quote</Link>
+            </div>
+          </div>
+          <div className="ap-hero-img" style={{ borderLeft: '2px solid var(--ap-k)', minHeight: 620, position: 'relative', overflow: 'hidden' }}>
+            <Image src="/images/press.jpg" alt="Press operator at work in a print shop" fill priority sizes="(max-width: 980px) 100vw, 42vw" className="ap-photo" style={{ objectPosition: '60% 50%' }} />
           </div>
         </div>
       </section>
 
-      {/* ═══════════ OUR STORY + STATS ═══════════ */}
-      <section className="py-20 bg-white" ref={storyRef}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <Badge data-reveal className="bg-cyan-100 text-cyan-700 mb-4">Our Story</Badge>
-              <h2 data-reveal="delay-1" className="text-3xl sm:text-4xl font-bold text-slate-900 mb-6">
-                From Small Shop to{' '}
-                <span className="text-cyan-600">LA&apos;s Trusted Partner</span>
-              </h2>
-
-              <div data-reveal="delay-2" className="space-y-4 text-slate-600 leading-relaxed">
-                <p>
-                  Artistic Printing Company was founded in 2010 with a simple mission:
-                  provide Los Angeles businesses with exceptional printing services and
-                  unmatched customer care.
-                </p>
-                <p>
-                  What started as a small shop on Pico Boulevard has grown into a
-                  full-service commercial printing center, serving over 500 businesses
-                  including major healthcare systems, automotive dealerships, restaurants,
-                  and educational institutions.
-                </p>
-                <p>
-                  Today, we combine state-of-the-art digital and offset printing technology
-                  with old-fashioned attention to detail. Every job gets the same care,
-                  whether it&apos;s 100 business cards or 100,000 hospital forms.
-                </p>
-              </div>
-
-              <div data-reveal="delay-3" className="flex flex-wrap items-center gap-4 mt-8">
-                <Button asChild className="bg-cyan-600 hover:bg-cyan-700 text-white transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/25 hover:-translate-y-0.5">
-                  <Link href="/portfolio">
-                    See Our Work <ArrowRight className="w-4 h-4 ml-2" />
-                  </Link>
-                </Button>
-                <Button asChild variant="outline" className="border-slate-300 transition-all duration-300 hover:-translate-y-0.5">
-                  <Link href="/contact">Contact Us</Link>
-                </Button>
-              </div>
-            </div>
-
-            <div className="grid grid-cols-2 gap-4 stagger-children">
-              {stats.map((stat, i) => {
-                const Icon = stat.icon
-                return (
-                  <div
-                    key={i}
-                    data-reveal="scale"
-                    className="bg-gradient-to-br from-slate-50 to-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg hover:border-cyan-200 transition-all duration-300 hover:-translate-y-1"
-                  >
-                    <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-cyan-500 to-cyan-600 flex items-center justify-center mb-4 shadow-lg shadow-cyan-500/20">
-                      <Icon className="w-6 h-6 text-white" />
-                    </div>
-                    <div className="text-3xl sm:text-4xl font-bold text-cyan-600 mb-1">{stat.value}</div>
-                    <div className="text-slate-500 text-sm">{stat.label}</div>
-                  </div>
-                )
-              })}
-            </div>
+      {/* STORY */}
+      <section style={{ padding: '110px 0 120px', borderBottom: '2px solid var(--ap-k)' }}>
+        <div className="ap-wrap ap-g-svc">
+          <div>
+            <p className="ap-lab" style={{ margin: '0 0 18px' }}>Our story</p>
+            <h2 className="ap-d" style={{ margin: 0, fontSize: 'clamp(48px, 5.4vw, 92px)' }}>From a small shop to a full press room.</h2>
+          </div>
+          <div style={{ fontSize: 20, fontWeight: 500, display: 'flex', flexDirection: 'column', gap: 20, maxWidth: 760 }}>
+            <p style={{ margin: 0 }}>Artistic Printing Company started with a simple idea: give Los Angeles businesses great printing and people who pick up the phone.</p>
+            <p style={{ margin: 0 }}>What began as a small shop on Pico Boulevard is now a full-service commercial printer for healthcare systems, dealerships, restaurants and schools across the city.</p>
+            <p style={{ margin: 0 }}>We pair digital and offset presses with old-fashioned attention to detail. Every job gets the same care, whether it is 100 business cards or 100,000 hospital forms.</p>
           </div>
         </div>
       </section>
 
-      {/* ═══════════ TIMELINE ═══════════ */}
-      <section className="py-20 bg-slate-50" ref={timelineRef}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <Badge data-reveal className="bg-purple-100 text-purple-700 mb-4">Our Journey</Badge>
-            <h2 data-reveal="delay-1" className="text-3xl sm:text-4xl font-bold text-slate-900">15+ Years of Growth</h2>
-          </div>
-
-          <div className="relative">
-            <div className="absolute top-8 left-0 right-0 h-1 bg-gradient-to-r from-cyan-500 via-purple-500 to-pink-500 rounded-full hidden md:block" />
-
-            <div className="grid grid-cols-2 md:grid-cols-5 gap-6 sm:gap-8 stagger-children">
-              {timeline.map((item, i) => (
-                <div key={i} data-reveal className="relative text-center">
-                  <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white border-4 border-cyan-500 flex items-center justify-center mx-auto mb-4 relative z-10 shadow-lg hover:scale-110 transition-transform duration-300">
-                    <span className="text-cyan-600 font-bold text-sm sm:text-base">{item.year}</span>
-                  </div>
-                  <h3 className="font-bold text-slate-900 mb-2 text-sm sm:text-base">{item.title}</h3>
-                  <p className="text-xs sm:text-sm text-slate-500">{item.desc}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ═══════════ TEAM ═══════════ */}
-      <section className="py-20 bg-white" ref={teamRef}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <Badge data-reveal className="bg-amber-100 text-amber-700 mb-4">Meet the Team</Badge>
-            <h2 data-reveal="delay-1" className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
-              The People Behind the Press
-            </h2>
-            <p data-reveal="delay-2" className="text-slate-600 max-w-2xl mx-auto">
-              Our experienced team brings decades of combined expertise to every project.
-            </p>
-          </div>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 stagger-children">
-            {team.map((member, i) => (
-              <div
-                key={i}
-                data-reveal="scale"
-                className="group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 text-center"
-              >
-                <div className="pt-8 pb-4 flex justify-center">
-                  <div className={`w-20 h-20 rounded-full bg-gradient-to-br ${avatarColors[i % avatarColors.length]} flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-500`}>
-                    <span className="text-2xl font-bold text-white">{getInitials(member.name)}</span>
-                  </div>
-                </div>
-                <div className="px-5 pb-6">
-                  <h3 className="text-xl font-bold text-slate-900">{member.name}</h3>
-                  <p className="text-cyan-600 text-sm mb-3">{member.role}</p>
-                  <p className="text-slate-600 text-sm leading-relaxed">{member.bio}</p>
-                </div>
+      {/* TEAM */}
+      <section style={{ background: 'var(--ap-k)', color: 'var(--ap-paper)', padding: '110px 0 120px', borderBottom: '2px solid var(--ap-k)' }}>
+        <div className="ap-wrap">
+          <p className="ap-lab" style={{ margin: '0 0 18px', color: 'var(--ap-y)' }}>The people behind the press</p>
+          <h2 className="ap-d" style={{ margin: '0 0 40px', fontSize: 'clamp(48px, 5.4vw, 92px)' }}>Meet the team</h2>
+          <div style={{ display: 'grid', borderLeft: '2px solid var(--ap-paper)', borderTop: '2px solid var(--ap-paper)' }} className="ap-cols-4">
+            {TEAM.map((m, i) => (
+              <div key={m.name} style={{ borderRight: '2px solid var(--ap-paper)', borderBottom: '2px solid var(--ap-paper)', padding: 28 }}>
+                {/* MOCK: swap the initial block for a real portrait. */}
+                <div aria-hidden="true" className="ap-d" style={{ width: 88, height: 88, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 56, background: ['var(--ap-c)', '#FF5CAD', 'var(--ap-y)', 'var(--ap-paper)'][i % 4], color: 'var(--ap-k)', marginBottom: 22 }}>{m.name[0]}</div>
+                <h3 className="ap-d" style={{ margin: '0 0 8px', fontSize: 44 }}>{m.name}</h3>
+                <p className="ap-lab" style={{ margin: 0, fontWeight: 500, color: 'var(--ap-muted)' }}>{m.role}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ═══════════ FACILITY TOUR ═══════════ */}
-      <section className="py-20 bg-slate-900 relative overflow-hidden" ref={facilityRef}>
-        <div className="absolute top-0 left-1/4 w-[400px] h-[400px] bg-cyan-500/10 rounded-full blur-[100px] animate-float-slow" />
-
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
-          <div className="text-center mb-12">
-            <Badge data-reveal="fade" className="bg-white/10 text-white border-white/20 mb-4">Our Facility</Badge>
-            <h2 data-reveal="delay-1" className="text-3xl sm:text-4xl font-bold text-white mb-4">Take a Tour</h2>
-            <p data-reveal="delay-2" className="text-slate-400 max-w-2xl mx-auto">
-              Our 5,000 sq ft facility houses state-of-the-art equipment for every printing need.
-            </p>
+      {/* VALUES */}
+      <section style={{ padding: '110px 0 120px', borderBottom: '2px solid var(--ap-k)' }}>
+        <div className="ap-wrap">
+          <h2 className="ap-d" style={{ margin: '0 0 40px', fontSize: 'clamp(48px, 5.4vw, 92px)' }}>How we work</h2>
+          <div className="ap-grid ap-cols-3">
+            {VALUES.map((v, i) => (
+              <div key={v.title} style={{ padding: 32, background: i === 0 ? 'var(--ap-y)' : undefined }}>
+                <h3 className="ap-d" style={{ margin: '0 0 14px', fontSize: 'clamp(34px, 3vw, 44px)', lineHeight: 0.95 }}>{v.title}</h3>
+                <p style={{ margin: 0, fontWeight: 500 }}>{v.body}</p>
+              </div>
+            ))}
           </div>
-
-          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 stagger-children">
-            {facilityImages.map((img, i) => {
-              const url = getImageUrl(facilityKeys[i])
-              return (
-                <div key={i} data-reveal="scale" className="group relative rounded-2xl overflow-hidden cursor-pointer hover:-translate-y-1 transition-all duration-500">
-                  {url ? (
-                    /* eslint-disable-next-line @next/next/no-img-element */
-                    <img
-                      src={url}
-                      alt={`${img.label} at Artistic Printing Company`}
-                      className="w-full h-36 sm:h-48 object-cover group-hover:scale-110 transition-transform duration-700"
-                    />
-                  ) : (
-                    <div className="w-full h-36 sm:h-48 bg-white/5 flex items-center justify-center">
-                      <Printer className="w-10 h-10 text-white/20" />
-                    </div>
-                  )}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-                  <div className="absolute bottom-3 left-3">
-                    <span className="text-white font-medium text-sm">{img.label}</span>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-
-          <div className="mt-12 grid sm:grid-cols-3 gap-6 stagger-children">
-            {[
-              { icon: MapPin, title: 'Location', desc: '5878 W Pico Blvd, LA 90019' },
-              { icon: Clock, title: 'Hours', desc: 'Mon-Fri: 8am - 6pm' },
-              { icon: Mail, title: 'Contact', desc: 'design@artisticprinting.com' },
-            ].map((item, i) => {
-              const Icon = item.icon
-              return (
-                <div key={i} data-reveal className="flex items-center gap-4 p-4 bg-white/5 rounded-xl border border-white/10 hover:bg-white/10 hover:border-cyan-500/30 transition-all duration-300">
-                  <div className="w-12 h-12 rounded-xl bg-cyan-500/20 flex items-center justify-center flex-shrink-0">
-                    <Icon className="w-6 h-6 text-cyan-400" />
-                  </div>
-                  <div>
-                    <div className="text-white font-medium">{item.title}</div>
-                    <div className="text-slate-400 text-sm">{item.desc}</div>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* ═══════════ VALUES ═══════════ */}
-      <section className="py-20 bg-white" ref={valuesRef}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <Badge data-reveal className="bg-cyan-100 text-cyan-700 mb-4">Our Values</Badge>
-            <h2 data-reveal="delay-1" className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">What We Stand For</h2>
-            <p data-reveal="delay-2" className="text-slate-600 max-w-2xl mx-auto">
-              These principles guide everything we do, from the smallest business card to the largest banner.
-            </p>
-          </div>
-
-          <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-8 stagger-children">
-            {values.map((value, i) => {
-              const Icon = value.icon
-              return (
-                <div
-                  key={i}
-                  data-reveal="scale"
-                  className="group relative bg-white rounded-2xl p-8 border border-slate-200 hover:border-transparent hover:shadow-2xl transition-all duration-500 overflow-hidden hover:-translate-y-1"
-                >
-                  <div className={`absolute inset-0 bg-gradient-to-br ${value.color} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
-                  <div className="relative z-10">
-                    <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${value.color} flex items-center justify-center mb-6 shadow-lg group-hover:bg-white/20 group-hover:scale-110 transition-all duration-500`}>
-                      <Icon className="w-8 h-8 text-white" />
-                    </div>
-                    <h3 className="text-xl sm:text-2xl font-bold text-slate-900 group-hover:text-white mb-3 transition-colors duration-300">
-                      {value.title}
-                    </h3>
-                    <p className="text-slate-600 group-hover:text-white/90 transition-colors duration-300 leading-relaxed">
-                      {value.description}
-                    </p>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* ═══════════ CTA ═══════════ */}
-      <section className="py-20 relative overflow-hidden" ref={ctaRef}>
-        <div className="absolute inset-0">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={getImageUrl('about-cta-bg') || 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1920&q=80'}
-            alt=""
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-cyan-600/90 to-cyan-500/90" />
-        </div>
-
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">
-          <h2 data-reveal className="text-3xl sm:text-4xl font-bold text-white mb-4">Ready to Work Together?</h2>
-          <p data-reveal="delay-1" className="text-cyan-100 text-lg mb-8 max-w-2xl mx-auto">
-            Visit our shop, give us a call, or request a quote online. We&apos;d love to
-            hear about your project.
+          <p style={{ margin: '32px 0 0', fontWeight: 500 }}>
+            Visit the shop at {CONTACT.street}, {CONTACT.cityLine}. {CONTACT.hours}.
           </p>
-          <div data-reveal="delay-2" className="flex flex-wrap gap-4 justify-center">
-            <Button
-              asChild
-              size="lg"
-              className="bg-white text-cyan-600 hover:bg-cyan-50 font-semibold h-14 px-8 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl"
-            >
-              <Link href="/contact">
-                Get a Quote <ArrowRight className="w-5 h-5 ml-2" />
-              </Link>
-            </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="border-white/30 bg-white/10 text-white hover:bg-white/20 h-14 px-8 transition-all duration-300 hover:-translate-y-0.5"
-            >
-              <a href="tel:323-939-8911">
-                <Phone className="w-4 h-4 mr-2" /> (323) 939-8911
-              </a>
-            </Button>
-          </div>
         </div>
       </section>
-    </div>
+
+      <ClientsList />
+      <DeliveryArea />
+      <div style={{ height: 110 }} />
+      <QuoteSection />
+    </main>
   )
 }

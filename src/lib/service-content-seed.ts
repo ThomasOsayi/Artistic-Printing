@@ -39,8 +39,7 @@ export const SERVICE_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] 
 
     sections: {
       heroBadgeIcon: 'credit-card',
-      heroImage:
-        'https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&w=1920&q=80',
+      heroImage: '/images/business-cards.jpg',
       ctaImage:
         'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1920&q=80',
       turnaround: '2–4 business days',
@@ -580,12 +579,12 @@ export const SERVICE_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] 
 
     metaTitle: 'Large Format Printing in Los Angeles',
     metaDescription:
-      'Large format printing in Los Angeles: posters, window graphics, vehicle wraps, wall murals, trade show displays, and ADA signage. Free LA County delivery.',
+      'Large format printing in Los Angeles: posters, wallpapers, window graphics, wall murals, trade show displays, and ADA signage. Free LA County delivery.',
 
     heroBadge: 'LA Large Format Printing',
     h1: 'Large Format Printing in Los Angeles',
     heroSubtitle:
-      'Posters, window graphics, wall murals, vehicle wraps, and trade show displays. Wide-format output on paper, vinyl, fabric, and rigid substrates.',
+      'Posters, wallpapers, window graphics, wall murals, and trade show displays. Wide-format output on paper, vinyl, fabric, and rigid substrates.',
     heroBullets: [
       'Up to 60" wide output',
       'Vinyl, fabric & rigid substrates',
@@ -595,8 +594,7 @@ export const SERVICE_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] 
 
     sections: {
       heroBadgeIcon: 'printer',
-      heroImage:
-        'https://images.unsplash.com/photo-1562408590-e32931084e23?auto=format&fit=crop&w=1920&q=80',
+      heroImage: '/images/banner.jpg',
       ctaImage:
         'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80',
       turnaround: '3–5 business days',
@@ -637,7 +635,7 @@ export const SERVICE_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] 
     complianceCards: [
       { icon: 'printer',      color: 'cyan-blue',    title: 'In-House Wide Format', description: 'Output up to 60 inches wide on our own equipment, so color matches the rest of your printed materials.' },
       { icon: 'layers',       color: 'purple-pink',  title: 'Any Substrate',        description: 'Paper, adhesive vinyl, perforated window film, fabric, foam board, PVC, aluminum composite, and more.' },
-      { icon: 'award',        color: 'amber-orange', title: 'Installation Available',description: 'Vehicle wraps, window graphics, and wall murals installed by our team, including prep and post-install inspection.' },
+      { icon: 'award',        color: 'amber-orange', title: 'Installation Available',description: 'Window graphics, wallpapers, and wall murals installed by our team, including prep and post-install inspection.' },
       { icon: 'type',         color: 'emerald-teal', title: 'ADA-Compliant Signage', description: 'Tactile lettering, Grade 2 Braille, contrast ratios, and mounting heights to ADA Title III specification.' },
     ],
 
@@ -647,7 +645,6 @@ export const SERVICE_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] 
       { label: 'Rigid Substrates', value: '3mm & 6mm foam board · PVC · corrugated plastic · aluminum composite · acrylic' },
       { label: 'Fabric',           value: 'Display fabric for tension frames and hanging banners' },
       { label: 'Laminates',        value: 'Matte · gloss · anti-graffiti · floor-rated slip-resistant' },
-      { label: 'Vehicle Graphics', value: 'Cast vinyl with 5-year outdoor durability. Full wraps, partial wraps, decals.' },
       { label: 'Turnaround',       value: '3–5 business days. Installs scheduled separately.' },
       { label: 'Artwork',          value: 'Vector preferred. Raster at 100–150dpi at final size for close-viewed work.' },
     ],
@@ -656,7 +653,7 @@ export const SERVICE_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] 
       { icon: 'image',      title: 'Posters',            subtitle: 'Photo and matte stocks' },
       { icon: 'monitor',    title: 'Window Graphics',    subtitle: 'Perforated and cut vinyl' },
       { icon: 'frame',      title: 'Wall Murals',        subtitle: 'Full-wall adhesive graphics' },
-      { icon: 'car',        title: 'Vehicle Wraps',      subtitle: 'Full, partial, and decals' },
+      { icon: 'layers',     title: 'Wallpapers',         subtitle: 'Custom printed wall coverings' },
       { icon: 'square',     title: 'Rigid Signage',      subtitle: 'Foam board, PVC, aluminum' },
       { icon: 'flag',       title: 'Trade Show Displays',subtitle: 'Backdrops and tension frames' },
       { icon: 'map-pin',    title: 'Wayfinding Signage', subtitle: 'ADA-compliant directional' },
@@ -682,12 +679,12 @@ export const SERVICE_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] 
       {
         question: 'Do you install what you print?',
         answer:
-          'For vehicle wraps, window graphics, and wall murals, yes. Installation includes surface prep, application, and a post-install inspection. For rigid signage and banners most clients install themselves, but we can quote installation if the location is difficult or high.',
+          'For window graphics, wallpapers, and wall murals, yes. Installation includes surface prep, application, and a post-install inspection. For rigid signage and banners most clients install themselves, but we can quote installation if the location is difficult or high.',
       },
       {
         question: 'Can you print window graphics that we can still see out of?',
         answer:
-          'Yes, using perforated window film. It reads as a solid printed graphic from outside while remaining largely see-through from inside, which is why it is standard for storefronts and vehicle rear windows. It does reduce incoming light somewhat.',
+          'Yes, using perforated window film. It reads as a solid printed graphic from outside while remaining largely see-through from inside, which is why it is standard for storefronts and office windows. It does reduce incoming light somewhat.',
       },
       {
         question: 'What file resolution do you need for large format?',

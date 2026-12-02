@@ -2,6 +2,12 @@
 
 Running log for the scheduled SEO program (Tue/Thu/Sat). Read before each run so topics and primary keywords are never repeated.
 
+## Do not target (client instruction)
+
+Artistic Printing does NOT offer custom packaging (paper bags, napkins, coasters, cup sleeves, food packaging, gift card holders) or vehicle wraps. Confirmed by design@artisticprinting.com (emails Apr 30 and May 5 2026). Never write guides, FAQs or meta copy that offers these, even when queries like "custom napkin printing los angeles" show impressions. The new logo lists "Wallpapers, Posters, Signs", so those are fair game.
+
+The carbonless service page now lives at /carbonless-forms-printing-los-angeles (Dec 2026 redesign).
+
 ## Keyword map (one primary keyword per URL; do not reuse)
 
 | URL | Primary keyword / intent |
