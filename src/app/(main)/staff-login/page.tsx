@@ -32,25 +32,25 @@ export default function StaffLoginPage() {
   }
 
   return (
-    <div className="min-h-[80vh] flex items-center justify-content-center">
+    <div className="ap min-h-[80vh] flex items-center justify-center py-20">
       <div className="w-full max-w-md mx-auto px-4">
         <div className="text-center mb-8">
           <div className="mx-auto mb-4 flex justify-center">
             <Image
-              src="/logo-header.png"
+              src="/logo-badge.png"
               alt="Artistic Printing Company"
-              width={64}
-              height={58}
+              width={96}
+              height={87}
               priority
             />
           </div>
-          <h1 className="text-2xl font-bold text-slate-900">Staff Login</h1>
+          <h1 className="ap-d" style={{ fontSize: 64, margin: 0 }}>Staff login</h1>
           <p className="text-slate-500 text-sm mt-2">
-            Artistic Printing Company — Admin Access
+            Artistic Printing Company: admin access
           </p>
         </div>
 
-        <div className="bg-white border border-slate-200 rounded-xl p-8 shadow-sm">
+        <div style={{ background: '#fff', border: '2px solid var(--ap-k)', padding: 32 }}>
           <form onSubmit={handleSubmit} className="space-y-5">
             {error && (
               <div className="flex items-center gap-2 p-3 rounded-lg bg-red-50 text-red-700 text-sm">
@@ -96,7 +96,7 @@ export default function StaffLoginPage() {
             <Button
               type="submit"
               disabled={isLoading}
-              className="w-full bg-cyan-500 hover:bg-cyan-600 text-white"
+              className="ap-btn ap-btn-k w-full"
             >
               {isLoading ? 'Signing in...' : 'Sign In'}
             </Button>

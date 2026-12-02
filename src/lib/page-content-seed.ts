@@ -160,12 +160,12 @@ const INDUSTRY_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] = [
 
     metaTitle: 'Restaurant & Hospitality Printing in Los Angeles',
     metaDescription:
-      'Menus, takeout packaging, gift cards, and signage for LA restaurants, hotels, and event venues. Eco-friendly stocks, brand-consistent finishes, same-day rush available.',
+      'Menus, table tents, flyers, and signage for LA restaurants, hotels, and event venues. Eco-friendly stocks, brand-consistent finishes, same-day rush available.',
 
     heroBadge: 'LA Restaurant & Hospitality Printing',
-    h1: 'Menus, Packaging & Print Built for LA Restaurants',
+    h1: 'Menus & Print Built for LA Restaurants',
     heroSubtitle:
-      'Menus, table tents, takeout packaging, gift cards, and event collateral for LA restaurants, hotels, and venues. Eco-friendly stocks, brand-consistent finishes, same-day rush available.',
+      'Menus, table tents, flyers, signage, and event collateral for LA restaurants, hotels, and venues. Eco-friendly stocks, brand-consistent finishes, same-day rush available.',
     heroBullets: [
       'Eco-friendly stocks',
       'Same-day rush available',
@@ -209,7 +209,7 @@ const INDUSTRY_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] = [
     },
 
     complianceCards: [
-      { icon: 'leaf',         color: 'emerald-teal', title: 'Eco-Friendly Stocks',  description: 'FSC-certified and post-consumer recycled paper options at standard pricing for menus and packaging.' },
+      { icon: 'leaf',         color: 'emerald-teal', title: 'Eco-Friendly Stocks',  description: 'FSC-certified and post-consumer recycled paper options at standard pricing for menus and marketing materials.' },
       { icon: 'sparkles',     color: 'purple-pink',  title: 'Brand Consistency',     description: 'PMS color matching, spot UV, foil stamping, and embossing to keep your brand identity sharp.' },
       { icon: 'zap',          color: 'amber-orange', title: 'Same-Day Rush',         description: 'Submit print-ready files before 11am for same-day completion. We stock common menu sizes.' },
       { icon: 'truck',        color: 'cyan-blue',    title: 'Free LA Delivery',      description: 'Complimentary pickup and delivery across LA County. Rush delivery available for service-critical needs.' },
@@ -218,12 +218,9 @@ const INDUSTRY_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] = [
     printItems: [
       { icon: 'utensils',  title: 'Dinner & Wine Menus',     subtitle: 'Single-page to multi-fold' },
       { icon: 'file-text', title: 'Table Tents & Specials',  subtitle: 'Rigid or folded' },
-      { icon: 'package',   title: 'Takeout Packaging',       subtitle: 'Custom bags & boxes' },
-      { icon: 'gift',      title: 'Branded Gift Cards',      subtitle: 'PVC & paper stock' },
       { icon: 'ticket',    title: 'Event Programs',          subtitle: 'Booklets & passports' },
       { icon: 'book-open', title: 'Hotel Collateral',        subtitle: 'In-room guides & directories' },
       { icon: 'image',     title: 'Promotional Flyers',      subtitle: 'Daily, weekly, seasonal' },
-      { icon: 'coffee',    title: 'Coasters & Sleeves',      subtitle: 'Pulp board & paper' },
       { icon: 'map-pin',   title: 'Lobby & Window Signage',  subtitle: 'Rigid & vinyl' },
     ],
 
@@ -241,22 +238,12 @@ const INDUSTRY_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] = [
       {
         question: 'Do you offer FSC-certified or recycled paper stocks?',
         answer:
-          'Yes. We stock multiple FSC-certified and post-consumer recycled paper options for menus, takeout packaging, and marketing materials. Eco-friendly stocks are available at standard pricing for most products.',
+          'Yes. We stock multiple FSC-certified and post-consumer recycled paper options for menus, table tents, and marketing materials. Eco-friendly stocks are available at standard pricing for most products.',
       },
       {
         question: 'Can you do same-day rush printing for menus?',
         answer:
           'Yes, on most menu and table tent reprints. Submit print-ready files before 11am for same-day completion. Rush fees apply, but we maintain stock of the most common menu sizes to keep them minimal.',
-      },
-      {
-        question: 'Can you help design takeout packaging from our brand assets?',
-        answer:
-          'Our in-house design team handles takeout bag printing, custom box wraps, and branded napkins. We work directly from your existing brand assets or design new pieces. Custom dies, foil stamping, and spot UV are all available for premium presentations.',
-      },
-      {
-        question: 'Do you print on coasters or coffee sleeves?',
-        answer:
-          'Yes. Custom-printed coasters (paperboard and pulp board), coffee cup sleeves, and to-go cup wraps are all in our regular catalog. Minimum orders typically start at 500 pieces with quick 5–7 day turnaround.',
       },
       {
         question: "What's the minimum order for restaurant menus?",
@@ -283,12 +270,12 @@ const INDUSTRY_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] = [
 
     metaTitle: 'Automotive Dealership Printing in Los Angeles',
     metaDescription:
-      'Sales brochures, service mailers, vehicle wraps, and signage for LA dealerships. Premium finishes, brand book compliance, volume pricing for multi-location groups.',
+      'Sales brochures, service mailers, banners, and signage for LA dealerships. Premium finishes, brand book compliance, volume pricing for multi-location groups.',
 
     heroBadge: 'LA Automotive & Dealership Printing',
     h1: 'Print That Sells Cars in Los Angeles',
     heroSubtitle:
-      'Sales brochures, service department mailers, vehicle wraps, banners, and showroom collateral for LA dealerships. Premium finishes, brand book compliance, volume pricing for multi-location groups.',
+      'Sales brochures, service department mailers, banners, and showroom collateral for LA dealerships. Premium finishes, brand book compliance, volume pricing for multi-location groups.',
     heroBullets: [
       'Premium finishes',
       'Brand book compliance',
@@ -298,8 +285,7 @@ const INDUSTRY_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] = [
 
     sections: {
       heroBadgeIcon: 'car',
-      heroImage:
-        'https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=1920&q=80',
+      heroImage: '/images/automotive.jpg',
       ctaImage:
         'https://images.unsplash.com/photo-1485291571150-772bcfc10da5?auto=format&fit=crop&w=1920&q=80',
 
@@ -341,7 +327,6 @@ const INDUSTRY_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] = [
     printItems: [
       { icon: 'file-text',   title: 'Sales Brochures',        subtitle: 'Tri-fold & multi-page' },
       { icon: 'scroll-text', title: 'Service Mailers',        subtitle: 'Direct mail postcards' },
-      { icon: 'car',         title: 'Vehicle Wraps',          subtitle: 'Full & partial wraps' },
       { icon: 'megaphone',   title: 'Showroom Banners',       subtitle: 'Vinyl & retractable' },
       { icon: 'id-card',     title: 'Sales Team Cards',       subtitle: 'Premium business cards' },
       { icon: 'book-open',   title: 'Promo Booklets',         subtitle: 'Saddle-stitched, perforated' },
@@ -370,11 +355,6 @@ const INDUSTRY_SEED_PAGES: Omit<PageContent, 'createdAt' | 'updatedAt'>[] = [
         question: 'Do you do spot UV, soft-touch, and foil finishes in-house?',
         answer:
           'All of these are in-house capabilities. Spot UV coating, soft-touch laminate, foil stamping (silver, gold, copper, holographic), embossing, and die-cutting are routinely applied to dealership sales brochures and direct mail.',
-      },
-      {
-        question: 'Do you have experience with vehicle wraps?',
-        answer:
-          'Yes. We print and install full vehicle wraps, partial wraps, window decals, and showroom signage. Cast vinyl materials with 5-year outdoor durability ratings. Installation includes prep, application, and post-install inspection.',
       },
       {
         question: 'Is volume pricing available for multi-location dealer groups?',

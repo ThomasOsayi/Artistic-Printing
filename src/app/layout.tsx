@@ -1,11 +1,22 @@
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import { Big_Shoulders, Archivo } from 'next/font/google'
 import './globals.css'
 import { AuthProvider } from '@/lib/auth-context'
 import { Analytics } from '@vercel/analytics/react'
 import { GoogleAnalytics } from '@next/third-parties/google'
 
-const inter = Inter({ subsets: ['latin'] })
+const display = Big_Shoulders({
+  subsets: ['latin'],
+  axes: ['opsz'],
+  variable: '--font-display',
+  display: 'swap',
+})
+const body = Archivo({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-body',
+  display: 'swap',
+})
 
 const SITE_URL = 'https://www.artisticprinting.com'
 
@@ -28,18 +39,14 @@ export const metadata: Metadata = {
   description:
     `Family-owned Los Angeles commercial printer since ${FOUNDING_YEAR}. Healthcare and dental forms, NCR carbonless, business cards, banners. Free LA pickup and delivery.`,
   icons: {
-    icon: [
-      { url: '/favicon.ico' },
-      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
-      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
-    ],
-    apple: '/apple-touch-icon.png',
+    icon: [{ url: '/favicon.ico' }, { url: '/icon1.png', type: 'image/png', sizes: '96x96' }],
+    apple: '/apple-icon.png',
   },
   manifest: '/site.webmanifest',
   openGraph: {
     title: 'Commercial Printing Company in Los Angeles | Artistic Printing',
     description:
-      `Healthcare forms, NCR carbonless, packaging, and large format printing in Los Angeles. Family-owned since ${FOUNDING_YEAR}. Free local pickup and delivery.`,
+      `Healthcare forms, NCR carbonless, digital and offset printing, and large format in Los Angeles. Family-owned since ${FOUNDING_YEAR}. Free local pickup and delivery.`,
     url: SITE_URL,
     siteName: 'Artistic Printing Co.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
@@ -57,7 +64,7 @@ const jsonLd = {
       name: 'Artistic Printing Company',
       alternateName: 'Artistic Printing Co.',
       description:
-        `Commercial printing, custom healthcare and dental forms, NCR carbonless forms, packaging, and large format printing in Los Angeles. Serving hospitals, clinics, hospices, home health agencies, dental offices, restaurants, dealerships, and schools since ${FOUNDING_YEAR}.`,
+        `Commercial printing, custom healthcare and dental forms, NCR carbonless forms, digital and offset printing, and large format printing (wallpapers, posters, signs) in Los Angeles. Serving hospitals, clinics, hospices, home health agencies, dental offices, restaurants, dealerships, and schools since ${FOUNDING_YEAR}.`,
       url: SITE_URL,
       telephone: '+1-323-939-8911',
       email: 'design@artisticprinting.com',
@@ -103,7 +110,8 @@ const jsonLd = {
         'NCR Carbonless Forms',
         'Consent Forms',
         'Statement Printing and Mailing',
-        'Custom Packaging',
+        'Wallpaper Printing',
+        'Poster Printing',
         'Large Format Printing',
         'Business Cards',
         'Brochures',
@@ -123,7 +131,7 @@ const jsonLd = {
       ],
       priceRange: '$$',
       image: `${SITE_URL}/og-image.png`,
-      logo: `${SITE_URL}/logo-header.png`,
+      logo: `${SITE_URL}/logo-badge.png`,
       founder: { '@id': `${SITE_URL}/#estevan` },
       // ───────────────────────────────────────────────────────────────
       // TODO — populate as each profile goes live. This array is how
@@ -142,7 +150,7 @@ const jsonLd = {
       url: SITE_URL,
       name: 'Artistic Printing Co.',
       description:
-        'Commercial printing services in Los Angeles. Healthcare and dental forms, NCR carbonless, packaging, business cards, and large format.',
+        'Commercial printing services in Los Angeles. Healthcare and dental forms, NCR carbonless, business cards, and large format.',
       publisher: { '@id': `${SITE_URL}/#business` },
       inLanguage: 'en-US',
     },
@@ -175,7 +183,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className={inter.className}>
+      <body className={`${display.variable} ${body.variable} font-body`}>
         <AuthProvider>{children}</AuthProvider>
         <Analytics />
         <GoogleAnalytics gaId="G-R91VBXEWDG" />

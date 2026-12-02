@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { collection, getDocs, query, where, limit } from 'firebase/firestore'
 import { db } from '@/lib/firebase'
-import { IndustryPage } from '@/components/industry-page'
-import { ServicePage } from '@/components/service-page'
+import { SeoPage } from '@/components/seo-page'
+import { applyCorrections } from '@/lib/page-content-updates'
 import type { PageContent } from '@/lib/admin-data'
 
 const SITE_URL = 'https://www.artisticprinting.com'
@@ -44,7 +44,7 @@ async function getPage(slug: string): Promise<PageContent | null> {
     const docSnap = snapshot.docs[0]
     const data = docSnap.data() as PageContent
     if (!data.published) return null
-    return { ...data, id: docSnap.id }
+    return applyCorrections({ ...data, id: docSnap.id })
   } catch (err) {
     console.error('[slug] getPage failed:', err)
     return null
@@ -137,19 +137,9 @@ function buildFaqJsonLd(faqs: NonNullable<PageContent['faqs']>) {
 }
 
 // ─── Template router ───────────────────────────────────────────────────
-// Phase 1: industry. Phase 2-3: service. Phase 4 will add 'neighborhood'
-// here without touching anything else.
-function getTemplate(type: PageContent['type']) {
-  switch (type) {
-    case 'industry':
-      return IndustryPage
-    case 'service':
-      return ServicePage
-    // case 'neighborhood':  return NeighborhoodPage  // Phase 4
-    default:
-      return null
-  }
-}
+// Industry and service docs share the Process Color template (SeoPage).
+// Phase 4 will add 'neighborhood' here.
+const TEMPLATED_TYPES = new Set(['industry', 'service'])
 
 // ─── Page handler ──────────────────────────────────────────────────────
 export default async function Page({
@@ -164,8 +154,7 @@ export default async function Page({
     notFound()
   }
 
-  const Template = getTemplate(page.type)
-  if (!Template) {
+  if (!TEMPLATED_TYPES.has(page.type)) {
     // Type exists but no template implemented yet — treat as 404 so we
     // don't ship a half-rendered page or expose draft content.
     notFound()
@@ -187,7 +176,7 @@ export default async function Page({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
         />
       )}
-      <Template content={page} />
+      <SeoPage content={page} />
     </>
   )
 }
