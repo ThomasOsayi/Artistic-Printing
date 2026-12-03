@@ -39,6 +39,9 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 | /guides/postcard-sizes-4x6-vs-5x7-vs-6x9-vs-6x11 | postcard sizes for mailing: 4x6 vs 5x7 vs 6x9 vs 6x11 (comparison; postage class) |
 | /guides/fsc-certified-vs-recycled-vs-standard-paper-printing | FSC-certified vs recycled paper / eco-friendly printing labels (comparison) |
 | /guides/door-hanger-printing-size-paper-and-distribution | door hanger printing (size, stock, die-cut, distribution rules) |
+| /guides/coated-vs-uncoated-paper-gloss-vs-matte-vs-uncoated | coated vs uncoated paper: gloss vs matte vs uncoated (comparison; writability, laser/inkjet) |
+| /guides/custom-wallpaper-vs-wall-murals-vs-wall-decals-vs-mounted-prints | custom office wall graphics: wallpaper vs mural vs wall decals vs mounted prints (comparison; "custom office art los angeles") |
+| /guides/patient-education-brochure-printing-guide | patient education / medical brochure printing (size, paper, reading level, bilingual) |
 | Landing pages (Firestore) | healthcare, hospitality, education, automotive printing LA; banner, large format, business card, brochure, flyer printing LA |
 
 ## AI visibility panel (created on first Thursday run)
@@ -46,7 +49,7 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 Fixed panel (created 2026-11-19). Run 5 per Thursday, alternating set A and set B so all 10 are covered every 2 weeks. Engines: Perplexity (logged out), Bing, Google (AI Overview).
 - Set A: (1) commercial printer in Los Angeles (2) where to print NCR forms in Los Angeles (3) dental office printing Los Angeles (4) same week business card printing Los Angeles (5) banner printing near Mid-City Los Angeles
 - Set B: (6) restaurant menu printing Los Angeles (7) printing for car dealerships Los Angeles (8) school banner printing Los Angeles (9) medical forms printing Los Angeles (10) print shop near Pico Boulevard Los Angeles
-Next Thursday (2026-12-03): set A.
+Next Thursday (2026-12-10): set B. (2026-12-03 ran set A.)
 
 ---
 
@@ -238,7 +241,7 @@ Next Thursday (2026-12-03): set A.
 - industry-healthcare-printing-los-angeles: title "Healthcare & Medical Printing Services in Los Angeles"; description "Medical and healthcare printing in LA: patient intake and NCR forms, consents, prescription pads, signage and bilingual materials. HIPAA-aware, BAA available." (drops the unconfirmed "24-48hr turnaround")
 - Still not applied (live titles unchanged): the 2026-11-21 banner and business card meta in the same array. One apply run covers all four.
 
-**AI visibility:** not run (Thursdays only). Next Thursday (2026-12-03): set A.
+**AI visibility:** not run (Thursdays only). Next Thursday (2026-12-10): set B. (2026-12-03 ran set A.)
 
 **Mention action suggested:** claim or update the free Yelp business page at https://biz.yelp.com (Yelp is cited for the Pico Blvd and menu queries in both Google and Bing): confirm name, 5878 W Pico Blvd address and phone match Google, set the category to Printing Services, and add 3 or 4 shop and finished-job photos.
 
@@ -281,3 +284,46 @@ Next Thursday (2026-12-03): set A.
 
 
 **Deploy:** commit 62d2af9 deployed; all 4 new guides return 200, show lastmod 2026-12-01 in sitemap.xml (27 guides) and are listed in llms.txt. Indexing requests left to the daily indexing task.
+
+---
+
+## 2026-12-03 (Thu)
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Nov 4 to Dec 1):
+- Clicks 22 (22 last run), impressions 3.24K (2.86K), CTR 0.7% (0.8%), avg position 25.9 (26.4)
+- Generative AI report: 402 AI feature impressions (350 last run), 3 AI feature clicks (3). By page: menus guide 71, program guide 51, matte/gloss guide 46, NCR guide 43, sign materials guide 33, digital/offset guide 31, / 19 (2 clicks), dental guide 13, statement guide 13, /healthcare 9 (1 click); 23 pages total
+- Top pages: / 432 imp (10 clicks, pos 31.5), /about 426 (8.2, 2 clicks; mostly the unrelated Elmont NY query), statement guide 311 (17.2), /healthcare 254 (66.5, 1 click), matte/gloss guide 245 (20.3, 3 clicks: first multi-click guide), /education 215 (52.1), menus guide 205 (7.2, 1 click), /hospitality 168 (48.4, 1 click), program guide 158 (5.9, 1 click), /contact 144 (9.4, 2 clicks), sign materials 139 (22.1), NCR 112 (7.4), digital/offset 98 (6.1), thickness 87 (18.6), dental 75 (25.1), padded/booked 70 (7.0, 1 click), vinyl/mesh 67 (24.4), school checklist 15 (24.7, 1 click)
+- Opportunity queries (pos 5-25): statement cluster ("statement printing and mailing" 133 imp pos 13.5, "statement mailing" 40 at 20.1, "statement printing" 37 at 25.0, "statement mailing services" 17 at 25.4, "arm statement letter printing" 8 at 14.0, "statement insert printing" 4 at 4.5), snap-set cluster ("snapset forms" 11 at 9.1, "snapset form printing" 10 at 8.1, "snap out form" 7 at 9.9), "school and sporting events vinyl banner printing los angeles" 14 (14.8), "foam pvc vs aluminum composite" 6 (13.2), "educational print fulfillment los angeles ca" 12 (19.2), "printing for auto dealerships" 8 (16.4), "what's the best synthetic paper for hospitality businesses" 6 (10.2)
+- New signals: "custom office art los angeles / la / los angeles custom office art" ~38 imp combined (pos 67-69) -> wall graphics guide; "medical service brochures printing" 8 (55.6) and "clinic marketing materials printing" 13 (84) -> patient brochure guide; "matte or glossy business cards" cluster ~40 imp (43-63) and "mesh banner vs vinyl banner" 19 (52) still waiting for the Dec 17 refresh window
+- Indexing: 28 indexed, 8 not indexed (1 x 404 old spam URL, 7 x crawled - currently not indexed; unchanged). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics (dashboard, last 7 days): 63 visitors (+7%), 142 page views (+20%), bounce 63%. Top pages: / 24, Pantone guide 12, /contact 11, /services 9, /portfolio 6, /about 4, EDDM guide 4. Referrers: google.com 9, bing.com 4, duckduckgo.com 2, Microsoft Teams link 2.
+- AI referral traffic (last 7 days): 0 from chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com and claude.ai (previous 7 days: 0).
+
+**Guides published** (2026-12-03):
+- Coated vs uncoated paper: should you print on gloss, matte or uncoated stock? (comparison; uses the gloss/matte text, cover, uncoated stocks and aqueous/UV coatings on the live brochure and flyer pages)
+- Custom wallpaper vs wall murals vs vinyl wall decals vs mounted prints: which office wall graphic should you choose? (comparison; uses the wallpapers, wall murals, 60 inch roll with tiled seams, installation with surface prep, rigid substrates, laminates and 100-150 DPI facts on the live large format page)
+- How do you print patient education brochures for a medical practice? (uses the bilingual EN/ES pamphlets and BAA facts on the live healthcare page and the brochure page stocks; reading level from the AHRQ Health Literacy Universal Precautions Toolkit)
+- Cross-links: dental checklist -> patient brochure guide; flyer paper weight guide -> coated vs uncoated guide; window graphics guide -> wall graphics guide.
+
+**Refreshed:** none. Oldest guides are from 2026-11-17 (16 days); the refresh rule needs 30+ days. Dec 17 candidates unchanged: statement guide (311 imp, pos 17.2), matte/gloss ("matte or glossy" cluster), vinyl/mesh ("mesh banner vs vinyl banner"), sign materials ("is coroplast waterproof", "what is coroplast signs"), plus the dental guide (see fix queue).
+
+**AI visibility (set A; recorded in the AI Search Visibility dashboard):**
+- Named in 1 of 11 answers today. Google AI 0/5, Bing Copilot 0/5 (no Copilot answer on any of the 5), Perplexity 1/1.
+- Google: (1) commercial printer LA: AI Overview from Google Business Profiles (Commercial Printing, LA Business Printing Service, LA Press Printing). (2) NCR forms LA: AI Overview local list (Minuteman Press, Super Copy, Nice Printing, LA Press Printing, 4over, LA Copycenter) with supercopyinla, minuteman and lacopycenter carbonless pages; artisticprinting.com not in organic page 1. (3) dental office printing LA: AI Overview from GBP (SprintRay, ARC Document Solutions, Printing Fly); NOT cited this time (it cited our dental guide on 2026-11-19); our dental guide is organic around #5 below quixprint, premierprintingservices (updated 6 days ago), customcopynow, indieprinting. (4) same week business cards: AI Overview (B Printing & Signs, Printing Fly, Minuteman Press, Guru Printers, FedEx Office, Staples). (5) banner printing Mid-City: AI Overview from GBP (Minuteman Press, Design Printing, Print Depot).
+- Bing: no Copilot answer for any query. Organic: (2) NCR query shows our /carbonless-forms-printing-los-angeles page as the top answer box and #2 organic (not counted as an AI mention); others led by yelp, laprintcenter, couriergraphics, premierprintingservices, indieprinting.
+- Perplexity (logged out): q1 answered and named Artistic Printing 3rd of 4 (after Rapid Color and Courier Graphics, before Weber Printing), linking /about and repeating "since 1995" from the /about meta description; q2 onward hit the sign-in wall (stopped, not bypassed).
+- 28-day dashboard (17 rows): named in 1 (6%). Gap sources in answers that did not name us: google.com (GBP) 7, platinumprintusa 2, supercopyinla 2, minuteman 2, lacopycenter 2. Named instead most: Minuteman Press 4, LA Press Printing 3, Printing Fly 3.
+- Cited pages checked: supercopyinla.com/printing/carbonless-forms (about 440 words, an on-page order configurator with size, color, glue edge and numbering options, no schema) and lacopycenter.com/ncr-printing (about 610 words, WebPage schema, "related printing guides" links). Our carbonless page already has more copy plus Service and FAQPage schema; the main gap is Google Business Profile strength (Minuteman 159 reviews, Super Copy 83) and on-page spec specifics.
+
+**AI visibility fix queue:**
+- Next run: carbonless landing page (code page at src/app/(main)/carbonless-forms-printing-los-angeles/page.tsx): add a short spec list near the top (standard sizes 8.5 x 11, 8.5 x 5.5, 4.25 x 5.5; part colors white/canary/pink; numbering; glue edge and binding options), and link the NCR "how many parts" guide alongside the formats guide.
+- Dec 17+ (refresh window): dental checklist guide, add a direct-answer opening for "dental office printing" and a section on patient education handouts and appointment cards, linking the new patient brochure guide.
+
+**Flag for Estevan/Thomas:** Perplexity now repeats "since 1995" from the /about meta description, and the founding year is still marked as a placeholder in the code. Confirm it or change it.
+
+**Proposed landing-page updates:** none (Saturday task). Still waiting to be applied at /admin/content-update: batches "SEO meta 2026-11-21" and "SEO meta 2026-11-28".
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 (guide list generated from guides.ts); sitemap.xml 200, 27 guides before this deploy, every URL has a lastmod.
+
+**Mention action suggested:** Google Business Profile is the source of 7 of the 17 AI answers this month. In the Artistic Printing profile (business.google.com): keep "Commercial printer" as the primary category and add "Print shop" and "Sign shop" if missing, add Services entries for NCR / carbonless forms, medical and dental forms, banners and business cards, and upload 3 photos of finished carbonless form books and banners.
+

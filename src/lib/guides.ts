@@ -18,6 +18,232 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "coated-vs-uncoated-paper-gloss-vs-matte-vs-uncoated",
+    title: "Coated vs uncoated paper: should you print on gloss, matte or uncoated stock?",
+    description: "How gloss coated, matte or silk coated, and uncoated paper compare on color, glare, writability, laser and inkjet compatibility and feel, with a clear pick for flyers, brochures, letterhead, forms, postcards and menus.",
+    date: '2026-12-03',
+    keywords: ["coated vs uncoated paper", "gloss vs matte vs uncoated paper", "uncoated paper printing", "best paper finish for brochures", "can you write on coated paper"],
+    shortAnswer: "Choose coated paper (gloss or matte) when color and photos matter most, because the coating holds ink on the surface for sharper, brighter images. Choose uncoated paper when people need to write on the piece, run it through an office laser printer or inkjet addresser, or you want a natural, non-glare feel, as with letterhead, forms, notepads and reply cards.",
+    related: [
+      { href: "/brochure-printing-los-angeles", label: "Brochure and booklet printing in Los Angeles" },
+      { href: "/flyer-printing-los-angeles", label: "Flyer, postcard and direct mail printing in Los Angeles" },
+      { href: "/guides/best-paper-weight-for-flyers-text-vs-cover-stock", label: "Guide: what paper weight should a flyer be?" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Can you write on coated paper?", a: "You can write on matte or dull coated paper with a ballpoint pen, but gloss coated paper tends to smear ink and resists pencil, so anything people fill in by hand should be uncoated." },
+      { q: "Is matte paper the same as uncoated paper?", a: "No, matte paper is a coated sheet with a low-sheen surface, while uncoated paper has no coating at all and feels softer and more absorbent." },
+      { q: "Why do colors look darker on uncoated paper?", a: "Uncoated paper absorbs ink into its fibers, so dots spread and colors print slightly darker and less saturated, which is why Pantone publishes separate coated (C) and uncoated (U) swatches." },
+      { q: "Which paper is best for letterhead?", a: "Letterhead is almost always uncoated, commonly 24 lb bond or 70 lb text, so it runs cleanly through office laser and inkjet printers and takes a signature." },
+      { q: "Does a coating help a flyer last longer?", a: "Yes, coated stock with an aqueous or UV coating resists scuffing and fingerprints better than uncoated paper, which matters for pieces handled often or posted on counters." },
+    ],
+    body: `Paper finish changes how a printed piece looks, feels and works in someone's hand. We print on gloss text, matte text, cover stocks and uncoated papers, with aqueous, matte, gloss or UV coatings, so this is a question we help customers settle on almost every quote.
+## What is the difference between coated and uncoated paper?
+The difference is a thin layer on the surface. Coated paper has a mineral coating, usually clay or calcium carbonate, that fills the gaps between paper fibers so ink sits on top instead of soaking in. Uncoated paper has no coating, so ink absorbs into the fibers.
+- Coated finishes: gloss (shiny), silk or satin (soft sheen), and matte or dull (low sheen)
+- Uncoated finishes: smooth, vellum and textured sheets such as linen or felt, plus the familiar office bond
+- Color: coated paper gives sharper dots and brighter, more saturated color; uncoated gives softer, slightly darker color
+- Feel: coated is slick or smooth; uncoated is natural and slightly toothy
+- Function: uncoated takes pen, pencil, laser toner and inkjet addressing easily; coated can smudge or resist them
+Weight is a separate choice. A 100 lb text sheet can be gloss, matte or uncoated, and each will look and behave differently.
+## When should you choose gloss coated paper?
+Gloss coated paper is the right choice when the piece is mostly images and needs to grab attention. The shiny surface reflects light, which makes photos look deeper and colors more vivid.
+- Best for: photo-heavy flyers, real estate and car dealership handouts, product sell sheets, posters and catalog covers
+- Common stocks: 80 lb or 100 lb gloss text for flyers and brochure interiors, 100 lb gloss cover for covers and postcards
+- Durability: good scuff resistance, especially with an aqueous or UV coating on top
+- Pros: richest color and contrast, crisp fine detail, a polished retail look
+- Cons: glare under bright lights, fingerprints show, hard to write on, and some office laser printers do not bond toner well to it
+Gloss works against you on text-heavy pieces. Long paragraphs on a shiny sheet are tiring to read under overhead office or clinic lighting, so we usually suggest matte for anything people will read rather than glance at.
+## When is matte or silk coated paper the better choice?
+Matte or silk coated paper is the better choice when a piece mixes photos with a lot of reading. It keeps most of the color benefit of a coated sheet but cuts the glare, so text stays easy on the eyes.
+- Best for: tri-fold brochures, patient education pieces, school handbooks, annual reports, menus with descriptions and premium flyers
+- Common stocks: 80 lb or 100 lb matte text for interiors, 100 lb matte cover for covers and rack cards
+- Durability: good, though dark solid areas on matte can show scuffs, so a matte coating or laminate is worth adding
+- Pros: low glare, a modern, quieter look, and writable with a ballpoint pen in most cases
+- Cons: photos look slightly less punchy than on gloss, and pencil still does not write well on it
+Silk sits between the two, with a gentle sheen. If you cannot decide between gloss and matte for a brochure, a silk or matte sheet is the safer default, because readers forgive slightly softer photos more easily than glare.
+## When should you print on uncoated paper?
+Print on uncoated paper whenever someone will write on the piece or feed it through an office machine. Uncoated paper absorbs ink and toner, so pens, pencils, laser printers and inkjet addressing systems all work cleanly on it.
+- Best for: letterhead and envelopes, notepads, sign-in sheets, appointment cards people write on, reply and survey cards, and many forms
+- Common stocks: 24 lb bond or 60 to 70 lb text for letterhead and forms, 80 lb to 100 lb uncoated cover for cards, and thick uncoated card stock for a crafted feel
+- Durability: lower scuff resistance than coated stock, and it absorbs moisture and fingerprints more
+- Pros: writable with anything, no glare, a natural, premium tactile feel, and reliable in office printers
+- Cons: colors print softer and darker, fine photo detail loses some sharpness, and large solid areas can look slightly mottled
+Brand colors need care on uncoated stock. A Pantone color printed on uncoated paper is matched to the uncoated (U) swatch, which looks different from the coated (C) swatch most designers pick on screen.
+## How do coated and uncoated paper compare side by side?
+Coated and uncoated paper differ most in color, glare and writability. Here is how the three common choices compare:
+- Color and photos: gloss is the most vivid; matte is slightly softer; uncoated is the softest and darkest
+- Glare: gloss reflects the most light; matte and uncoated are low glare
+- Writing by hand: gloss is poor; matte works with ballpoint; uncoated works with pen and pencil
+- Office laser printers: uncoated runs reliably; matte usually works; gloss can have toner adhesion problems
+- Inkjet addressing for mail: uncoated and aqueous coated sheets take it; UV coated areas can smear, so address panels are often left without UV coating
+- Scuff and fingerprint resistance: gloss and matte with a coating are best; uncoated is weakest
+- Feel: gloss is slick, matte is smooth and quiet, uncoated is natural and slightly textured
+- Typical use: gloss for photo-led marketing, matte for read-heavy pieces, uncoated for anything written on or printed in an office
+## Which paper should you choose for common print jobs?
+Choose by what happens to the piece after it leaves our shop. If people will mostly look at it, pick coated. If they will write on it or print on it, pick uncoated. A quick guide by job:
+- Photo-heavy flyers and sell sheets: 100 lb gloss text
+- Brochures with a lot of reading: 80 lb or 100 lb matte text, with a matte or silk cover if it is a booklet
+- Postcards and rack cards: 100 lb gloss or matte cover with a coating on the image side, leaving the address side suitable for inkjet addressing
+- Letterhead and envelopes: uncoated, such as 24 lb bond or 70 lb text
+- Appointment and loyalty cards people write on: uncoated or a writable matte stock
+- Forms and sign-in sheets: uncoated text weight, or carbonless paper for multi-part sets
+- Restaurant menus handled every day: coated stock with a laminate, or a synthetic sheet
+If one piece has to do both jobs, such as a postcard with a photo front and a reply panel, ask us about a coating on one side only.`,
+  },
+  {
+    slug: "custom-wallpaper-vs-wall-murals-vs-wall-decals-vs-mounted-prints",
+    title: "Custom wallpaper vs wall murals vs vinyl wall decals vs mounted prints: which office wall graphic should you choose?",
+    description: "How printed wallpaper, adhesive vinyl wall murals, cut vinyl decals and mounted prints on foam board, PVC, aluminum or acrylic compare on look, durability, removability, wall prep and typical use in offices, clinics, schools and showrooms.",
+    date: '2026-12-03',
+    keywords: ["custom office wall graphics", "custom wallpaper vs wall mural", "office wall art printing Los Angeles", "vinyl wall decals for offices", "printed wall murals for businesses"],
+    shortAnswer: "Choose custom printed wallpaper or an adhesive vinyl wall mural to cover a whole wall with one image or pattern, vinyl wall decals or cut lettering for logos, values and wayfinding on a painted wall, and mounted prints on foam board, PVC, aluminum composite or acrylic when you want framed-style art you can move later. Murals and decals on removable adhesive suit leased spaces best.",
+    related: [
+      { href: "/large-format-printing-los-angeles", label: "Large format printing, wallpapers and wall murals in Los Angeles" },
+      { href: "/guides/perforated-window-film-vs-vinyl-decals-vs-static-cling", label: "Guide: which window graphic should you choose?" },
+      { href: "/guides/coroplast-vs-foam-board-vs-pvc-vs-aluminum-signs", label: "Guide: coroplast vs foam board vs PVC vs aluminum signs" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Can a wall mural be removed without damaging the wall?", a: "A mural printed on removable adhesive vinyl can usually come off a properly cured, painted wall without pulling paint, which is why it is the common choice for leased offices." },
+      { q: "How long should new paint cure before a vinyl mural goes on?", a: "Paint manufacturers and vinyl makers commonly recommend letting fresh paint cure for at least a couple of weeks before applying adhesive vinyl, because uncured paint can trap gas and cause bubbles or poor adhesion." },
+      { q: "What resolution does artwork need for a wall mural?", a: "For a wall people view up close, raster images should be about 100 to 150 DPI at the final printed size, and vector logos and type are always preferred." },
+      { q: "Do you install wallpaper and wall murals?", a: "Yes, we install the wallpapers and wall murals we print, including surface prep and a post-install inspection." },
+      { q: "What is the most durable option for a busy hallway?", a: "Commercial-grade printed wallcovering or a laminated vinyl mural holds up best in corridors, and an anti-graffiti or matte laminate makes the surface easier to clean." },
+    ],
+    body: `Printed walls turn a plain office, waiting room or classroom into a branded space, but the right product depends on the wall, the lease and how long the graphic needs to last. We print and install wallpapers and wall murals, cut vinyl graphics and mounted prints on rigid boards, so here is how the four options compare.
+## What are the main options for printed office wall graphics?
+There are four main ways to put printed graphics on a business wall, and they differ in how much of the wall they cover and how they attach.
+- Custom printed wallpaper: a printed wallcovering hung in panels like traditional wallpaper, covering a full wall or room with a pattern or image
+- Adhesive vinyl wall mural: a large image printed on self-adhesive vinyl, applied in tiled panels with matched seams, often over one feature wall
+- Vinyl wall decals and cut lettering: individual shapes, logos, words or icons cut from vinyl and applied directly to the painted wall, with paint showing around them
+- Mounted prints: a print on paper or vinyl mounted to foam board, PVC, aluminum composite or acrylic, then hung with standoffs, cleats or a frame
+Full coverage means wallpaper or a mural. Accents and messaging mean decals. Art you may want to take with you means mounted prints.
+## When does custom printed wallpaper make sense?
+Custom printed wallpaper makes sense when you want a full wall or a whole room covered with a repeating pattern, a texture or a large image, and the graphic will stay for years. It reads as part of the architecture rather than a sign on the wall.
+- Best for: lobbies, reception walls, conference rooms, restaurant dining rooms, hotel corridors and patient waiting areas
+- Durability: commercial printed wallcoverings are made to be wiped clean and to handle hallway traffic
+- Removability: designed as a long-term finish; peel-and-stick wallpaper versions are easier to remove
+- Pros: seamless full-wall coverage, a finished interior look, and easy repeating patterns across long walls
+- Cons: more surface prep, installation takes longer than decals, and it is harder to change than a mural or prints
+Commercial buildings often require wall finishes in corridors and exits to meet a flame-spread rating, commonly Class A under ASTM E84. Ask your landlord or facilities team before ordering, and we will match the material to the requirement.
+## When should you choose an adhesive vinyl wall mural?
+Choose an adhesive vinyl wall mural when one wall should carry a single bold image, such as a city skyline, a photo of your team, a product scene or a school mascot. The image is printed on self-adhesive vinyl and applied panel by panel.
+- Best for: feature walls, gyms and studios, school hallways, dealership showrooms, clinic waiting rooms and office break rooms
+- Sizes: we print up to 60 inches wide on a roll, so larger walls are tiled into panels with matched seams
+- Durability: a matte laminate cuts glare and protects the print; an anti-graffiti laminate suits schools and public areas
+- Pros: dramatic full-image coverage, faster installation than traditional wallpaper, and removable adhesive options for leased spaces
+- Cons: needs a smooth, cured painted wall; heavy texture, flat paint or fresh paint can reduce adhesion
+Murals are viewed up close, so the image matters. Plan for raster artwork at about 100 to 150 DPI at final size, or vector artwork, and we check every file before printing.
+## When are vinyl wall decals or cut lettering the better fit?
+Vinyl wall decals or cut lettering are the better fit when you want messaging or a logo on the wall without covering the whole surface. Each letter or shape is cut from vinyl, so the wall color shows through and the graphic looks painted on.
+- Best for: logos behind reception, mission and values statements, room names and directional arrows, motivational quotes in schools and gyms, and window-free branding
+- Durability: long-lasting indoors; cast vinyl conforms to slight wall texture better than thinner calendered vinyl
+- Removability: generally removable from cured paint, which makes decals popular for rented offices
+- Pros: crisp, clean look, low cost for the impact, quick installation and easy updates
+- Cons: works best with simple shapes and type, very fine detail and thin strokes are hard to cut and apply, and photos are not possible as cut vinyl
+For a logo with photos or gradients, a printed and contour-cut decal gives the same on-the-wall look with full color.
+## When are mounted prints on foam board, PVC, aluminum or acrylic best?
+Mounted prints are best when you want art or information panels that look framed and can be moved, replaced or taken to a new office. The print is bonded to a rigid board, then hung on the wall.
+- Foam board (3 mm or 6 mm): light and economical, good for indoor art and temporary displays
+- PVC: stiffer and more moisture resistant than foam board, good for hallways and long-term indoor panels
+- Aluminum composite: very flat and rigid, with a clean modern edge, suited to lobbies and showrooms
+- Acrylic: a glossy, glass-like face that makes photos look rich, often hung on standoffs for a gallery look
+- Pros: no wall prep, no adhesive on the wall, easy to rearrange, and each panel can be replaced on its own
+- Cons: covers only part of the wall, and larger panels need secure hanging hardware
+Mounted prints are the safest choice when a lease limits what can be applied to walls.
+## How do the four wall graphic options compare side by side?
+The four options differ most in coverage, removability and wall prep. Here is a quick comparison:
+- Coverage: wallpaper and murals cover a full wall; decals cover only the shapes; mounted prints cover the panel area
+- Look: wallpaper reads as an interior finish; murals as one large image; decals as painted-on lettering; mounted prints as framed art
+- Removability: decals and removable-adhesive murals come off cured paint; wallpaper is longer term; mounted prints come down with the hardware
+- Wall prep: wallpaper and murals need a smooth, clean, cured wall; decals need clean, cured paint; mounted prints need only solid anchors
+- Durability in busy areas: commercial wallcovering and laminated murals are strongest; decals and mounted prints are durable at normal touch height
+- Typical use: wallpaper for lobbies and corridors, murals for feature walls, decals for logos and wayfinding, mounted prints for art and information panels
+## What should you measure and prepare before ordering?
+Before ordering, measure the wall, note anything on it and check the surface. Good measurements are what make a wall graphic fit.
+- Measure width and height in inches at several points, since walls are rarely perfectly square
+- Note outlets, switches, thermostats, door frames and windows, with their positions
+- Check the paint: a smooth eggshell or satin finish takes adhesive vinyl best; flat, textured or freshly painted walls need a test first
+- Decide whether the graphic must be removable at the end of a lease
+- Gather artwork: vector logos, and photos large enough for the final size
+For larger installs we can measure the site, then send a proof showing exactly where seams, outlets and edges fall before production.`,
+  },
+  {
+    slug: "patient-education-brochure-printing-guide",
+    title: "How do you print patient education brochures for a medical practice? Size, paper, reading level and bilingual layout",
+    description: "A practical guide for clinics, dental offices and hospitals on patient education brochure sizes and folds, paper and coatings, plain-language reading level and type size, English and Spanish layouts, HIPAA and how many to print.",
+    date: '2026-12-03',
+    keywords: ["patient education brochure printing", "medical brochure printing", "clinic brochure size and paper", "bilingual patient education materials", "healthcare brochure printing Los Angeles"],
+    shortAnswer: "Most practices print patient education brochures as an 8.5 x 11 inch tri-fold on 80 lb or 100 lb matte text, which folds to about 3.67 x 8.5 inches and fits a standard 4 x 9 inch rack pocket. Write at about a 6th grade reading level or lower, set body text at 12 point or larger, and print one brochure per topic in English and Spanish versions so each can be updated on its own.",
+    related: [
+      { href: "/healthcare-printing-los-angeles", label: "Healthcare and medical printing in Los Angeles" },
+      { href: "/brochure-printing-los-angeles", label: "Brochure and booklet printing in Los Angeles" },
+      { href: "/guides/tri-fold-vs-bi-fold-vs-z-fold-vs-gate-fold-brochures", label: "Guide: which brochure fold should you choose?" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What size brochure fits a standard waiting room rack?", a: "An 8.5 x 11 inch tri-fold folds to about 3.67 x 8.5 inches, which fits the standard 4 x 9 inch rack pocket used in most waiting rooms." },
+      { q: "What reading level should patient materials be written at?", a: "The AHRQ Health Literacy Universal Precautions Toolkit recommends writing patient materials at about a 4th to 6th grade reading level, well below the 8th or 9th grade average for U.S. adults." },
+      { q: "Do you need a BAA to print general patient brochures?", a: "No, a general education brochure contains no protected health information, so a business associate agreement is only needed when a job uses patient names, addresses or other PHI, such as personalized recall mailers." },
+      { q: "Should English and Spanish be in one brochure or two?", a: "Two separate versions are usually easier to read and keep in stock, while a side-by-side or flip format works when you want one piece to serve every patient." },
+      { q: "How many brochures should a practice print at once?", a: "Print about what you expect to hand out before the content is next reviewed, often a few hundred per topic with digital printing, so outdated pieces do not sit in storage." },
+    ],
+    body: `Patient education brochures do a lot of quiet work in a practice. They explain a procedure, a diagnosis or aftercare when the visit is over and the patient has questions. We print brochures, pamphlets and bilingual English and Spanish materials for hospitals, clinics, dental offices, hospices and home health agencies, and these are the decisions that make them useful.
+## What should a patient education brochure include?
+A patient education brochure should cover one topic and answer the questions patients ask after they leave. Trying to cover several conditions in one piece makes it longer and harder to follow.
+- A clear title that names the condition, procedure or instruction in plain words
+- What it is, in two or three short sentences
+- What the patient should do, as numbered steps or a short checklist
+- Warning signs and when to call the office or go to urgent care, set apart so they are easy to find
+- Practice name, phone number, address and website, plus a QR code for longer information or videos
+- A revision code or date on the back panel, such as Rev. 12/2026, so staff can spot outdated copies
+Simple diagrams and photos help more than decorative images. A drawing of a wound dressing or a pill schedule table explains faster than a paragraph.
+## What size and fold work best for a clinic brochure?
+The most common choice is an 8.5 x 11 inch sheet folded into a tri-fold, which gives six panels and folds to about 3.67 x 8.5 inches. That finished size fits the 4 x 9 inch rack pockets found in most waiting rooms and exam rooms.
+- 8.5 x 11 tri-fold: six panels, the standard for single-topic education and service overviews
+- 8.5 x 14 tri-fold or 11 x 17 bi-fold: more room for detailed aftercare or a program overview
+- 8.5 x 11 bi-fold: four larger panels, good for bigger type for older patients
+- 4 x 9 rack card: a single card for a short topic, such as flu shot reminders or a new service
+- Saddle-stitched booklet: for long material such as surgery preparation or a maternity guide, from 8 pages up
+If a brochure needs to be mailed, check the folded size and tabbing requirements first, since self-mailers have specific postal rules.
+## What paper should a patient brochure be printed on?
+Most patient brochures print best on matte coated text stock, because it shows photos and diagrams clearly without the glare that makes reading hard under clinic lighting.
+- 80 lb matte text: light and economical for high-volume handouts
+- 100 lb matte or gloss text: a sturdier feel that holds up better in racks
+- 100 lb cover: a heavier rack card or brochure that stands upright and survives repeated handling
+- Uncoated stock: the best choice when patients or staff write on the piece, such as a medication log or appointment record
+- Aqueous coating: a clear protective layer that reduces scuffing and fingerprints in busy waiting rooms
+If patients write dates or doses on the brochure, keep that panel writable. Matte coated paper takes a ballpoint pen, but gloss tends to smear, and pencil works only on uncoated paper.
+## How do you make a brochure easy for patients to read?
+Make it easy to read by writing in plain language at a low reading level and setting the type large. The AHRQ Health Literacy Universal Precautions Toolkit notes that the average U.S. adult reads at an 8th or 9th grade level and recommends patient materials at about a 4th to 6th grade level.
+- Use short sentences and everyday words, and explain any medical term the first time it appears
+- Set body text at 12 point or larger, and larger still for older patients or vision-related topics
+- Left-align text, leave generous white space, and avoid long blocks of all capital letters or italics
+- Use clear headings phrased as questions patients ask, such as What should I do after my procedure?
+- Keep strong contrast, such as dark text on a white or very light background, and avoid text over photos
+- Put the most important action on the front or first inside panel, not at the end
+Read the draft aloud or run it through a readability checker before printing. It is far cheaper to fix wording at proof than to reprint.
+## How should a bilingual English and Spanish brochure be laid out?
+A bilingual brochure works best when each language gets equal space and the same structure, so patients and staff can match sections easily. There are three common layouts:
+- Separate versions: one English and one Spanish brochure with identical design, the clearest option and the easiest to stock by demand
+- Side-by-side: English and Spanish columns on the same panels, which keeps both together but halves the space for each
+- Flip format: English reads from one cover and Spanish from the other, which works well for booklets
+Spanish text usually runs longer than the English original, so leave room in the layout instead of shrinking the type. Use a professional medical translation, and have a fluent staff member review it, since terms and reading level matter as much in Spanish as in English. We set dual-language layouts regularly and balance the typography so neither language looks secondary.
+## Do patient brochures fall under HIPAA?
+General patient education brochures do not fall under HIPAA, because they contain no protected health information. A brochure about knee replacement recovery or dental implants is the same for every patient, so it can be printed like any other marketing piece.
+HIPAA applies when a print job uses patient data. That includes personalized recall and reminder mailers, statements, appointment letters with names and addresses, and any file that lists patients. For those jobs, your print vendor should sign a business associate agreement before receiving files, and data should be handled and destroyed securely. We sign BAAs before any work that involves PHI.
+Keeping the two apart also simplifies ordering. Education brochures can be reordered quickly by staff, while PHI jobs follow your privacy procedures.
+## How many brochures should you print, and how do you keep them current?
+Print about what you expect to hand out before the content will next be reviewed. Medical guidance, phone numbers and services change, and a box of outdated brochures is a compliance risk as well as a waste.
+- Short runs of a few hundred per topic are economical with digital printing, and our minimum is 100 pieces
+- Larger runs in the thousands, such as a hospital service line overview, are often better value on offset presses
+- Keep a simple list of every brochure with its revision code, owner and review date
+- Review clinical content at least yearly, or whenever guidelines, providers or locations change
+- Store print-ready files with us so reorders match the last approved version exactly
+A small, current library of single-topic brochures serves patients better than one large piece that goes out of date.`,
+  },
+  {
     slug: "eddm-vs-targeted-direct-mail-which-to-choose",
     title: "EDDM vs targeted direct mail: which should a Los Angeles business use?",
     description: "How Every Door Direct Mail (EDDM) and addressed, list-based direct mail compare on targeting, piece size, postage class, list work and typical use, with a clear pick for restaurants, clinics, dealerships, schools and service businesses.",
@@ -382,6 +608,7 @@ Export a print PDF with fonts embedded and 0.125 inch bleed. We check every file
     related: [
       { href: "/large-format-printing-los-angeles", label: "Large format printing and window graphics in Los Angeles" },
       { href: "/guides/coroplast-vs-foam-board-vs-pvc-vs-aluminum-signs", label: "Guide: coroplast vs foam board vs PVC vs aluminum signs" },
+      { href: "/guides/custom-wallpaper-vs-wall-murals-vs-wall-decals-vs-mounted-prints", label: "Guide: wallpaper vs murals vs wall decals vs mounted prints" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -813,6 +1040,7 @@ If you send equal panels, we correct the widths and send a proof showing how the
       { href: "/flyer-printing-los-angeles", label: "Flyer printing in Los Angeles" },
       { href: "/guides/digital-vs-offset-printing-which-to-choose", label: "Guide: digital vs offset printing" },
       { href: "/guides/postcard-sizes-4x6-vs-5x7-vs-6x9-vs-6x11", label: "Guide: which postcard size to mail" },
+      { href: "/guides/coated-vs-uncoated-paper-gloss-vs-matte-vs-uncoated", label: "Guide: coated vs uncoated paper" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -1602,6 +1830,7 @@ A standard US business card is 3.5 x 2 inches. Set up your file at 3.75 x 2.25 i
       { href: "/healthcare-printing-los-angeles", label: "Healthcare and dental printing" },
       { href: "/carbonless-forms-printing-los-angeles", label: "Carbonless form printing in Los Angeles" },
       { href: "/guides/hipaa-print-vendor-business-associate-agreement", label: "Guide: HIPAA and your print vendor" },
+      { href: "/guides/patient-education-brochure-printing-guide", label: "Guide: printing patient education brochures" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
