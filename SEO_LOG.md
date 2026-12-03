@@ -325,5 +325,7 @@ Next Thursday (2026-12-10): set B. (2026-12-03 ran set A.)
 
 **Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 (guide list generated from guides.ts); sitemap.xml 200, 27 guides before this deploy, every URL has a lastmod.
 
+**Deploy:** commit 4961fd2 deployed; all 3 new guides return 200, show lastmod 2026-12-03 in sitemap.xml (30 guides) and are listed in llms.txt. Indexing requests left to the daily indexing task.
+
 **Mention action suggested:** Google Business Profile is the source of 7 of the 17 AI answers this month. In the Artistic Printing profile (business.google.com): keep "Commercial printer" as the primary category and add "Print shop" and "Sign shop" if missing, add Services entries for NCR / carbonless forms, medical and dental forms, banners and business cards, and upload 3 photos of finished carbonless form books and banners.
 
