@@ -42,6 +42,9 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 | /guides/coated-vs-uncoated-paper-gloss-vs-matte-vs-uncoated | coated vs uncoated paper: gloss vs matte vs uncoated (comparison; writability, laser/inkjet) |
 | /guides/custom-wallpaper-vs-wall-murals-vs-wall-decals-vs-mounted-prints | custom office wall graphics: wallpaper vs mural vs wall decals vs mounted prints (comparison; "custom office art los angeles") |
 | /guides/patient-education-brochure-printing-guide | patient education / medical brochure printing (size, paper, reading level, bilingual) |
+| /guides/banner-sizes-grommets-vs-pole-pockets-vs-wind-slits | standard banner sizes / grommets vs pole pockets vs wind slits (comparison; banner finishing) |
+| /guides/rack-cards-vs-brochures-vs-flyers | rack cards vs brochures vs flyers (comparison; rack card size) |
+| /guides/variable-data-printing-how-it-works | variable data printing (what it is, examples, data file setup, VDP vs static) |
 | Landing pages (Firestore) | healthcare, hospitality, education, automotive printing LA; banner, large format, business card, brochure, flyer printing LA |
 
 ## AI visibility panel (created on first Thursday run)
@@ -328,4 +331,45 @@ Next Thursday (2026-12-10): set B. (2026-12-03 ran set A.)
 **Deploy:** commit 4961fd2 deployed; all 3 new guides return 200, show lastmod 2026-12-03 in sitemap.xml (30 guides) and are listed in llms.txt. Indexing requests left to the daily indexing task.
 
 **Mention action suggested:** Google Business Profile is the source of 7 of the 17 AI answers this month. In the Artistic Printing profile (business.google.com): keep "Commercial printer" as the primary category and add "Print shop" and "Sign shop" if missing, add Services entries for NCR / carbonless forms, medical and dental forms, banners and business cards, and upload 3 photos of finished carbonless form books and banners.
+
+---
+
+## 2026-12-05 (Sat)
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Nov 6 to Dec 3):
+- Clicks 25 (22 last run), impressions 3.72K (3.24K), CTR 0.7% (0.7%), avg position 25.6 (25.9)
+- Generative AI report: 457 AI feature impressions (402 last run), 4 AI feature clicks (3). By page: menus guide 72, NCR guide 51, program guide 51, matte/gloss guide 50, sign materials guide 37, digital/offset guide 35, / 23 (3 clicks), padded/booked 18, dental 17, statement 17, /healthcare 10 (1 click)
+- Top pages: / 486 imp (12 clicks, pos 31.1), /about 423 (8.2, 2 clicks; mostly the unrelated Elmont NY query), statement guide 422 (16.4), matte/gloss guide 309 (22.3, 3 clicks), /healthcare 275 (64.9, 1 click), /education 226 (52.2), menus guide 207 (7.1, 1 click), program guide 178 (8.4, 1 click), /hospitality 175 (48.9, 1 click), sign materials 173 (21.4), /contact 147 (9.0, 2 clicks), NCR 143 (7.2), digital/offset 118 (6.5), padded/booked 95 (6.6, 1 click), thickness 95 (19.1), dental 87 (24.4), vinyl/mesh 70 (26.3), event displays 58 (9.2), dealership 55 (6.3, 1 click), /automotive 54 (40.8)
+- Opportunity queries (pos 5-25): statement cluster ("statement printing and mailing" 170 imp pos 13.3, "statement mailing" 56 at 19.1, "statement printing" 52 at 22.3, "statement printing and mailing services" 13 at 19.5, "printing and mailing statements" 10 at 15.3, "arm statement letter printing" 11 at 14.4, "statement insert printing" 8 at 5.0), snap-set cluster ("snapset forms" 14 at 9.4, "snapset form printing" 12 at 8.1, "snap out form" 7 at 9.9), "school and sporting events vinyl banner printing los angeles" 14 (14.8), "educational print fulfillment los angeles ca" 14 (18.6), "foam pvc vs aluminum composite" 7 (13.0), "printing for auto dealerships" 9 (15.8), "how do i choose between a retractable banner stand and a tabletop display?" 9 (5.7)
+- Dec 17 refresh candidates confirmed: statement guide (422 imp, pos 16.4), matte/gloss ("matte or glossy business cards" 24 imp pos 55 plus variants), vinyl/mesh ("mesh banner vs vinyl banner" 21 at 53), sign materials ("is coroplast waterproof" 13 at 41, "what is coroplast signs" 15 at 93), dental (fix queue)
+- Indexing (report dated 11/29): 28 indexed, 8 not indexed (1 x 404 old spam URL, 7 x crawled - currently not indexed; unchanged). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics (dashboard, last 7 days): 78 visitors (+32%), 141 page views (+13%), bounce 69%. Top pages: / 28, Pantone guide 13, /contact 11, /services 7, /portfolio 6. Referrers: google.com 13, bing.com 3, duckduckgo.com 2, Microsoft Teams link 2.
+- AI referral traffic (last 7 days): 0 from chatgpt.com, perplexity.ai, copilot.microsoft.com, gemini.google.com and claude.ai (previous 7 days: 0).
+
+**Guides published** (2026-12-05):
+- What size banner do you need, and should it have grommets, pole pockets or wind slits? (comparison; uses the 2x4 / 3x6 / 4x8 / 4x10 sizes, 16 ft continuous width, 13 oz / 18 oz / 8 oz mesh, grommets every 2 ft, pole pockets, wind slits, reinforced corners and 100 DPI / 300 DPI quarter-scale facts on the live banner page)
+- Rack cards vs brochures vs flyers: which handout should you print? (comparison; uses the 4 x 9 rack cards on the live flyer page)
+- What is variable data printing, and when is it worth it? (uses the variable data addressing, presort and CASS facts on the live flyer page; includes a VDP vs static vs hybrid comparison)
+- Cross-links: vinyl/mesh guide -> banner sizes guide; brochure fold guide -> rack card guide; EDDM guide -> variable data guide.
+
+**Refreshed:** none. Oldest guides are from 2026-11-17 (18 days); the refresh rule needs 30+ days. First eligible Dec 17.
+
+**AI visibility fix queue:**
+- Done: carbonless landing page now has a fuller spec list (8.5 x 11, 8.5 x 14, 5.5 x 8.5, 4.25 x 5.5 sizes; CB/CFB/CF paper and part colors; glue edge), a "What sizes do carbonless forms come in?" FAQ (also in FAQPage schema), and a link to the NCR "how many parts" guide next to the formats guide link.
+- Still queued for Dec 17+: dental checklist guide refresh (direct-answer opening for "dental office printing", patient handouts and appointment cards section, link to patient brochure guide).
+
+**Saturday pass / proposed landing-page updates (new batch "SEO meta 2026-12-05" in src/lib/page-content-updates.ts, apply at /admin/content-update):**
+- industry-hospitality-printing-los-angeles: title "Hospitality & Restaurant Printing Services in LA" (175 imp, pos 48.9; "hospitality printing solutions" / "restaurant printing services" / "hospitality printing services")
+- industry-automotive-printing-los-angeles: title "Auto Dealership & Automotive Printing Services in LA" (54 imp, pos 40.8)
+- Titles only: these two docs' metaDescription is pinned at render time by the client-removals batch (CLIENT_CORRECTIONS uses the seed value), so a description change would need the seed edited too.
+- Still not applied (live titles unchanged): batches "SEO meta 2026-11-21" (banner, business cards) and "SEO meta 2026-11-28" (education, healthcare). One apply run covers all six.
+- Older guides already meet the AI citation rules (checked 2026-11-28); internal links added as listed above.
+
+**AI visibility:** not run (Thursdays only). Next Thursday (2026-12-10): set B.
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 and lists all 33 guides; sitemap.xml 200, 33 guides, every URL has a lastmod.
+
+**Deploy:** commit 08e7d84 deployed; all 3 new guides return 200, show lastmod 2026-12-05 in sitemap.xml and are listed in llms.txt; carbonless page shows the new spec rows. Indexing requests left to the daily indexing task.
+
+**Mention action suggested:** Google Business Profile is still the main AI answer source. In business.google.com > Edit products, add 4 products with a photo and a link each: Carbonless NCR forms (/carbonless-forms-printing-los-angeles), Vinyl and mesh banners (/banner-printing-los-angeles), Business cards (/business-card-printing-los-angeles), Rack cards and flyers (/flyer-printing-los-angeles).
 
