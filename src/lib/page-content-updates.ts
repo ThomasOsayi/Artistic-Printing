@@ -96,6 +96,26 @@ export const CONTENT_UPDATES: ContentUpdate[] = [
         'Medical and healthcare printing in LA: patient intake and NCR forms, consents, prescription pads, signage and bilingual materials. HIPAA-aware, BAA available.',
     },
   },
+  // ─── Batch: SEO meta for weak-CTR industry pages (2026-12-05) ────────
+  // Hospitality: 175 imp, 1 click, pos ~49 ("hospitality printing solutions" 46 imp pos 57,
+  // "restaurant printing services" 29 pos 58, "hospitality printing services" 11 pos 63).
+  // Automotive: 54 imp, 0 clicks, pos ~41 ("automotive printing services" pos 60,
+  // "printing for auto dealerships" pos 16). Titles only: metaDescription on these two docs is
+  // pinned at render time by the client-requested removals batch below (CLIENT_CORRECTIONS).
+  {
+    id: 'industry-hospitality-printing-los-angeles',
+    label: 'Hospitality (SEO meta 2026-12-05)',
+    fields: {
+      metaTitle: 'Hospitality & Restaurant Printing Services in LA',
+    },
+  },
+  {
+    id: 'industry-automotive-printing-los-angeles',
+    label: 'Automotive (SEO meta 2026-12-05)',
+    fields: {
+      metaTitle: 'Auto Dealership & Automotive Printing Services in LA',
+    },
+  },
   // ─── Batch: client-requested removals (Dec 2026) ─────────────────────
   // Also applied at render time (see CLIENT_CORRECTIONS below) so the live
   // site is correct even before this batch is run from /admin.

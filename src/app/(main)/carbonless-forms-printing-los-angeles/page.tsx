@@ -32,10 +32,12 @@ const PARTS = [
 ]
 
 const SPECS = [
-  { label: 'Sizes', value: 'Letter, legal, half letter, custom' },
+  { label: 'Sizes', value: '8.5 x 11 letter, 8.5 x 14 legal, 5.5 x 8.5 half letter, 4.25 x 5.5 quarter, custom' },
+  { label: 'Paper', value: 'CB top, CFB middle, CF bottom sheets in white, canary, pink and goldenrod' },
   { label: 'Ink', value: 'Black, two color, or full color on the top sheet' },
   { label: 'Numbering', value: 'Sequential, usually in red, any start number' },
   { label: 'Finishing', value: 'Perforation, hole drilling, padding, books with covers' },
+  { label: 'Glue edge', value: 'Top or left edge, chosen by how the sets are torn off and filed' },
   { label: 'Turnaround', value: 'Most reorders 24 to 48 hrs [confirm]', hi: true },
   { label: 'Minimum', value: '[Confirm with Estevan]', hi: true },
 ]
@@ -56,6 +58,7 @@ const WHO = [
 const FAQS = [
   { q: 'What does NCR mean?', a: 'No Carbon Required. Each sheet is coated so writing on the top copy transfers to the sheets underneath, with no carbon paper in between.' },
   { q: 'How many parts do I need?', a: 'One copy for every person who keeps the form. Customer plus office is two part; add a third for a file or another department.' },
+  { q: 'What sizes do carbonless forms come in?', a: 'The common sizes are 8.5 x 11 letter, 5.5 x 8.5 half letter and 4.25 x 5.5 quarter letter, with 8.5 x 14 legal for longer forms. Custom sizes can be cut to fit a clipboard, register or envelope.' },
   { q: 'Can you number each set?', a: 'Yes. Tell us the starting number and every set is numbered in sequence, so a missing receipt or ticket is easy to spot.' },
   { q: 'Can I run carbonless forms through my office printer?', a: 'Only if they are made on laser-compatible carbonless stock and supplied as loose collated sets. Padding glue and book bindings will not feed through a printer.' },
   { q: 'Is there a minimum order?', a: '[Confirm minimum quantity with Estevan.]' },
@@ -151,7 +154,10 @@ export default function CarbonlessPage() {
         <div className="ap-wrap">
           <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'end', gap: 24, marginBottom: 36 }}>
             <h2 className="ap-d" style={{ margin: 0, fontSize: 'clamp(52px, 6vw, 100px)' }}>Three ways to bind them</h2>
-            <Link href="/guides/padded-vs-booked-vs-snap-set-carbonless-forms" className="ap-link">Read the guide: padded vs booked vs snap-set</Link>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 24 }}>
+              <Link href="/guides/ncr-carbonless-forms-how-many-parts" className="ap-link">Guide: 2, 3 or 4 part?</Link>
+              <Link href="/guides/padded-vs-booked-vs-snap-set-carbonless-forms" className="ap-link">Read the guide: padded vs booked vs snap-set</Link>
+            </div>
           </div>
           <div className="ap-grid ap-cols-3">
             {FORMATS.map((f) => (

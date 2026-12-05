@@ -18,6 +18,189 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "banner-sizes-grommets-vs-pole-pockets-vs-wind-slits",
+    title: "What size banner do you need, and should it have grommets, pole pockets or wind slits?",
+    description: "Standard vinyl banner sizes (2 x 4, 3 x 6, 4 x 8, 4 x 10 ft) matched to viewing distance and mounting spot, plus a side-by-side comparison of grommets, pole pockets, wind slits and hemmed edges so you order the right finishing the first time.",
+    date: '2026-12-05',
+    keywords: ["standard banner sizes", "what size banner do i need", "grommets vs pole pockets", "banner wind slits", "banner finishing options", "vinyl banner sizes los angeles"],
+    shortAnswer: "Most businesses order a 3 x 6 ft banner for storefronts and events, a 2 x 4 ft banner for tables and indoor walls, and a 4 x 8 or 4 x 10 ft banner for fences and building fronts seen from the street. Choose grommets when you will tie or hook the banner to a fence, wall or frame, pole pockets when it slides onto a pole or street-light bracket, and wind slits only when a solid vinyl banner must hang in an exposed spot and mesh is not an option.",
+    related: [
+      { href: "/banner-printing-los-angeles", label: "Vinyl and mesh banner printing in Los Angeles" },
+      { href: "/guides/vinyl-vs-mesh-banners-school-fences-sports-fields", label: "Guide: 13 oz vinyl vs mesh banners" },
+      { href: "/guides/retractable-banner-vs-x-banner-vs-tabletop-vs-step-and-repeat", label: "Guide: retractable banner vs X-banner vs tabletop display" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What is the most common banner size?", a: "A 3 x 6 ft banner is the most common size for storefronts, grand openings and event booths because it reads from across a parking lot and still fits most walls and fences." },
+      { q: "How far apart should grommets be on a banner?", a: "The usual spacing is one grommet every 2 feet along the edges plus one in each corner, which is how we finish our vinyl banners as standard." },
+      { q: "Do wind slits stop a banner from tearing?", a: "Wind slits relieve some pressure on a solid vinyl banner, but they weaken the material and leave flaps in the graphic, so mesh vinyl is the better fix for a windy fence." },
+      { q: "What size pole pocket do I need?", a: "Measure the outside diameter of your pole and add about an inch, so a 1 inch pole usually gets a 2 inch pocket and a 2 inch pole gets a 3 inch pocket." },
+      { q: "What resolution should banner artwork be?", a: "Vector artwork is best; raster files should be about 100 DPI at full size, or 300 DPI at quarter scale, since banners are viewed from a distance." },
+    ],
+    body: `Banner orders go wrong in two places: the size was picked without thinking about distance, or the finishing does not match how the banner will be hung. We print 13 oz scrim vinyl, 18 oz heavy-duty vinyl and 8 oz mesh banners, finished with hemmed edges and grommets every 2 feet as standard, with pole pockets, wind slits and reinforced corners when the mounting calls for them.
+## What are the standard vinyl banner sizes?
+The standard sizes are 2 x 4 ft, 3 x 6 ft, 4 x 8 ft and 4 x 10 ft, and almost every business banner falls into one of them. They follow a 1:2 or 2:5 ratio, which suits a short headline plus a logo or phone number, and they cut efficiently from common vinyl roll widths, so they cost less per square foot than odd shapes.
+- 2 x 4 ft: table fronts, indoor walls, classroom and lobby announcements
+- 3 x 6 ft: storefront windows and awnings, grand openings, booths, school events
+- 4 x 8 ft: fences, parking lot frontage, building walls viewed from the sidewalk
+- 4 x 10 ft: sports field fences, construction fences, long building fronts
+- Larger: we print custom widths up to 16 ft continuous, with bigger pieces seamed
+Vertical banners use the same dimensions turned on end, such as 2 x 6 ft for light pole and doorway banners. If your space is an odd size, measure it and we will cut to fit rather than force a standard.
+## How do you choose a banner size for viewing distance?
+Start with how far away people will be when they read it, because letter height, not banner size, is what makes a banner readable. A common sign-industry rule of thumb is about 1 inch of letter height for every 10 feet of viewing distance for good readability.
+- Read from 10 to 20 ft (a lobby, booth or table): 2 to 3 inch letters, so a 2 x 4 ft banner works
+- Read from 30 to 50 ft (a parking lot or across a gym): 4 to 6 inch letters, so plan on 3 x 6 ft
+- Read from 75 to 100 ft (a street or sports field): 8 to 10 inch letters, so plan on 4 x 8 ft or larger
+- Read from a passing car: keep it to about 7 words or fewer and size up one step
+Then check the mounting spot. Measure between the actual tie points, such as fence posts or wall anchors, and leave a few inches of slack on each side for ties. A banner that is a little smaller than the space hangs tighter and lasts longer than one squeezed in.
+## Grommets vs pole pockets vs wind slits: what is the difference?
+The difference is how the banner attaches and how it handles wind. Here is how the common finishing options compare side by side.
+- Grommets: brass or nickel rings set in the hem. Best for fences, walls and frames with zip ties, bungees or rope. Durability is high when the hem is reinforced. Pros: fast to hang, works almost anywhere. Cons: wind loads concentrate at each ring.
+- Pole pockets: a sewn or welded sleeve along the top, bottom or both. Best for pole banners, street-light brackets and A-frames. Durability is high, with wind spread across the whole edge. Pros: clean, flat display with no visible hardware. Cons: you need the right pole diameter.
+- Wind slits: half-moon cuts through the graphic. Best for solid vinyl that must hang in a breezy spot. Durability is moderate. Pros: some pressure relief. Cons: flaps break up the image, and the vinyl is weaker.
+- Hemmed edges: the edge folded and welded or sewn. Best for every outdoor banner. Pros: stops fraying and anchors grommets. Cons: none worth skipping it for.
+## Which finishing should you choose for your banner?
+Choose the finishing from where the banner will hang, not from the price. Most of our customers need grommets every 2 feet and nothing else, but a few mounting spots call for something different.
+- Chain-link fence or sports field: grommets every 2 feet on 8 oz mesh, with zip ties at every grommet
+- Building wall or under an awning: grommets in the corners and every 2 feet on 13 oz vinyl
+- Light pole or street-light bracket: top and bottom pole pockets, usually on 18 oz vinyl for long outdoor use
+- Indoor gym, lobby or stage: grommets or a top pole pocket with a dowel, on 13 oz vinyl
+- Exposed spot where mesh will not work: 18 oz vinyl with wind slits and reinforced corners
+- Long-term or permanent outdoor display: 18 oz heavy-duty vinyl with reinforced corners
+If the banner goes on a fence that catches real wind, mesh is the better fix than wind slits. Mesh lets air pass through the whole banner instead of a few cuts, and the graphic stays intact.
+## How should you set up artwork for a vinyl banner?
+Set up the file at full size, or at an exact scale, with the finishing in mind. Vector artwork from Illustrator or a PDF with vector type is ideal because it scales without losing sharpness. For photos, about 100 DPI at full size is enough for a banner seen from a distance, or 300 DPI if you build the file at quarter scale.
+- Keep text and logos at least 2 inches in from every edge so hems and grommets do not cut into them
+- Add about 3 inches of clear space along any edge that gets a pole pocket, so the sleeve does not swallow the design
+- Use high contrast, such as dark type on a light background or the reverse, for outdoor readability
+- Convert fonts to outlines or embed them, and use CMYK color with Pantone references for brand colors
+- Leave out fine script fonts and thin lines under about a quarter inch, which disappear at distance
+Send what you have and we will tell you honestly whether it will hold up at size before anything prints.`,
+  },
+  {
+    slug: "rack-cards-vs-brochures-vs-flyers",
+    title: "Rack cards vs brochures vs flyers: which handout should you print?",
+    description: "A side-by-side comparison of 4 x 9 rack cards, tri-fold brochures and 8.5 x 11 flyers: best uses, paper stocks, how they fit display racks and counters, and which to choose for hotels, clinics, restaurants, schools and dealerships.",
+    date: '2026-12-05',
+    keywords: ["rack cards vs brochures", "rack card vs flyer", "rack card size", "rack card printing los angeles", "brochure or flyer which is better", "lobby handouts"],
+    shortAnswer: "Print rack cards when the piece will sit in a display rack or on a hotel, clinic or visitor counter and needs to sell one offer at a glance; print a tri-fold brochure when people need several sections of detail they will take home and read; print a flyer when you are posting, handing out or mailing a single announcement quickly and cheaply. A standard rack card is 4 x 9 inches, which is also the size of a folded 8.5 x 11 tri-fold brochure, so both fit the same racks.",
+    related: [
+      { href: "/flyer-printing-los-angeles", label: "Flyer, rack card and direct mail printing in Los Angeles" },
+      { href: "/brochure-printing-los-angeles", label: "Brochure and booklet printing in Los Angeles" },
+      { href: "/guides/tri-fold-vs-bi-fold-vs-z-fold-vs-gate-fold-brochures", label: "Guide: tri-fold vs bi-fold vs Z-fold brochures" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What size is a rack card?", a: "A standard rack card is 4 x 9 inches, sized to fit the pockets of common literature racks and the same size as a tri-fold brochure when folded." },
+      { q: "What paper is best for rack cards?", a: "Rack cards are usually printed on 14 pt or 16 pt card stock, or 100 lb cover, so they stand upright in a rack without curling." },
+      { q: "Will a tri-fold brochure fit in a rack card holder?", a: "Yes, an 8.5 x 11 sheet folded into a tri-fold finishes at about 3.67 x 8.5 inches, which fits a standard 4 x 9 rack pocket." },
+      { q: "Is a flyer cheaper than a rack card?", a: "Usually yes per piece, because a flyer can run on lighter text stock with no folding, while a rack card needs thicker card stock to stand up in a rack." },
+      { q: "Can a rack card be mailed?", a: "Yes, a 4 x 9 card on heavy stock can mail as a letter-size piece, but check thickness and USPS size rules with us before you design it for mail." },
+    ],
+    body: `Rack cards, brochures and flyers often carry the same message, but they work in very different places. Picking the wrong one means a brochure no one opens, or a flyer flopping over in a lobby rack. We print all three, including 4 x 9 rack cards on our flyer line and folded brochures on gloss, matte and uncoated stocks, so here is how we help customers choose.
+## What is the difference between a rack card, a brochure and a flyer?
+The difference is format and job. A rack card is a single, unfolded card built to stand in a display rack and sell at a glance. A brochure is folded into panels so it can carry more organized detail. A flyer is a single flat sheet meant to be posted, handed out or mailed.
+- Rack card: 4 x 9 inches, one card, printed on one or both sides, on 14 pt to 16 pt stock or 100 lb cover
+- Brochure: most often an 8.5 x 11 sheet tri-folded to about 3.67 x 8.5 inches, giving 6 panels, on 80 lb or 100 lb text
+- Flyer: usually 8.5 x 11 or 5.5 x 8.5 inches, flat, on 70 lb or 100 lb text up to 100 lb cover
+In short, a rack card earns the first look, a brochure answers the second round of questions, and a flyer spreads a single announcement as widely as possible.
+## When should you choose a rack card?
+Choose a rack card when the piece will be picked up from a display, not handed over by a person. The tall 4 x 9 shape is made for literature racks, so the top 3 inches do the selling: that is the part people see above the pocket.
+- Best for: hotel lobbies, visitor centers, clinic and dental waiting rooms, dealership service desks, tour and attraction counters
+- Typical use: one service, one offer, one event series, or a menu of services with a phone number and QR code
+- Durability: high, since 14 pt or 16 pt card stock stands upright and survives handling
+- Pros: stands out in a rack, quick to read, sturdy, works as a takeaway or a counter card
+- Cons: limited space, roughly two short paragraphs or a few bullets a side, so detail gets cut
+Put the logo and headline in the top third, keep the back for details and a call to action, and leave a little margin on the bottom since rack pockets hide the lower edge until someone pulls the card out.
+## When should you choose a brochure?
+Choose a brochure when the reader needs real detail and will take it home to decide. Folding gives the content structure: a cover, an inside spread for the main story, and a back panel for contact details and a map.
+- Best for: patient education, service menus with pricing tiers, school enrollment, hotel amenities, contractor and B2B services
+- Typical use: several services or steps, FAQs, photos with captions, a comparison table, a tear-off reply card
+- Durability: medium, as text weight paper folds cleanly but creases with heavy handling; 100 lb text or a light cover stock helps
+- Pros: room for 6 panels of content, feels more substantial, fits the same 4 x 9 racks as a rack card when tri-folded
+- Cons: costs more per piece because of folding and scoring, and only works if the cover earns the open
+Use a tri-fold for most racks and counters. A bi-fold or gate fold gives more space but no longer fits a 4 x 9 pocket, so match the fold to where it will be displayed.
+## When should you choose a flyer?
+Choose a flyer when speed, reach and cost per piece matter more than shelf life. A flat sheet is the cheapest and fastest of the three to print, which makes it the right tool for time-limited announcements.
+- Best for: grand openings, sales, events, school notices, bulletin boards, door-to-door drops and mailers
+- Typical use: one message, date, location and call to action, printed in larger quantities
+- Durability: low to medium, as 70 lb or 100 lb text curls in a rack; 100 lb cover or 14 pt holds up better
+- Pros: lowest cost per piece, simple to design, works posted, handed out or mailed
+- Cons: flops over in racks, gets folded or tossed quickly, and looks less premium than card stock
+If a flyer needs to sit on a counter, print it on 100 lb cover or 14 pt card stock instead of text weight. Or cut it down to a 4 x 9 rack card and keep the 8.5 x 11 version for posting.
+## Which should you print for your business?
+Pick by where the piece lives and how much the reader needs to know. Many of our customers end up printing two: a rack card or flyer that gets attention and a brochure for people who want details.
+- Hotel or visitor counter: rack cards, one per attraction, offer or service
+- Clinic or dental waiting room: tri-fold brochures for treatments and patient education, plus a rack card for new-patient offers
+- Restaurant: flyers for events and catering, rack cards for the host stand and nearby hotel lobbies
+- School front office: flyers for events and notices, brochures for enrollment and programs
+- Dealership service desk: rack cards for service specials, brochures for warranty and financing details
+- Neighborhood campaign: flyers or postcards, since they are the cheapest to distribute or mail
+For racks, keep the key message in the top 3 inches whichever format you choose. For mail, ask us about size and thickness limits before you design, so the piece qualifies for the postage rate you expect.`,
+  },
+  {
+    slug: "variable-data-printing-how-it-works",
+    title: "What is variable data printing, and when is it worth it?",
+    description: "How variable data printing personalizes names, addresses, numbers, codes and images on each printed piece, what data file and artwork setup it needs, and when it beats a single static version for mailers, tickets, badges and forms.",
+    date: '2026-12-05',
+    keywords: ["variable data printing", "what is variable data printing", "variable data printing examples", "personalized direct mail printing", "variable data printing los angeles", "numbered ticket printing"],
+    shortAnswer: "Variable data printing (VDP) is digital printing where text, numbers, codes or images change from one piece to the next, pulled from a spreadsheet, so every postcard, letter, ticket or badge in a run can be different without slowing the press. It is worth it when each piece needs a unique address, name, number, QR or promo code, or a version for a specific location or audience.",
+    related: [
+      { href: "/flyer-printing-los-angeles", label: "Flyer and direct mail printing in Los Angeles" },
+      { href: "/guides/eddm-vs-targeted-direct-mail-which-to-choose", label: "Guide: EDDM vs targeted direct mail" },
+      { href: "/guides/digital-vs-offset-printing-which-to-choose", label: "Guide: digital vs offset printing" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What file do I need for variable data printing?", a: "Send a spreadsheet, usually a CSV or Excel file, with one row per printed piece and one column per field, such as first name, address, ticket number or promo code." },
+      { q: "Can variable data be printed on offset presses?", a: "Not directly, because offset plates print the same image every time, so variable data is added on a digital press, either for the whole piece or as an imprint on offset shells." },
+      { q: "Does variable data printing cost more?", a: "It costs a little more than a static digital run for data setup and proofing, but it usually costs less than printing several separate versions and improves response on mailed pieces." },
+      { q: "Is variable data the same as mail merge?", a: "It works on the same idea as a mail merge, but VDP software builds the print file at press speed and can change images, layouts and barcodes, not just text." },
+    ],
+    body: `Variable data printing lets one print run do the work of many. Instead of printing 1,000 identical postcards, you print 1,000 postcards that each carry a different name, address, code or offer. We handle variable data addressing, postal presorting and CASS certification for mailed campaigns, and we can talk through other variable data jobs when you request a quote.
+## What is variable data printing?
+Variable data printing is a digital printing method where some elements change on every printed piece while the rest of the design stays the same. The fixed parts, like your logo, photos and layout, form a template. The changing parts are pulled row by row from a data file.
+- Static elements: brand artwork, headline, background, legal text
+- Variable text: names, addresses, account numbers, appointment dates, salesperson names
+- Variable numbers and codes: sequential numbers, unique promo codes, barcodes, QR codes with personal URLs
+- Variable images: a photo or map that changes by neighborhood, store location or product interest
+VDP runs on digital presses because they image each sheet fresh from a file, with no printing plates. That is why a run of 500 personalized letters can cost about the same per piece as 500 identical ones, once the data is set up.
+## What are common examples of variable data printing?
+The most common example is addressing a mailer, but the same method handles numbering, tracking and personalization across many jobs.
+- Direct mail: addresses and postal barcodes printed straight on postcards, letters and self-mailers, no labels
+- Personalized offers: the customer's name in the headline, or a different offer by past purchase or ZIP code
+- Unique codes: one-time promo codes or QR codes that link to a landing page and show who responded
+- Event materials: numbered tickets, raffle tickets, name badges, place cards and certificates with each recipient's name
+- Business documents: statements, invoices and notices with account details for each customer
+- Versioning: the same flyer printed with the address and phone of each of several locations
+- Forms and records: sequential numbers on receipts, work orders and inspection sheets for tracking
+Versioning alone can save money: one run with 4 store addresses replaces 4 separate small jobs.
+## How do you set up a variable data print job?
+You need two things: a print-ready template with the variable fields marked, and a clean spreadsheet. Most of the work, and most of the problems, are in the data.
+- Data file: a CSV or Excel file with one row per piece and one column per field, with a header row such as FirstName, Address1, City, State, ZIP, Code
+- Clean it first: remove duplicates and blank rows, fix ALL CAPS names, and split full names into first and last if you will greet people by first name
+- Plan for long entries: size each text box for the longest value in the column, not the average
+- Images: name each variable image file to match a column value exactly, such as westside.jpg
+- Template: a PDF or InDesign file with 0.125 inch bleed, 300 DPI images and the variable areas left empty
+- Proofs: approve a proof set showing several real records, including the longest name and a blank optional field
+For mailing lists, we run the addresses through CASS certification to standardize them and presort them for postage, so bad addresses are caught before printing.
+## Variable data vs static printing: which should you choose?
+Choose variable data when each recipient or piece needs something unique. Choose a static run when every piece is truly identical. Here is how they compare side by side.
+- Static digital or offset: best for flyers, posters, brochures and menus where every copy is the same. Cost: lowest per piece, and offset gets cheaper with volume. Pros: simplest setup and proofing. Cons: no tracking or personalization; addressing needs labels or a second pass.
+- Variable data on a digital press: best for addressed mail, numbered tickets, badges, statements and coded offers. Cost: slightly higher for data setup and proofing. Pros: personal, trackable and printed in one pass. Cons: depends on clean data, and the press must be digital.
+- Hybrid (offset shells plus digital imprint): best for large recurring jobs, where full-color shells are printed in bulk on offset and names or numbers are added later in small batches. Pros: offset color with variable flexibility. Cons: two production steps.
+For most small and mid-size LA businesses, a fully digital variable run is the simplest choice under a few thousand pieces.
+## When is variable data printing worth the extra setup?
+Variable data is worth it when a unique element changes how people respond or how you track results. If every copy would say the same thing, keep it static and save the setup.
+- Worth it: mailers to a customer list, where a name, local address or past-purchase offer lifts response
+- Worth it: campaigns you need to measure, using unique codes or QR codes per recipient or per mailing list
+- Worth it: numbered items, such as tickets, raffle stubs, vouchers and forms, where duplicates cause real problems
+- Worth it: multi-location businesses that need the same piece with different addresses and phone numbers
+- Not worth it: posters, menus, signage and handouts that go to anyone who walks in
+- Not worth it: saturation mail to every address on a carrier route, where EDDM is cheaper
+Start small. Test a personalized mailer against a plain version on part of your list, compare the response, and decide from your own numbers.`,
+  },
+  {
     slug: "coated-vs-uncoated-paper-gloss-vs-matte-vs-uncoated",
     title: "Coated vs uncoated paper: should you print on gloss, matte or uncoated stock?",
     description: "How gloss coated, matte or silk coated, and uncoated paper compare on color, glare, writability, laser and inkjet compatibility and feel, with a clear pick for flyers, brochures, letterhead, forms, postcards and menus.",
@@ -253,6 +436,7 @@ A small, current library of single-topic brochures serves patients better than o
     related: [
       { href: "/flyer-printing-los-angeles", label: "Flyer, postcard and direct mail printing in Los Angeles" },
       { href: "/guides/statement-printing-and-mailing-how-it-works", label: "Guide: how statement printing and mailing works" },
+      { href: "/guides/variable-data-printing-how-it-works", label: "Guide: what is variable data printing?" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -961,6 +1145,7 @@ Build a shared checklist with item, size, quantity, language versions and the da
     related: [
       { href: "/brochure-printing-los-angeles", label: "Brochure printing in Los Angeles" },
       { href: "/guides/digital-vs-offset-printing-which-to-choose", label: "Guide: digital vs offset printing" },
+      { href: "/guides/rack-cards-vs-brochures-vs-flyers", label: "Guide: rack cards vs brochures vs flyers" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -1722,6 +1907,7 @@ The most common menu sizes are 8.5 x 11 inches, 8.5 x 14 inches (legal) and 11 x
       { href: "/guides/retractable-banner-vs-x-banner-vs-tabletop-vs-step-and-repeat", label: "Guide: indoor event displays compared" },
       { href: "/banner-printing-los-angeles", label: "Banner printing in Los Angeles" },
       { href: "/education-printing-los-angeles", label: "Printing for schools" },
+      { href: "/guides/banner-sizes-grommets-vs-pole-pockets-vs-wind-slits", label: "Guide: what size banner, and grommets or pole pockets?" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
