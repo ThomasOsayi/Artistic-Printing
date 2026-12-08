@@ -45,6 +45,9 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 | /guides/banner-sizes-grommets-vs-pole-pockets-vs-wind-slits | standard banner sizes / grommets vs pole pockets vs wind slits (comparison; banner finishing) |
 | /guides/rack-cards-vs-brochures-vs-flyers | rack cards vs brochures vs flyers (comparison; rack card size) |
 | /guides/variable-data-printing-how-it-works | variable data printing (what it is, examples, data file setup, VDP vs static) |
+| /guides/foil-stamping-vs-spot-uv-vs-embossing | foil stamping vs spot UV vs embossing / print finishes (comparison) |
+| /guides/envelope-sizes-10-vs-9-vs-6x9-vs-9x12 | business envelope sizes, #10 vs #9 vs 6x9 vs 9x12 (comparison; USPS letter vs flat; letterhead and envelopes) |
+| /guides/paper-vs-vinyl-vs-bopp-vs-polyester-labels | label and sticker materials: paper vs BOPP vs vinyl vs polyester (comparison; adhesives, die-cut vs kiss-cut) |
 | Landing pages (Firestore) | healthcare, hospitality, education, automotive printing LA; banner, large format, business card, brochure, flyer printing LA |
 
 ## AI visibility panel (created on first Thursday run)
@@ -373,3 +376,33 @@ Next Thursday (2026-12-10): set B. (2026-12-03 ran set A.)
 
 **Mention action suggested:** Google Business Profile is still the main AI answer source. In business.google.com > Edit products, add 4 products with a photo and a link each: Carbonless NCR forms (/carbonless-forms-printing-los-angeles), Vinyl and mesh banners (/banner-printing-los-angeles), Business cards (/business-card-printing-los-angeles), Rack cards and flyers (/flyer-printing-los-angeles).
 
+---
+
+## 2026-12-08 (Tue)
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Nov 9 to Dec 6):
+- Clicks 26 (25 last run), impressions 4.33K (3.72K), CTR 0.6% (0.7%), avg position 25.9 (25.6)
+- Generative AI report: 536 AI feature impressions (457 last run), 4 AI feature clicks (4). By page: menus guide 77, NCR guide 69, matte/gloss guide 61, program guide 55, sign materials guide 41, digital/offset guide 41, / 26 (3 clicks), padded/booked 24, statement 20, /healthcare 10 (1 click); 26 pages total
+- Top pages: / 635 imp (13 clicks, pos 33.7), statement guide 515 (16.5), /about 412 (8.2, 2 clicks; mostly the unrelated Elmont NY query), matte/gloss 367 (22.1, 3 clicks), /healthcare 289 (64.1, 1 click), /education 247 (54.1), menus 223 (7.3, 1 click), sign materials 204 (20.8), program 203 (9.4, 1 click), NCR 184 (6.7), /hospitality 179 (49.1, 1 click), /contact 154 (9.2, 2 clicks), digital/offset 137 (7.8), padded/booked 119 (6.7, 1 click), thickness 115 (19.3), dental 96 (24.1), event displays 86 (10.0), vinyl/mesh 74 (27.3), dealership 66 (6.6, 1 click), /automotive 60 (41.9), school checklist 35 (23.0, 1 click), binding 35 (67.3)
+- Opportunity queries (pos 5-25): statement cluster ("statement printing and mailing" 208 imp pos 13.2, "statement mailing" 68 at 18.2, "statement printing" 68 at 22.5, "statement printing and mailing services" 14 at 19.2, "arm statement letter printing" 16 at 15.4, "printing and mailing statements" 11 at 15.3, "statement insert printing" 10 at 5.2, "which way should patient statements be mailed" 6 at 15.5), snap-set cluster ("snapset forms" 17 at 9.6, "snapset form printing" 16 at 8.6, "snap out form" 8 at 9.8), "educational print fulfillment los angeles ca" 16 (18.1), "school and sporting events vinyl banner printing los angeles" 12 (17.8), "printing for auto dealerships" 10 (15.0), "foam pvc vs aluminum composite" 8 (12.8)
+- New signals: "pharmaceutical printing services" 20 (83), "school training materials printing" 15 (53), "dental association printing" 14 (54), "lenticular printing los angeles" 9 (66; not a listed service, skip), "16 point business cards" 13 (43), "bi-fold vs tri-fold brochure" ~21 combined (81), "saddle stitch vs wire o" 10 (63)
+- Dec 17 refresh candidates confirmed: statement guide (515 imp, pos 16.5; add "how should patient statements be mailed" and statement insert sections), matte/gloss ("matte or glossy business cards" 35 imp pos 53 plus variants), sign materials ("what is coroplast signs" 17 at 92, "is coroplast waterproof" 13 at 41), vinyl/mesh ("mesh banner vs vinyl banner" 24 at 53), dental (fix queue)
+- Indexing (report dated 12/3): 29 indexed (28), 8 not indexed (1 x 404 old spam URL, 7 x crawled - currently not indexed). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics: dashboard loaded but its charts stayed blank in the built-in browser this run, and the API still returns "Web Analytics not found", so no visitor or AI referral numbers today (last reading 2026-12-05: 78 visitors/7 days, 0 AI referrals).
+
+**Guides published** (2026-12-08):
+- Foil stamping vs spot UV vs embossing: which print finish should you choose? (comparison; uses the in-house spot UV, foil in gold/silver/copper/holographic, embossing and die-cutting facts on the live business card and automotive pages)
+- #10 vs #9 vs 6 x 9 vs 9 x 12 envelopes: which envelope size should your business use? (comparison; uses the "letterhead and envelopes, matching sets" service on the live services page; USPS letter and flat limits)
+- Paper vs vinyl vs BOPP vs polyester labels: which sticker material should you choose? (comparison; uses the "labels and stickers, any size, any quantity" service on the live services page; no specific stock claims)
+
+**Refreshed:** none. Oldest guides are from 2026-11-17 (21 days); the refresh rule needs 30+ days. First eligible Dec 17 (next Tue/Thu run after that: Dec 17 Thu).
+
+**AI visibility fix queue:** dental checklist guide refresh still queued for Dec 17+ (direct-answer opening for "dental office printing", patient handouts and appointment cards section, link to patient brochure guide).
+
+**Proposed landing-page updates:** none (Saturday task). Still waiting to be applied at /admin/content-update: batches "SEO meta 2026-11-21", "SEO meta 2026-11-28" and "SEO meta 2026-12-05".
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 and lists the 3 new guides; sitemap.xml 200, 36 guides, 52 URLs, every URL has a lastmod.
+
+**Deploy:** commit e955544 deployed; all 3 new guides return 200, show lastmod 2026-12-08 in sitemap.xml and are listed in llms.txt. Indexing requests left to the daily indexing task.
+
+**Mention action suggested:** claim the free Foursquare for Business listing (https://foursquare.com/business/), whose places data feeds many maps and AI apps: search "Artistic Printing" at 5878 W Pico Blvd, claim it, and make name, address, phone, hours, website and the "Print Shop" category match Google.
