@@ -18,6 +18,189 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "foil-stamping-vs-spot-uv-vs-embossing",
+    title: "Foil stamping vs spot UV vs embossing: which print finish should you choose?",
+    description: "A side-by-side comparison of foil stamping, spot UV and embossing or debossing: how each looks and feels, which paper stocks they need, file setup rules, run-length economics, and which finish to choose for business cards, brochure covers, certificates and folders.",
+    date: '2026-12-08',
+    keywords: ["foil stamping vs spot uv", "spot uv vs embossing", "embossing vs debossing", "print finishes comparison", "foil business cards los angeles", "specialty print finishes"],
+    shortAnswer: "Choose foil stamping when you want real metallic shine (gold, silver, copper or holographic) on a logo or name, spot UV when you want a glossy, slightly raised highlight against a matte or soft-touch background, and embossing or debossing when you want a texture people feel rather than see. Foil and embossing need a custom die, so they suit runs where the setup cost spreads out, while spot UV is often the most affordable way to add contrast to a short run.",
+    related: [
+      { href: "/business-card-printing-los-angeles", label: "Business card printing in Los Angeles (spot UV, foil, soft-touch)" },
+      { href: "/guides/matte-vs-gloss-vs-soft-touch-business-cards", label: "Guide: matte vs gloss vs soft-touch business cards" },
+      { href: "/brochure-printing-los-angeles", label: "Brochure and booklet printing in Los Angeles" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Is foil stamping or spot UV more expensive?", a: "Foil stamping usually costs more on short runs because it needs a custom metal die and a separate press pass, while spot UV can often be applied without a die." },
+      { q: "Can you combine foil and embossing?", a: "Yes, foil and embossing are often combined in one registered pass so the metallic area is also raised, which is common on certificates, seals and premium business cards." },
+      { q: "Does embossing show on the back of the card?", a: "Yes, embossing pushes the paper up from behind, so the back shows a matching recess; plan to keep that area of the back free of text." },
+      { q: "What is the difference between embossing and debossing?", a: "Embossing raises the design above the paper surface, and debossing presses it below the surface; both are usually done without ink, which is called blind embossing or debossing." },
+      { q: "How small can text be for foil or spot UV?", a: "Keep foil and spot UV text at about 8 pt or larger and lines at least 0.5 pt thick, because finer detail tends to fill in or break up." },
+    ],
+    body: `Foil, spot UV and embossing are the finishes that make people pick up a card or a brochure cover and run a thumb across it. They are also easy to choose for the wrong reasons. We apply spot UV, foil stamping in gold, silver, copper and holographic, embossing and die-cutting in-house, and this is how we help customers decide which one fits the piece.
+## What is the difference between foil stamping, spot UV and embossing?
+The difference is what each one adds: foil adds metal, spot UV adds gloss, and embossing adds shape. Foil stamping uses a heated metal die to press a thin metallic or pigmented film onto the paper, leaving a bright, reflective area that ink cannot match. Spot UV is a clear coating applied only to selected areas and cured with ultraviolet light, so those areas look glossy and feel slightly raised against a matte background. Embossing presses the paper between a male and female die to raise a design above the surface; debossing presses it down into the surface. Embossing is often done blind, with no ink or foil, so the design shows only through light and shadow. All three are applied after printing, and all three work best on a small, deliberate part of the design, such as a logo, a name, a seal or a single headline, rather than across the whole sheet.
+## Foil vs spot UV vs embossing: how do they compare side by side?
+Each finish suits a different goal, budget and stock. Here is how they compare.
+- Foil stamping. Best for: logos, names, seals and borders that should shine. Durability: high, though foil can scuff on heavily handled pieces. Typical use: business cards, certificates, invitations, presentation folders. Pros: true metallic shine, strong luxury signal, works on dark stocks where ink would disappear. Cons: needs a custom die, so setup cost is higher on short runs; fine detail can fill in.
+- Spot UV. Best for: contrast between gloss and matte on the same surface. Durability: high, and the coating also protects the area. Typical use: business cards, brochure and catalog covers, dealership brochures. Pros: often the most affordable specialty finish, subtle and modern, no die needed on many presses. Cons: needs a matte or soft-touch base to show contrast; nearly invisible on gloss stock.
+- Embossing or debossing. Best for: texture people feel. Durability: very high. Typical use: letterhead, certificates, diplomas, folders, premium cards. Pros: tactile, timeless, can be blind or combined with foil. Cons: needs a die, shows on the reverse, and needs a thick stock.
+## Which paper stocks work best for each finish?
+Each finish needs a stock that lets it stand out, so pick the paper and the finish together. Spot UV shows best over a matte laminate or soft-touch laminate, because the contrast between the flat base and the glossy coating is the whole effect; on gloss coated stock it almost disappears. Foil needs a smooth surface for a clean edge, so it performs well on coated stocks and on smooth uncoated or soft-touch stocks, and it is one of the few ways to put a bright mark on black or navy card stock. Embossing needs thickness and fiber to hold its shape: heavy cover stocks and thick cards, such as 16 pt and up, give a crisp raised edge, while thin text weight paper can crack or barely show the design.
+- Spot UV: matte laminate or soft-touch base, 14 pt to 32 pt cards, brochure covers
+- Foil: smooth coated, smooth uncoated or soft-touch stocks, including dark colored stocks
+- Embossing: heavy cover and thick card stocks, uncoated stocks for a classic look
+- Avoid: spot UV on gloss stock, embossing on light text weight paper
+## How should you set up artwork for foil, spot UV or embossing?
+Set up the finish as its own separate layer or file, matched exactly to the printed artwork. The finish layer tells the press, or the die maker, precisely where the foil, coating or raised area goes, so it must be clean vector art in 100 percent of a single solid color, usually black, with no gradients or soft shadows.
+- Put the finish on its own layer or page and name it, for example SPOT UV or FOIL GOLD
+- Use vector shapes and outlined fonts, not a photo or a low-resolution image
+- Keep text at about 8 pt or larger and lines at least 0.5 pt thick
+- Keep the finished area about 1/8 inch inside the trim line, the same safe zone as your text
+- Allow for slight registration movement: do not butt a foil edge exactly against a printed edge
+- For embossing, keep the reverse side clear in that spot, since the back shows a recess
+- Send a PDF proof that shows the finish in a visible color so we can check placement
+## Which finish should you choose for your project?
+Choose by what the piece needs to do and how many you are printing. A single finish used with restraint almost always looks better than several finishes competing on one card.
+- Business cards for a design, real estate or professional firm: spot UV logo over soft-touch, or foil name on a heavy card
+- Dealership or luxury brand brochures: spot UV on the cover image or logo over a matte laminate
+- School certificates and diplomas: gold or silver foil with an embossed seal
+- Letterhead and envelopes: a blind emboss or a small foil logo, kept away from the writing area
+- Presentation folders and hotel materials: foil or emboss on the cover, which handles repeated use well
+- Short run on a tight budget: spot UV, since it usually needs no die
+- Long run that repeats every year: foil or embossing, since you reuse the same die
+If you are unsure, send us the design and the quantity, and we will tell you which finish will look right on your stock before anything is made.`,
+  },
+  {
+    slug: "envelope-sizes-10-vs-9-vs-6x9-vs-9x12",
+    title: "#10 vs #9 vs 6 x 9 vs 9 x 12 envelopes: which envelope size should your business use?",
+    description: "Standard business envelope sizes compared side by side (#10, #9, #6 3/4, A7, 6 x 9 and 9 x 12): what fits inside each, how size changes USPS postage, window envelope specs, and what paper and print setup matching letterhead and envelopes need.",
+    date: '2026-12-08',
+    keywords: ["business envelope sizes", "#10 envelope size", "#10 vs #9 envelope", "6x9 vs 9x12 envelope", "window envelope size", "letterhead and envelope printing los angeles"],
+    shortAnswer: "Use a #10 envelope (4 1/8 x 9 1/2 inches) for letters, invoices and anything on 8.5 x 11 paper folded in thirds, a #9 (3 7/8 x 8 7/8 inches) as the reply envelope tucked inside a #10, a 6 x 9 for documents folded once or small booklets, and a 9 x 12 when papers must arrive flat. A #10 that stays under 1/4 inch thick and 3.5 oz mails at the letter rate, while a 9 x 12 always mails at the higher large-envelope (flat) rate.",
+    related: [
+      { href: "/flyer-printing-los-angeles", label: "Flyer, postcard and direct mail printing in Los Angeles" },
+      { href: "/guides/statement-printing-and-mailing-how-it-works", label: "Guide: how statement printing and mailing works" },
+      { href: "/guides/postcard-sizes-4x6-vs-5x7-vs-6x9-vs-6x11", label: "Guide: postcard sizes for mailing" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What size is a standard business envelope?", a: "The standard business envelope is the #10, which measures 4 1/8 x 9 1/2 inches and holds an 8.5 x 11 sheet folded in thirds." },
+      { q: "Does a #9 envelope fit inside a #10?", a: "Yes, a #9 envelope is 3 7/8 x 8 7/8 inches, which is why it is the standard reply envelope enclosed with invoices and statements mailed in a #10." },
+      { q: "What envelope fits 8.5 x 11 paper without folding?", a: "A 9 x 12 catalog envelope holds 8.5 x 11 sheets flat, and a 10 x 13 envelope fits a pocket folder or a thicker stack." },
+      { q: "Is a 6 x 9 envelope a letter or a large envelope for postage?", a: "A 6 x 9 envelope can mail at the letter rate if it is no more than 1/4 inch thick and 3.5 oz, but thicker or heavier contents move it to large-envelope pricing." },
+      { q: "Where is the window on a standard #10 window envelope?", a: "A standard #10 window is about 1 1/8 x 4 1/2 inches, positioned 7/8 inch from the left edge and 1/2 inch from the bottom, but always confirm the exact position before laying out your letter." },
+    ],
+    body: `Envelopes look simple until a letter does not fit, a reply envelope is too big to tuck inside, or a mailing costs twice what you planned because of its size. We print letterhead and envelopes as matching sets, along with the statements, invoices and mailers that go inside them, so here is the size guide we walk customers through.
+## What are the standard business envelope sizes?
+The standard business envelope is the #10 at 4 1/8 x 9 1/2 inches, and a handful of other sizes cover almost everything else a business mails. Commercial envelopes are named by number, announcement envelopes by an A size, and catalog and booklet envelopes by their dimensions in inches.
+- #6 3/4: 3 5/8 x 6 1/2 inches, for remittance slips, checks and small reply mail
+- #9: 3 7/8 x 8 7/8 inches, the reply envelope that fits inside a #10
+- #10: 4 1/8 x 9 1/2 inches, for letters, invoices and statements on 8.5 x 11 folded in thirds
+- A2: 4 3/8 x 5 3/4 inches, for 4.25 x 5.5 note cards and RSVP cards
+- A7: 5 1/4 x 7 1/4 inches, for 5 x 7 invitations, cards and announcements
+- 6 x 9: for 8.5 x 11 folded once, 5.5 x 8.5 booklets and small catalogs
+- 9 x 12: for 8.5 x 11 sheets kept flat, certificates and reports
+- 10 x 13: for pocket folders and thicker document sets
+Pick the envelope after you know what goes inside and how it is folded, and allow about 1/4 inch of clearance on each side so inserting is easy, by hand or by machine.
+## #10 vs #9 vs 6 x 9 vs 9 x 12: how do they compare side by side?
+These four sizes cover most business mail, and each suits a different job. Here is how they compare.
+- #10 (4 1/8 x 9 1/2 in). Best for: letters, invoices, statements, offers. Durability: good on 24 lb wove. Typical use: everyday correspondence and billing. Pros: lowest postage tier as a letter, machine-friendly, available with one or two windows. Cons: contents must be folded in thirds; holds only a few sheets before it gets too thick.
+- #9 (3 7/8 x 8 7/8 in). Best for: return and reply mail. Durability: good. Typical use: payment envelopes inside invoices and statements. Pros: fits inside a #10 without folding. Cons: too small for a full letter.
+- 6 x 9. Best for: documents folded once, booklets, small catalogs. Durability: good to high. Typical use: welcome packets, booklets, newsletters. Pros: more room than a #10 and stands out in the mailbox. Cons: heavier contents push it into large-envelope pricing.
+- 9 x 12. Best for: documents that must stay flat. Durability: high, especially on 28 lb paper or with a clasp. Typical use: contracts, certificates, enrollment and closing packets. Pros: nothing gets creased. Cons: always mails as a flat, at a higher rate.
+## How does envelope size change your postage?
+Size and thickness decide the postage category, so the envelope you choose can matter more than the weight of the paper inside. USPS prices a letter-size piece lower than a large envelope, also called a flat, and the line between them is set by dimensions, thickness and weight.
+- Letter: 3 1/2 to 6 1/8 inches high, 5 to 11 1/2 inches long, no more than 1/4 inch thick, and up to 3.5 oz at First-Class letter prices
+- Large envelope (flat): bigger than letter size, up to 12 x 15 inches and 3/4 inch thick
+- A #10 with a few folded sheets is a letter
+- A 6 x 9 can still be a letter if it stays within the thickness and weight limits
+- A 9 x 12 is always a flat, so expect a noticeably higher price per piece
+- Square envelopes, rigid contents, clasps and lumpy items can add a nonmachinable surcharge
+If a mailing is large, check a sample piece against current USPS rules before you print, and ask us about presort and address hygiene, which can lower the cost of letter mail.
+## What paper and print setup do envelopes and letterhead need?
+Matching letterhead and envelopes need the same paper color and a consistent logo position, and envelopes need room for USPS automation. Most business envelopes are 24 lb white wove, which runs well through printers and inserters; 28 lb feels more substantial for executive letters. Letterhead is usually 24 lb or 28 lb bond, or 70 lb text, chosen to work in the office laser printer.
+- Put the return address in the upper left corner, starting about 3/8 inch from the top and left edges
+- Keep the lower right corner clear: the barcode clear zone is the bottom 5/8 inch across the right 4 3/4 inches
+- Keep the address area, the center of the envelope, free of logos and background patterns
+- For window envelopes, lay out the letter so the address, and only the address, shows through the window
+- Test letterhead in your own printer before a large run, especially with dark ink coverage
+- Order letterhead and envelopes together so the paper shade and logo color match
+## Which envelope should you choose for your business?
+Choose the envelope from what goes inside and how much postage you can accept. For most offices, a #10 for outgoing mail and a #9 for replies covers most of what they send.
+- Letters, invoices and offers: #10, with a single window if the address prints on the letter
+- Statements with a payment stub: #10 double-window outer with a #9 reply envelope inside
+- Checks and small remittances: #6 3/4
+- Invitations, thank-you cards and event announcements: A7 or A2
+- Welcome packets, booklets and newsletters: 6 x 9
+- Contracts, certificates and enrollment packets: 9 x 12, or 10 x 13 with a pocket folder
+Tell us what you are mailing and how many, and we will help you pick a size that fits the contents and the postage budget.`,
+  },
+  {
+    slug: "paper-vs-vinyl-vs-bopp-vs-polyester-labels",
+    title: "Paper vs vinyl vs BOPP vs polyester labels: which sticker material should you choose?",
+    description: "A side-by-side comparison of paper, BOPP, vinyl and polyester label and sticker materials: water and outdoor durability, best uses, adhesives, gloss and matte laminates, die-cut vs kiss-cut, sheets vs rolls, and file setup for labels that print and peel cleanly.",
+    date: '2026-12-08',
+    keywords: ["vinyl vs paper stickers", "bopp vs vinyl labels", "best material for product labels", "waterproof labels", "custom labels and stickers los angeles", "die cut vs kiss cut stickers"],
+    shortAnswer: "Choose paper labels for dry, indoor, short-life uses like mailing labels and box seals; BOPP (a polypropylene film) for product labels that must survive water, oil, fridges and bathrooms; vinyl for stickers that go outdoors or wrap around curved surfaces like bottles, laptops and windows; and polyester for asset tags and labels that face heat, chemicals or years of handling. Pick the adhesive to match: permanent for products, removable for temporary signage, and freezer-grade for cold storage.",
+    related: [
+      { href: "/services", label: "All printing services, including labels and stickers" },
+      { href: "/guides/print-ready-file-setup-bleed-safe-zone-300-dpi-cmyk", label: "Guide: how to set up a print-ready file" },
+      { href: "/guides/coated-vs-uncoated-paper-gloss-vs-matte-vs-uncoated", label: "Guide: coated vs uncoated paper" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Are vinyl stickers waterproof?", a: "Vinyl stickers are water resistant and hold up outdoors, especially with a laminate on top, which also protects the ink from scratches and fading." },
+      { q: "What is BOPP label material?", a: "BOPP is biaxially oriented polypropylene, a thin plastic film that resists water, oil and moisture, which makes it a common choice for food, beverage and bath product labels." },
+      { q: "What is the difference between die-cut and kiss-cut stickers?", a: "A die-cut sticker is cut through both the sticker and the backing to the shape of the design, while a kiss-cut sticker is cut through the sticker only, leaving a larger backing sheet around it." },
+      { q: "Should labels come on sheets or rolls?", a: "Choose sheets for hand application and small runs, and rolls when labels go on by machine or you apply hundreds at a time from a dispenser." },
+      { q: "How much bleed do labels need?", a: "Most label artwork needs about 1/16 inch of bleed beyond the cut line, with text and logos kept at least 1/16 to 1/8 inch inside it." },
+    ],
+    body: `A label that peels off in the fridge, smears when it gets wet or fades in a sunny window was almost always printed on the wrong material. We print labels and stickers in any size and quantity, and the first question we ask is not about the design but about where the label will live. Here is how the main materials compare.
+## What is the difference between paper, BOPP, vinyl and polyester labels?
+The difference is how well each material handles water, sun, temperature and flexing. Paper labels are the most affordable and the easiest to write on, but they absorb water and tear. BOPP, short for biaxially oriented polypropylene, is a thin plastic film that shrugs off water, oil and condensation, so it is the standard face stock for many food, beverage and bath product labels. Vinyl is a thicker, softer plastic that stretches slightly, conforms to curves and survives outdoor weather, which is why bumper, laptop and window stickers are vinyl. Polyester, often called PET, is a stiff film with strong resistance to heat, chemicals and abrasion, used for asset tags, equipment labels and anything expected to last for years. Any of these can be printed in full color, and most can take a gloss or matte overlaminate for extra protection.
+## Paper vs BOPP vs vinyl vs polyester: how do they compare side by side?
+Each material wins in a different setting. Here is how they compare.
+- Paper (uncoated or semi-gloss). Best for: dry, indoor, short-life labels. Durability: low with water, fine indoors. Typical use: mailing and address labels, box seals, inventory, name badges. Pros: lowest cost, writable with pen or pencil, easy to recycle. Cons: smears, wrinkles and tears when wet.
+- BOPP (white, clear or metallic). Best for: product labels that get handled or wet. Durability: high against water and oil. Typical use: jars, bottles, candles, cosmetics, refrigerated foods. Pros: water and oil resistant, smooth print surface, clear version gives a no-label look. Cons: not as flexible on tight curves; outdoor life is shorter than vinyl.
+- Vinyl. Best for: outdoor and curved surfaces. Durability: high in sun and rain, especially laminated. Typical use: bumper, laptop, water bottle and window stickers, equipment decals. Pros: flexible, tough, weatherproof. Cons: costs more than paper or BOPP.
+- Polyester (PET). Best for: long life and harsh conditions. Durability: very high. Typical use: asset tags, tool and equipment labels. Pros: heat and chemical resistance. Cons: stiff, and the most expensive of the four.
+## Which adhesive and finish should you choose?
+Choose the adhesive for the surface and how long the label needs to stay, and the finish for how it will be handled. The face material and the adhesive are separate choices, and a great material on the wrong adhesive still fails.
+- Permanent adhesive: product labels, packaging seals, equipment decals; it is hard to remove cleanly
+- Removable adhesive: temporary signage, promotional stickers, labels on reusable containers; peels without residue for a period of time
+- Freezer-grade adhesive: frozen and refrigerated products; standard adhesive can lose grip in the cold
+- High-tack adhesive: textured, powder-coated or slightly oily surfaces
+- Gloss laminate: bright color, wipes clean, good for products on a shelf
+- Matte laminate: a premium look with less glare, easier to read under store lighting
+- No laminate: paper labels you need to write on, and short-life uses
+Always test a label on the real container, at the real temperature, before a large run. Glass, plastic and coated cardboard all grip differently.
+## Die-cut or kiss-cut, sheets or rolls: which format should you order?
+Choose the cut and the format from how the labels will be applied. A die-cut sticker is cut through the sticker and its backing to the exact shape, which makes it a finished, handout-ready piece. A kiss-cut sticker is cut through the sticker only, leaving a larger backing around it, so it is easier to peel and you can print instructions or branding on the backing.
+- Die-cut singles: handouts, giveaways, trade shows and event bags
+- Kiss-cut on sheets: several labels per sheet for hand application, small runs and office printers
+- Kiss-cut on rolls: product and packaging labels applied by hand from a dispenser or by an applicator machine
+- Roll orders: tell us the core size, unwind direction and labels per roll if a machine applies them
+- Shapes: circles, rectangles and rounded corners cut most efficiently; custom shapes need a custom cut path
+## How should you set up artwork for labels and stickers?
+Set up label artwork at the exact finished size, with bleed and a clear cut line. Most labels need about 1/16 inch of bleed beyond the cut line, and text and logos kept at least 1/16 to 1/8 inch inside it, because the cut can shift slightly on small pieces.
+- Build the file at 100 percent size in CMYK, with images at 300 DPI
+- Draw the cut line as a separate vector path, on its own layer, in a named spot color
+- For clear BOPP or clear vinyl, include a white ink layer behind any area that should not be see-through
+- Keep barcodes at full size with quiet space around them, printed in solid black
+- Use type at 6 pt or larger for ingredients and fine print so it stays legible
+- Ask for a printed sample on the real material when color matching to packaging matters
+## Which label material should you choose for your use?
+Match the material to the worst condition the label will face. If the label will ever get wet, go outdoors or wrap a tight curve, paper is the wrong choice.
+- Mailing labels, inventory and box seals: paper
+- Food jars, sauces, candles, cosmetics and drinks: BOPP, white or clear, with a gloss or matte laminate
+- Refrigerated or frozen products: BOPP with freezer-grade adhesive
+- Water bottles, laptops and promotional giveaways: laminated vinyl, die-cut
+- Storefront and door window stickers: vinyl
+- Asset tags and equipment labels: polyester
+Tell us what the label goes on and where it will be used, and we will recommend the material, adhesive and format before you approve a proof.`,
+  },
+  {
     slug: "banner-sizes-grommets-vs-pole-pockets-vs-wind-slits",
     title: "What size banner do you need, and should it have grommets, pole pockets or wind slits?",
     description: "Standard vinyl banner sizes (2 x 4, 3 x 6, 4 x 8, 4 x 10 ft) matched to viewing distance and mounting spot, plus a side-by-side comparison of grommets, pole pockets, wind slits and hemmed edges so you order the right finishing the first time.",
