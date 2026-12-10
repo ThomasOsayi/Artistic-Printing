@@ -18,6 +18,195 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "letterhead-paper-24lb-bond-vs-28lb-vs-70lb-text-vs-80lb-text",
+    title: "24 lb bond vs 28 lb vs 70 lb text vs 80 lb text: what paper should your letterhead be printed on?",
+    description: "A side-by-side comparison of the common letterhead papers (24 lb bond, 28 lb bond, 70 lb text and 80 lb text), with the weight equivalents in gsm, smooth vs linen vs cotton finishes, laser printer compatibility, and which paper to choose for offices, law firms, medical practices and schools.",
+    date: '2026-12-10',
+    keywords: ["letterhead paper weight", "24 lb vs 28 lb letterhead", "best paper for letterhead", "70 lb text letterhead", "laser compatible letterhead", "letterhead printing los angeles"],
+    shortAnswer: "For most businesses, 24 lb bond (about 90 gsm) is the right letterhead paper: it feels a step above copy paper, runs reliably through office laser and inkjet printers, and matches a standard #10 envelope. Choose 28 lb bond or 70 lb text (about 105 gsm) when you want a noticeably heavier, more premium sheet, and keep 80 lb text (about 120 gsm) for letterhead that is mostly handwritten or sent in small numbers, since heavier sheets can feed less reliably in some office printers.",
+    related: [
+      { href: "/services", label: "All print services, including letterhead and envelopes" },
+      { href: "/guides/envelope-sizes-10-vs-9-vs-6x9-vs-9x12", label: "Guide: which envelope size should your business use?" },
+      { href: "/guides/coated-vs-uncoated-paper-gloss-vs-matte-vs-uncoated", label: "Guide: coated vs uncoated paper" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Is 24 lb bond the same as 60 lb text?", a: "Yes, they are close equivalents: both are about 90 gsm, because bond and text weights are measured on different basis sheet sizes." },
+      { q: "Can I run printed letterhead through my office laser printer?", a: "Yes, flat-printed letterhead on uncoated paper runs through most laser printers; tell your printer you will laser print it so the inks are chosen for the heat, and avoid raised thermography on sheets that go through a laser." },
+      { q: "Should letterhead be coated or uncoated?", a: "Uncoated, because coated gloss or silk paper resists pen ink and can smear or reject toner in office printers." },
+      { q: "Do I need second sheets?", a: "If your letters often run longer than one page, order matching blank second sheets on the same paper so page two looks and feels like page one." },
+      { q: "What size is standard letterhead?", a: "In the United States, standard letterhead is 8.5 x 11 inches, which folds in thirds to fit a #10 envelope." },
+    ],
+    body: `Letterhead is one of the few printed pieces that goes through your own office printer, gets signed by hand and lands on someone else's desk. The paper has to do all three jobs well. We print letterhead and matching envelopes, and this is how we help offices choose the sheet.
+## What paper weight is standard for letterhead?
+The standard letterhead paper in the United States is 24 lb bond, which is about 90 grams per square meter (gsm). Everyday copy paper is usually 20 lb bond, about 75 gsm, so 24 lb feels slightly thicker and more opaque without being stiff. That small step is why it became the default: letters look more finished, text on the back of a page shows through less, and the sheet still feeds smoothly through almost every laser and inkjet printer. The confusing part is that paper is sold in two weight systems. Bond weights (20, 24, 28, 32 lb) and text weights (50, 60, 70, 80 lb) describe similar papers measured on different basis sheet sizes, so the numbers do not line up. Here is how they match:
+- 20 lb bond is about 50 lb text, about 75 gsm (copy paper)
+- 24 lb bond is about 60 lb text, about 90 gsm (standard letterhead)
+- 28 lb bond is about 70 lb text, about 105 gsm (premium letterhead)
+- 32 lb bond is about 80 lb text, about 120 gsm (heavy letterhead)
+## 24 lb vs 28 lb vs 70 lb text vs 80 lb text: how do they compare?
+Each weight trades feel against everyday practicality. Here is a side-by-side view.
+- 24 lb bond (about 90 gsm). Best for: everyday business letters, invoices, notices. Durability: good. Typical use: general offices, medical and dental practices, schools. Pros: feeds reliably, affordable, matches standard envelopes. Cons: feels standard rather than premium.
+- 28 lb bond (about 105 gsm). Best for: client-facing letters, proposals, cover letters. Durability: very good. Typical use: law, accounting and real estate offices. Pros: noticeably heavier hand, less show-through. Cons: costs more, and some older printers feed it less smoothly.
+- 70 lb text (about 105 gsm). Best for: letterhead that matches a brochure or other text-weight pieces in the same paper family. Durability: very good. Typical use: brand sets with matching envelopes and inserts. Pros: wide choice of colors and finishes. Cons: same feed caution as 28 lb.
+- 80 lb text (about 120 gsm). Best for: short runs, mostly handwritten or ceremonial letters. Durability: excellent. Typical use: certificates of thanks, executive notes. Pros: feels substantial. Cons: can misfeed in desktop printers and adds postage weight.
+## Should letterhead be smooth, linen or cotton paper?
+Choose the finish by the impression you want and how the sheet will be printed. Smooth uncoated paper is the safest choice for office laser and inkjet printers, takes a signature cleanly and keeps small type and logos sharp. Linen finish paper has a fine crosshatch texture you can see and feel, which reads as traditional and professional, though very fine lines in a logo can look slightly broken on the texture. Cotton content paper, often 25 percent cotton, has a soft, substantial feel and is the classic choice for law firms and formal correspondence. Whatever the finish, letterhead should be uncoated: gloss and silk coated papers resist pen ink, can smear when signed, and can reject toner in office printers. A plain white or soft natural white is the most flexible color, because letters are often scanned, copied and faxed, and bright tinted papers reproduce poorly.
+- Smooth uncoated: most printer-friendly, sharpest logos
+- Linen: classic texture, keep logo lines bold
+- Cotton content: formal feel for legal and executive letters
+- Avoid: coated gloss or silk for any sheet that gets written on
+## Will printed letterhead work in an office laser printer?
+Yes, flat-printed letterhead on uncoated paper works in most office laser printers, as long as the printer knows that is how you will use it. A laser printer fuses toner with heat, so the inks or toner already on the sheet must tolerate that heat without smearing or transferring onto the printer rollers. When you order, tell us you will run the sheets through a laser printer so the job is set up with that in mind. A few finishes need more care. Raised thermography printing can soften in a laser fuser, so it is better kept for letterhead you write by hand. Heavy foil or embossing can also catch in some printers, so keep those effects small and away from the paper path where possible. Before a long run, test a handful of sheets in your actual printer, including double-sided pages if you print on both sides.
+- Tell your printer the sheets will go through a laser printer
+- Keep foil and embossing small, or use them on hand-signed letters
+- Skip thermography for laser-printed sheets
+- Test sheets in your own printer before committing to a large run
+## How should you set up a letterhead design for printing?
+Design the letterhead at 8.5 x 11 inches and leave the writing area generous. Most letterheads put the logo and name at the top and contact details at the top or bottom, using about the top 1.5 to 2 inches of the page. Keep text and logos at least 1/4 inch inside the trim, and add a 1/8 inch bleed only if color runs off the edge. Remember that your office software will print the letter body, so set your word processor margins to clear the printed header and footer. Letterhead often prints well in one or two spot colors, which is a good fit for offset printing on larger runs; full color logos print digitally or offset depending on quantity.
+- Size: 8.5 x 11 inches, folds in thirds for a #10 envelope
+- Safe zone: at least 1/4 inch from the trim; bleed 1/8 inch if color touches the edge
+- Header and footer: keep within about the top and bottom 2 inches
+- Logo files: vector artwork, or images at 300 DPI at final size
+- Order matching second sheets and #10 envelopes in the same paper
+## Which letterhead paper should you choose?
+Choose by how the letterhead will be used day to day. If staff print letters from the office printer every day, choose 24 lb smooth bond. If the letterhead represents the firm to clients and is printed in smaller numbers, step up to 28 lb bond or 70 lb text, or a cotton paper for legal work.
+- Medical, dental and school offices printing notices daily: 24 lb smooth bond, white
+- Law, accounting and financial offices: 28 lb bond or 25 percent cotton, white or natural
+- Brand sets matching brochures or folders: 70 lb text in the same paper family
+- Hand-signed thank you or executive letters in small runs: 80 lb text
+- Any sheet going through a laser printer: uncoated, flat printed, tested first
+If you send us your logo and tell us how you print your letters, we can recommend the paper, match the envelopes and show you a proof before anything is printed.`,
+  },
+  {
+    slug: "presentation-folder-sizes-pockets-card-slits-capacity",
+    title: "What size presentation folder do you need? 9 x 12 pockets, card slits, capacity and paper stock",
+    description: "How to choose a printed presentation (pocket) folder: standard 9 x 12 vs mini 6 x 9 vs legal size, pocket heights, business card slits, how many sheets each style holds, capacity spines, 14 pt vs 16 pt stock, coatings and file setup.",
+    date: '2026-12-10',
+    keywords: ["presentation folder sizes", "pocket folder printing", "9x12 presentation folder", "presentation folder capacity", "business card slits folder", "pocket folders los angeles"],
+    shortAnswer: "Most businesses need a standard 9 x 12 inch presentation folder with two 4 inch pockets and a business card slit, which holds 8.5 x 11 inch inserts and roughly 10 to 25 sheets. Choose a folder with a 1/4 inch or larger capacity spine for thicker packets, a mini 6 x 9 folder for half-letter inserts, and a 14 pt or 16 pt coated cover stock so the folder holds its shape through repeated handling.",
+    related: [
+      { href: "/brochure-printing-los-angeles", label: "Brochure, booklet and folder printing in Los Angeles" },
+      { href: "/healthcare-printing-los-angeles", label: "Healthcare printing, including new patient packets" },
+      { href: "/guides/foil-stamping-vs-spot-uv-vs-embossing", label: "Guide: foil stamping vs spot UV vs embossing" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What is the standard size of a presentation folder?", a: "The standard presentation folder is 9 x 12 inches closed, sized to hold 8.5 x 11 inch letter sheets in its pockets." },
+      { q: "How many pages fit in a pocket folder?", a: "A standard flat-pocket folder holds roughly 10 to 25 sheets in total, and a folder with a 1/4 inch or 1/2 inch capacity spine holds a noticeably thicker packet." },
+      { q: "Where should the business card slits go?", a: "Business card slits usually go on the right inside pocket, sized for a standard 3.5 x 2 inch card, and can be added to one or both pockets." },
+      { q: "What paper is best for presentation folders?", a: "A 14 pt or 16 pt coated cover stock is the common choice because it is stiff enough to stay flat and protect the inserts, with lamination added for heavy handling." },
+      { q: "Can the inside of a folder be printed?", a: "Yes, the inside and the pockets can be printed, which is a good place for a map, contact details, a checklist or a short welcome message." },
+    ],
+    body: `A presentation folder, also called a pocket folder, is the piece that holds everything else together: proposals, price sheets, new patient forms, enrollment packets or a welcome kit. Getting the size, pockets and capacity right matters more than the cover design, because a folder that is too thin or the wrong size gets replaced with a plain one. Here is how we help customers choose.
+## What is the standard presentation folder size?
+The standard presentation folder is 9 x 12 inches when closed, built to hold 8.5 x 11 inch letter-size inserts with a little room around them. It opens to a two-panel spread with a pocket glued or locked along the bottom of each inside panel. This is the size that fits standard filing, mailing envelopes and most desk drawers, so it is the right default for proposals, sales kits, real estate packets, school enrollment kits and medical new patient packets. Two other sizes cover the common exceptions:
+- Standard: 9 x 12 inches, holds 8.5 x 11 inch inserts
+- Mini or small: about 6 x 9 inches, holds 5.5 x 8.5 inch inserts, postcards and rack cards
+- Legal: about 9.5 x 14.5 inches, holds 8.5 x 14 inch legal documents
+- Mailing: a 9 x 12 folder fits a 10 x 13 inch envelope, which allows for the folder's thickness and contents
+## Which pocket height and card slit options should you choose?
+Choose pockets that let the top of every insert show, and add card slits wherever the main contact person will hand out a card. The most common pocket height is 4 inches, which holds letter sheets securely while leaving the headings of each page visible. Shorter 3 inch pockets show more of each insert and suit a stepped or tiered set of pages. Business card slits are small die-cut slots sized for a standard 3.5 x 2 inch card, usually placed on the right pocket, and they keep the card visible the moment the folder opens.
+- Two pockets (left and right): the standard layout for most kits
+- One pocket: lower cost, suits short packets and single proposals
+- 4 inch pockets: the common default, secure and tidy
+- 3 inch pockets: show more of each page, good for tiered inserts
+- Card slits: one or both pockets, for a 3.5 x 2 inch card
+- Pocket shape: straight, curved or angled edges are die options
+## How many pages does a presentation folder hold?
+A standard flat-pocket 9 x 12 folder holds roughly 10 to 25 sheets of ordinary paper in total, depending on the paper weight and how full you are willing to make the pockets. Above that, the folder bulges, the pockets start to pull away from the panel and the cover will not close flat. For thicker packets, choose a folder with a capacity spine, a narrow scored spine of about 1/4 inch or 1/2 inch that lets the folder close around the contents, or expandable pockets that open out to hold more. Count your actual packet before you order: a new patient packet or enrollment kit with intake forms, policies, a brochure and a few loose cards can easily pass 20 sheets.
+- Up to about 10 sheets: standard flat pockets, one or two pockets
+- About 10 to 25 sheets: standard pockets, spread across both sides
+- More than about 25 sheets: capacity spine or expandable pockets
+- Booklets or catalogs inside: allow for the booklet thickness, not just page count
+## Which paper stock and coating should a presentation folder use?
+Use a heavy cover stock so the folder protects the inserts and stays flat after being handled many times. The common choice is a 14 pt coated cover, and 16 pt gives a stiffer, more premium feel for folders that are carried around or reused. Heavy uncoated cover stocks give a natural, textured look that suits law firms, architects and hospitality brands, though they mark more easily. Coating changes how the folder wears. Aqueous coating adds basic protection; gloss or matte lamination resists scuffs and moisture, which helps for folders carried into job sites, dealerships or clinics. Soft-touch lamination gives a velvety feel and pairs well with spot UV or foil on the cover logo.
+- 14 pt coated cover: the standard, stiff enough for most kits
+- 16 pt coated cover: stiffer and more premium
+- Heavy uncoated cover: natural look, less scuff resistant
+- Lamination (gloss, matte or soft-touch): best for heavy handling
+- Finishes: foil, spot UV or embossing on the cover logo
+## How should you set up presentation folder artwork?
+Start from the printer's die line template, because a folder is printed flat and then cut, scored and folded into shape, and every panel has its own orientation. The template shows the cover, back, inside panels, pockets, glue areas and card slits in their exact positions. Place your design on that template rather than building a flat page from scratch.
+- Bleed: extend background color 1/8 inch past every cut edge on the template
+- Safe zone: keep text and logos at least 1/8 inch inside trim and away from score lines
+- Pockets: remember the pocket artwork prints upside down on the flat sheet so it reads correctly when folded
+- Resolution: photos at 300 DPI at final size; logos as vector art
+- Inside panels: use them for contact details, a map or a short checklist, since they are visible the moment the folder opens
+- Proof: always check a folded proof or mockup before the full run
+## Which presentation folder should you order?
+Order the simplest folder that holds your real packet. For most sales kits and proposals, that is a 9 x 12 folder in 14 pt coated stock with two 4 inch pockets and a card slit on the right. Step up to a capacity spine for thick packets, and add lamination when the folder will be carried and reused.
+- Sales kits and proposals: 9 x 12, two pockets, card slit, 14 pt coated
+- Medical and dental new patient packets: 9 x 12, two pockets, capacity spine if the packet is thick
+- School enrollment and orientation kits: 9 x 12, two pockets, 14 pt with aqueous or matte coating
+- Hotel welcome and event kits: 9 x 12 or mini 6 x 9, soft-touch with foil logo
+- Rack cards and postcards only: mini 6 x 9 folder
+Send us a sample of what goes inside and we can confirm the size, pockets and capacity before you approve a proof.`,
+  },
+  {
+    slug: "a-frame-vs-tri-fold-table-tents-vs-acrylic-sign-holders",
+    title: "A-frame vs tri-fold table tents vs acrylic sign holders: which should a restaurant use?",
+    description: "A side-by-side comparison of folded A-frame table tents, three-sided tri-fold table tents, acrylic holders with printed inserts and rigid printed signs: common sizes (4 x 6, 5 x 7), card stock, lamination and synthetic options, and which to choose for specials, QR codes, events and hotel rooms.",
+    date: '2026-12-10',
+    keywords: ["table tent printing", "a-frame vs tri-fold table tent", "table tent sizes", "acrylic table sign holder inserts", "restaurant table tents los angeles", "table tent card stock"],
+    shortAnswer: "Use folded A-frame table tents for low-cost, two-sided messages that change often, such as weekly specials or an event night; use three-sided tri-fold tents when the table is seen from several directions and needs a steadier card; and use acrylic holders with printed 4 x 6 or 5 x 7 inserts, or rigid printed signs, for messages that stay up for months, such as QR menus, Wi-Fi details or hotel room information.",
+    related: [
+      { href: "/hospitality-printing-los-angeles", label: "Restaurant and hospitality printing in Los Angeles (table tents, menus, signage)" },
+      { href: "/guides/laminated-vs-synthetic-vs-paper-restaurant-menus", label: "Guide: laminated vs synthetic vs paper menus" },
+      { href: "/guides/hotel-printing-checklist-front-desk-rooms-events", label: "Guide: what a hotel needs printed" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What is the most common table tent size?", a: "The most common table tent sizes are about 4 x 6 inches and 5 x 7 inches per visible panel, which are readable across a table without crowding place settings." },
+      { q: "What paper should table tents be printed on?", a: "Folded table tents are usually printed on a heavy coated cover stock such as 14 pt or 16 pt, which stands up straight after scoring and folding." },
+      { q: "How do I make table tents wipeable?", a: "Choose lamination or a synthetic stock, both of which can be wiped with a damp cloth, instead of uncoated or aqueous-coated paper." },
+      { q: "Are acrylic holders better than paper table tents?", a: "Acrylic holders cost more up front but protect the printed insert and let you swap messages cheaply, so they are better for messages that stay up for months." },
+      { q: "Where should a QR code go on a table tent?", a: "Put the QR code on the panel facing the guest, print it at least about 1 inch square with a clear margin around it, and test it from seated distance before the full run." },
+    ],
+    body: `Table tents are the small signs that stand on a table, bar or counter: daily specials, happy hour, a QR code for the menu, Wi-Fi details, a dessert or wine feature, or event and room information in a hotel. They are cheap to print and easy to get slightly wrong, either too flimsy to stand up or too permanent for a message that changes every week. We print table tents and specials cards for restaurants, hotels and event venues, and this is how we help choose the format.
+## What are the main types of table tents?
+There are four common formats, and they differ in how many sides they show, how steady they are and how often you can change the message. A folded A-frame table tent is a single card scored once and folded into an upside-down V, showing two panels, one to each side of the table. A tri-fold table tent is scored twice and folded into a triangle with a base flap, showing three panels so it reads from three directions and sits more steadily. An acrylic sign holder is a clear plastic stand that holds a separately printed paper insert, usually 4 x 6, 5 x 7 or 8.5 x 11 inches. A rigid sign is printed directly on a thin plastic or board and stands on its own or in a base.
+- A-frame folded card: two sides, lowest cost per piece
+- Tri-fold folded card: three sides, steadier on the table
+- Acrylic holder with insert: reusable stand, replaceable insert
+- Rigid printed sign: durable, for messages that rarely change
+## A-frame vs tri-fold vs acrylic holder vs rigid sign: how do they compare?
+Each format fits a different message lifespan and budget. Here is a side-by-side comparison.
+- A-frame folded tent. Best for: weekly specials, promotions, event nights. Durability: days to weeks on coated stock, longer with lamination. Typical use: restaurant and bar tables, conference tables. Pros: least expensive, quick to reprint, two message panels. Cons: can tip over on busy tables; paper versions stain.
+- Tri-fold folded tent. Best for: tables seen from several sides, such as round tables and bar tops. Durability: weeks, longer when laminated. Typical use: dessert and drink features, banquet tables. Pros: three panels, more stable base. Cons: slightly more paper and folding than an A-frame.
+- Acrylic holder with printed insert. Best for: QR menus, Wi-Fi details, standing promotions. Durability: the holder lasts years; inserts last weeks to months. Typical use: cafes, hotel rooms, front desks, waiting rooms. Pros: protects the print, cheap to update. Cons: higher upfront cost for the holders.
+- Rigid printed sign. Best for: permanent table information. Durability: months to years. Typical use: hotel rooms, reserved and table number signs. Pros: wipeable, does not bend. Cons: costs more to change.
+## What size should a table tent be?
+Most table tents show panels about 4 x 6 inches or 5 x 7 inches, which is large enough to read from a seat and small enough to leave room for plates and glasses. A 4 x 6 tent suits small cafe and bar tables and short messages, such as a single special and a QR code. A 5 x 7 tent gives room for a photo, a headline and three or four lines of copy, which suits wine features, dessert menus and banquet tables. Larger 8.5 x 11 inch signs in acrylic holders work on counters, hostess stands and buffet lines rather than dining tables. Keep the message short: a headline of a few words in large type, one supporting line, a price or offer if it applies, and one call to action.
+- 4 x 6 inches: small tables, single special, QR code
+- 5 x 7 inches: photo plus short copy, banquet and dining tables
+- 8.5 x 11 inches: counters, buffets and front desks, usually in a holder
+- Headline type: large enough to read from across the table, often 36 pt or more
+- QR code: at least about 1 inch square with a quiet margin
+## Which paper or material should table tents be printed on?
+Folded table tents need a heavy cover stock so they stand up straight after scoring, and the coating should match how often they are handled and wiped. A 14 pt or 16 pt coated cover is the usual choice for folded tents; lighter stocks bow in the middle and tip over. For tables that get wiped between guests, add gloss or matte lamination, or print on a synthetic stock, which resists water and grease and can be wiped clean. Uncoated stock looks natural but marks easily, so it suits short events rather than daily service. Inserts for acrylic holders can be printed on lighter cover stock, since the holder does the work of standing up and protecting them.
+- Folded tents: 14 pt or 16 pt coated cover, always scored before folding
+- Wipeable tents: laminated or synthetic stock
+- Acrylic holder inserts: cover stock, sized exactly to the holder
+- Rigid signs: printed plastic or board for long-term use
+- Eco option: FSC-certified or recycled stock for short promotions
+## How should table tent artwork be set up?
+Set up the artwork on the flat layout with each panel in its correct orientation, because folded tents are printed flat and then scored and folded. On an A-frame, the two panels face opposite directions, so one panel prints upside down on the flat sheet relative to the other. On a tri-fold, the base flap is usually left blank or used for small print. Ask for the template that matches your size and fold.
+- Bleed: 1/8 inch past every trim edge
+- Safe zone: keep text 1/8 inch inside the trim and away from score lines
+- Resolution: food photos at 300 DPI at final size
+- Panels: check the orientation of each panel on a folded proof
+- QR codes: test from seated distance on a printed proof, and link to a page you can update
+## Which table tent format should you choose?
+Choose by how long the message will stay on the table and how much handling it gets. Short-lived offers belong on inexpensive folded tents; information that stays for months belongs in a holder or on a rigid sign.
+- Weekly or daily specials: A-frame folded tents, 14 pt coated, reprinted as needed
+- Round tables, bar tops and banquets: tri-fold tents, laminated if reused
+- QR menu and ordering codes: acrylic holder with a 4 x 6 insert, or a rigid sign
+- Hotel rooms and front desks: acrylic holders or rigid signs with Wi-Fi and service details
+- One-night events and fundraisers: A-frame tents on coated or FSC-certified stock
+If you tell us your table sizes, how often the message changes and how the tables are cleaned, we can recommend the format and send a proof before printing.`,
+  },
+  {
     slug: "foil-stamping-vs-spot-uv-vs-embossing",
     title: "Foil stamping vs spot UV vs embossing: which print finish should you choose?",
     description: "A side-by-side comparison of foil stamping, spot UV and embossing or debossing: how each looks and feels, which paper stocks they need, file setup rules, run-length economics, and which finish to choose for business cards, brochure covers, certificates and folders.",

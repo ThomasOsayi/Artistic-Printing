@@ -55,7 +55,7 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 Fixed panel (created 2026-11-19). Run 5 per Thursday, alternating set A and set B so all 10 are covered every 2 weeks. Engines: Perplexity (logged out), Bing, Google (AI Overview).
 - Set A: (1) commercial printer in Los Angeles (2) where to print NCR forms in Los Angeles (3) dental office printing Los Angeles (4) same week business card printing Los Angeles (5) banner printing near Mid-City Los Angeles
 - Set B: (6) restaurant menu printing Los Angeles (7) printing for car dealerships Los Angeles (8) school banner printing Los Angeles (9) medical forms printing Los Angeles (10) print shop near Pico Boulevard Los Angeles
-Next Thursday (2026-12-10): set B. (2026-12-03 ran set A.)
+Next Thursday (2026-12-17): set A. (2026-12-10 ran set B.)
 
 ---
 
@@ -247,7 +247,7 @@ Next Thursday (2026-12-10): set B. (2026-12-03 ran set A.)
 - industry-healthcare-printing-los-angeles: title "Healthcare & Medical Printing Services in Los Angeles"; description "Medical and healthcare printing in LA: patient intake and NCR forms, consents, prescription pads, signage and bilingual materials. HIPAA-aware, BAA available." (drops the unconfirmed "24-48hr turnaround")
 - Still not applied (live titles unchanged): the 2026-11-21 banner and business card meta in the same array. One apply run covers all four.
 
-**AI visibility:** not run (Thursdays only). Next Thursday (2026-12-10): set B. (2026-12-03 ran set A.)
+**AI visibility:** not run (Thursdays only). Next Thursday (2026-12-17): set A. (2026-12-10 ran set B.)
 
 **Mention action suggested:** claim or update the free Yelp business page at https://biz.yelp.com (Yelp is cited for the Pico Blvd and menu queries in both Google and Bing): confirm name, 5878 W Pico Blvd address and phone match Google, set the category to Printing Services, and add 3 or 4 shop and finished-job photos.
 
@@ -406,3 +406,43 @@ Next Thursday (2026-12-10): set B. (2026-12-03 ran set A.)
 **Deploy:** commit e955544 deployed; all 3 new guides return 200, show lastmod 2026-12-08 in sitemap.xml and are listed in llms.txt. Indexing requests left to the daily indexing task.
 
 **Mention action suggested:** claim the free Foursquare for Business listing (https://foursquare.com/business/), whose places data feeds many maps and AI apps: search "Artistic Printing" at 5878 W Pico Blvd, claim it, and make name, address, phone, hours, website and the "Print Shop" category match Google.
+
+---
+
+## 2026-12-10 (Thu)
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Nov 11 to Dec 8):
+- Clicks 30 (26 last run), impressions 5.22K (4.33K), CTR 0.6% (0.6%), avg position 24.4 (25.9)
+- Generative AI report: 721 AI feature impressions (536 last run), 4 AI feature clicks (4); daily AI impressions jumped to about 100+/day in the last few days. By page: NCR guide 96, menus guide 93, matte/gloss guide 76, program guide 71, sign materials 49, digital/offset 46, padded/booked 30, / 29 (3 clicks), statement 25, flyer paper weight 22, coated/uncoated 21, dental 21, /healthcare 10 (1 click)
+- Top pages: / 761 imp (13 clicks, pos 34.9), statement guide 578 (16.4), matte/gloss 449 (20.5, 4 clicks), /about 402 (8.3, 2 clicks; mostly the unrelated Elmont NY query), /healthcare 303 (63.3, 1 click), menus 258 (7.1, 1 click), program 254 (8.9, 2 clicks), /education 249 (54.0), NCR 248 (6.2), sign materials 238 (20.2), /hospitality 180 (47.8, 2 clicks), digital/offset 152 (7.7), thickness 152 (17.3), /contact 151 (10.5, 2 clicks), padded/booked 133 (6.5, 1 click), event displays 109 (9.4), dental 105 (23.8), flyer paper weight 89 (15.1), /portfolio 86 (4.8), vinyl/mesh 81 (25.5), dealership 80 (6.5, 1 click), coated/uncoated 70 (8.6). First clicks on FSC guide and school checklist (1 each).
+- Opportunity queries (pos 5-25): statement cluster ("statement printing and mailing" 229 imp pos 13.1, "statement mailing" 80 at 18.0, "statement printing" 79 at 22.6, "arm statement letter printing" 18 at 15.7, "statement printing and mailing services" 14 at 19.2, "statement insert printing" 11 at 5.5, "which way should patient statements be mailed" 7 at 15.4), snap-set cluster ("snapset forms" 19 at 9.6, "snapset form printing" 17 at 8.5, "snap out form" 8 at 9.8), "how much does durable menu paper cost compared to lamination" 11 (6.6), "what's the difference between synthetic and laminated menus" 9 (6.6), "educational print fulfillment los angeles ca" 16 (18.1), "printing for auto dealerships" 11 (17.3), "foam pvc vs aluminum composite" 9 (12.8), "soft touch vs matte business cards" 5 (5.6)
+- Dec 17 refresh candidates confirmed: statement guide (578 imp, pos 16.4), matte/gloss ("matte or glossy business cards" 38 imp pos 50), sign materials ("what is coroplast signs" 18 at 92, "is coroplast waterproof" 14 at 42), vinyl/mesh ("mesh banner vs vinyl banner" 24 at 53), menus guide (AI fix queue), dental (AI fix queue)
+- Indexing: 40 indexed (29 last run), 7 not indexed (1 x 404 old spam URL, 6 x crawled - currently not indexed). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics: dashboard charts stayed blank in the built-in browser again and the API still returns "Web Analytics not found", so no visitor or AI referral numbers (last reading 2026-12-05: 78 visitors/7 days, 0 AI referrals).
+
+**Guides published** (2026-12-10):
+- 24 lb bond vs 28 lb vs 70 lb text vs 80 lb text: what paper should your letterhead be printed on? (comparison; "letterhead paper weight"; uses the "letterhead and envelopes, matching sets" service on the live services page)
+- What size presentation folder do you need? 9 x 12 pockets, card slits, capacity and paper stock ("presentation folder sizes"; uses Presentation Folders from the live LocalBusiness serviceType and "folders" on the services page)
+- A-frame vs tri-fold table tents vs acrylic sign holders: which should a restaurant use? (comparison; "table tent printing"; uses "Table Tents & Specials, rigid or folded" on the live hospitality page)
+
+**Refreshed:** none. Oldest guides are from 2026-11-17 (23 days); the refresh rule needs 30+ days. First eligible Dec 17 (Thu).
+
+**AI visibility (set B; recorded in the AI Search Visibility dashboard):**
+- Named in 4 of 13 answers today. Google AI 4/7 (5 questions + 2 reruns), Bing Copilot 0/5 (Copilot answered only q8), Perplexity 0/1 (q6 answered logged out; q7 onward hit "Sign up and repeat your request", stopped).
+- Google: (6) restaurant menus: AI Overview with a price table (Indie Printing, Gold Image Printing, Seda's Printing, Take-Out Menu Print Shop, LA Business Printing Service, Super Copy); not named. (7) car dealerships: named FIRST, linked to /automotive-printing-los-angeles, on both runs (others: Quixprint, MyPrintEasy, Dealer-Mate, Universal Reprographics, Cliff Digital, X-IGENT, CR&A Custom, Printing Fly). (8) school banners: short GBP-based overview (Los Angeles Banner Printing, Printing Fly, B Printing & Signs, Image Square Printing); not named. (9) medical forms: named FIRST with address and phone, linked to /healthcare-printing-los-angeles, on both runs (others: Indie Printing, Artistic Press, Torbati Printing, Universal Reprographics, Super Copy, Printers Company). (10) print shop near Pico Blvd: GBP-based (Genesis Printing at 5872 W Pico, Copyland, ABC Imaging); we are not named even though our site ranks in the organic results below.
+- Note: Google AI still repeats "vehicle wraps" (automotive) and "24-48 hour turnaround" (healthcare) from older crawls; the live meta descriptions no longer say either. The pending content-update batches (healthcare description drops 24-48hr) would help.
+- Bing: no Copilot answer for q6, q7, q9, q10. On q7 and q9 Artistic Printing Company is #1 in the Bing local pack and the top organic result. q8 Copilot answer: Printing Fly, LA Print Center, Summit Printing Pro, Los Angeles Banner Printing.
+- Perplexity q6: Gold Image Printing, Magenta Color Print, Indie Printing, Axiom Print, LA Print Center.
+- 28-day dashboard (30 rows): named in 5 (17%); 14-day rate 17%. Gap sources in answers that did not name us: google.com (GBP) 10, supercopyinla 3, laprintcenter 3, platinumprintusa 2, minuteman 2, lacopycenter 2, indieprinting 2, goldimageprinting 2, sedasprinting 2. Named instead most: Printing Fly 5, Minuteman Press 4, LA Press Printing 3, Super Copy 3, LA Print Center 3, Gold Image Printing 3.
+- Cited page checked: goldimageprinting.com/menus-printing.html (about 1,500 words, a dedicated menu page with a grid of menu types: die-cut, foil, plastic, restaurant, take-out, ultra-thick; no schema). Our matching content (menus guide and /hospitality) covers materials well but has no section listing the menu formats a restaurant can order (take-out tri-folds, table menus, specials inserts, kids menus) with sizes.
+
+**AI visibility fix queue:**
+- Dec 17 (refresh window): menus guide refresh, add a "What types of restaurant menus can you print?" section with formats and sizes (8.5 x 11 and 8.5 x 14 take-out tri-folds, 11 x 17 folded dinner menus, 4.25 x 11 and 4 x 9 inserts, kids menus, table tents) and link the new table tent guide; set updated.
+- Dec 17+: dental checklist guide refresh (direct-answer opening for "dental office printing", patient handouts and appointment cards section, link to patient brochure guide).
+- Saturday Dec 12: propose a hospitality page copy/meta update that names menu formats (take-out, dine-in, table tents) so the page matches "restaurant menu printing" wording.
+
+**Proposed landing-page updates:** none (Saturday task). Still waiting to be applied at /admin/content-update: batches "SEO meta 2026-11-21", "SEO meta 2026-11-28" and "SEO meta 2026-12-05".
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200; sitemap.xml 200, 36 guides, 52 URLs, every URL has a lastmod (before this deploy).
+
+**Mention action suggested:** Google Business Profile reviews. GBP is the source of 10 of the 25 answers that did not name us, and on the "print shop near Pico Boulevard" query Google named Genesis Printing next door (5872 W Pico) but not us; Bing shows no rating at all for Artistic Printing Company. In business.google.com > "Ask for reviews", copy the review link and text it to 3 recent happy clients (one healthcare, one dealership, one restaurant).
