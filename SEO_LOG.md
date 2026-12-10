@@ -446,3 +446,5 @@ Next Thursday (2026-12-17): set A. (2026-12-10 ran set B.)
 **Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200; sitemap.xml 200, 36 guides, 52 URLs, every URL has a lastmod (before this deploy).
 
 **Mention action suggested:** Google Business Profile reviews. GBP is the source of 10 of the 25 answers that did not name us, and on the "print shop near Pico Boulevard" query Google named Genesis Printing next door (5872 W Pico) but not us; Bing shows no rating at all for Artistic Printing Company. In business.google.com > "Ask for reviews", copy the review link and text it to 3 recent happy clients (one healthcare, one dealership, one restaurant).
+
+**Deploy:** commit 5803498 deployed; all 3 new guides return 200, show lastmod 2026-12-10 in sitemap.xml (39 guides) and are listed in llms.txt. Indexing requests left to the daily indexing task.
