@@ -484,3 +484,5 @@ Next Thursday (2026-12-17): set A. (2026-12-10 ran set B.)
 **Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked). Note: rapid curl requests to landing pages hit the Vercel Security Checkpoint (bot challenge) this run; pages load normally in a browser.
 
 **Mention action suggested:** Google Business Profile menu service. Google's AI answers for restaurant menu printing are built from GBP listings and do not name us. In business.google.com > Edit services, add "Restaurant menu printing" (dine-in, take-out, table tents, specials) and post one photo of a real printed menu or table tent job with a link to /hospitality-printing-los-angeles.
+
+**Deploy:** commit b4f6e47 deployed (READY); all 3 new guides return 200, show lastmod 2026-12-12 in sitemap.xml (42 guides, 58 URLs, every URL has a lastmod) and are listed in llms.txt (200). Indexing requests left to the daily indexing task.
