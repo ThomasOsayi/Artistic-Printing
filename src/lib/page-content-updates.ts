@@ -116,6 +116,31 @@ export const CONTENT_UPDATES: ContentUpdate[] = [
       metaTitle: 'Auto Dealership & Automotive Printing Services in LA',
     },
   },
+  // ─── Batch: SEO meta and copy (2026-12-12) ───────────────────────────
+  // Brochure: 53 imp, 0 clicks, pos ~23 ("brochure printing los angeles" 14 imp pos 21,
+  // "brochure printing in los angeles" 9 pos 21, "pamphlet printing los angeles" 8 pos 23,
+  // "custom brochures los angeles" 6 pos 20). Title adds "pamphlet"; description names folds and stocks.
+  // Hospitality: Google AI Overviews for "restaurant menu printing" cite pages that list menu formats;
+  // printIntro (not pinned by CLIENT_CORRECTIONS) now names dine-in, take-out and specials formats.
+  {
+    id: 'service-brochure-printing-los-angeles',
+    label: 'Brochure (SEO meta 2026-12-12)',
+    fields: {
+      metaTitle: 'Brochure & Pamphlet Printing in Los Angeles',
+      metaDescription:
+        'Custom brochure and pamphlet printing in Los Angeles: tri-fold, bi-fold, Z-fold and booklets on 100 lb gloss or 80 lb matte, folded in-house. Free LA delivery.',
+    },
+  },
+  {
+    id: 'industry-hospitality-printing-los-angeles',
+    label: 'Hospitality (menu formats copy 2026-12-12)',
+    fields: {
+      sections: {
+        printIntro:
+          'From dine-in dinner and wine menus and take-out menus to table tents, specials inserts and full hotel collateral rollouts, we handle the full range of restaurant menu printing and hospitality print.',
+      },
+    },
+  },
   // ─── Batch: client-requested removals (Dec 2026) ─────────────────────
   // Also applied at render time (see CLIENT_CORRECTIONS below) so the live
   // site is correct even before this batch is run from /admin.

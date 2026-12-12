@@ -18,6 +18,170 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "die-cut-vs-kiss-cut-vs-sheet-vs-roll-stickers",
+    title: "Die-cut vs kiss-cut vs sheet vs roll stickers: which should you order?",
+    description: "A side-by-side comparison of die-cut, kiss-cut, sheet and roll stickers and labels: how each is cut, what it is best for, how to set up a cut line with bleed and a safe zone, common sizes, and which format to choose for giveaways, packaging, product labels and events.",
+    date: '2026-12-12',
+    keywords: ["die cut vs kiss cut stickers", "kiss cut stickers", "sticker sheets vs roll labels", "custom shape stickers", "cut line setup for stickers", "sticker printing los angeles"],
+    shortAnswer: "A die-cut sticker is cut all the way through the sticker and its backing, so each one comes out as a loose piece in the shape of your design. A kiss-cut sticker is cut only through the sticker layer, leaving a larger backing around it, which makes it easier to peel and gives you room to print on the backing. Choose die-cut for handouts and giveaways, kiss-cut sheets when you want several stickers together, and roll labels when you apply hundreds or thousands by hand or with an applicator.",
+    related: [
+      { href: "/services", label: "All print services, including labels and stickers in any size and quantity" },
+      { href: "/guides/paper-vs-vinyl-vs-bopp-vs-polyester-labels", label: "Guide: paper vs vinyl vs BOPP vs polyester labels" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Are kiss-cut stickers easier to peel than die-cut stickers?", a: "Usually yes, because the extra backing around a kiss-cut sticker lets you bend the liner and lift the edge, while a die-cut sticker has backing only exactly under the design." },
+      { q: "Can a sticker be any shape?", a: "Yes, both die-cut and kiss-cut stickers can follow a custom outline, but very thin points and tight inside corners can tear, so keep shapes simple with a smooth border." },
+      { q: "What is a cut line?", a: "A cut line is a separate vector path in your file, usually set as a named spot color, that tells the cutter exactly where to cut around your design." },
+      { q: "Should I order stickers on sheets or rolls?", a: "Order sheets for small batches handed out or applied by hand in small numbers, and rolls for larger quantities applied to products, packages or mailers." },
+      { q: "How much bleed does a sticker need?", a: "Plan on 1/8 inch of bleed beyond the cut line on any color that touches the edge, and keep text and logos at least 1/8 inch inside it." },
+    ],
+    body: `Stickers and labels look simple, but the way they are cut changes how they peel, how they ship and how fast your team can use them. We print labels and stickers in any size and quantity, and the first question we ask is how they will be used. This guide explains the four formats you will hear about and when each one makes sense.
+## What is the difference between die-cut and kiss-cut stickers?
+The difference is how deep the blade goes. A die-cut sticker is cut through both the sticker material and the paper backing (the liner), so every sticker comes out as a separate piece in the exact shape of your design. A kiss-cut sticker is cut only through the top sticker layer, leaving the liner intact, so the sticker sits on a larger rectangle or shape of backing. Both can follow a custom outline such as a logo, a circle or a rounded rectangle. In practice, die-cut stickers look cleaner as a single loose piece, which is why they are popular as giveaways, laptop stickers and inserts in a bag or box. Kiss-cut stickers are easier to peel because you can bend the extra backing and lift the corner, and the backing can carry printing of its own, such as instructions, a website or a second logo. Both use the same materials, so the choice of vinyl, paper or film is a separate decision.
+## Die-cut vs kiss-cut vs sheet vs roll: how do they compare?
+Each format suits a different way of handing out or applying stickers. Here is a side-by-side view.
+- Die-cut singles. Best for: giveaways, swag bags, mailers and retail counters. Durability: depends on material; vinyl lasts outdoors. Typical use: logo stickers and event handouts. Pros: clean custom shape, feels like a product. Cons: harder to start peeling, slower to apply in bulk.
+- Kiss-cut singles. Best for: stickers that need easy peeling or a printed backing. Durability: same as die-cut for the same material. Typical use: product inserts with instructions, promotional stickers. Pros: easy to peel, backing can be printed. Cons: the extra backing makes each piece larger.
+- Kiss-cut sheets. Best for: several stickers or labels together on one page, often 4 x 6 or 8.5 x 11 inches. Durability: same as the material. Typical use: name labels, sticker packs, classroom and office labeling. Pros: many designs in one piece, easy to store and distribute. Cons: slower for very large application jobs.
+- Roll labels. Best for: hundreds or thousands of identical labels. Durability: same as the material. Typical use: product, packaging, shipping and food labels. Pros: fastest to apply by hand or with an applicator. Cons: less suited to handing out as individual stickers.
+## When should you choose roll labels instead of sheets or singles?
+Choose roll labels when the labels go onto something, rather than into someone's hand. Rolls keep labels in a continuous strip on a liner, so a person can peel one after another without handling loose pieces, and larger operations can load the roll into a labeling machine. As a rough guide, sheets or singles work well up to a few hundred pieces applied by hand, while product and packaging labels used every day are usually easier on rolls. If you plan to use an applicator or a label printer, check its requirements before you order: the core size (3 inch cores are common for applicators, 1 inch cores for many desktop dispensers), the maximum roll diameter, and the unwind direction, which tells the machine which edge of the label leaves the roll first. Getting these three details right avoids rewinding rolls by hand or labels that come off upside down. If you are not sure, tell us what you are labeling and how, and we will help confirm the format before printing.
+## How should you set up a file for a custom shape sticker?
+A custom shape sticker needs artwork with bleed plus a separate cut line. Build the design at final size and extend any background color or image 1/8 inch beyond the cut line, so slight shifts during cutting do not leave a white sliver at the edge. Keep text, logos and important details at least 1/8 inch inside the cut line. The cut line itself should be a single closed vector path on its own layer, usually set as a named spot color (CutContour is a common name), stroked thinly and set to overprint so it does not print. Very sharp points, thin necks and deep inside corners can tear or lift, so most shapes look and last better with a smooth offset border of about 1/16 to 1/8 inch around the design, often in white. Images should be 300 DPI at final size, and text is safest converted to outlines or with fonts embedded in the PDF.
+- Bleed: 1/8 inch beyond the cut line
+- Safe zone: 1/8 inch inside the cut line
+- Cut line: one closed vector path on its own layer, named spot color, set to overprint
+- Border: about 1/16 to 1/8 inch offset for complex shapes
+- Images: 300 DPI at final size
+## What sizes do businesses usually order?
+Most business stickers fall into a few practical sizes. Logo stickers for giveaways and packaging are often 2 x 2 or 3 x 3 inches as circles or squares, which are big enough to read and small enough for a laptop, water bottle or box flap. Rectangular stickers of 2 x 3.5 inches match a business card and fit nicely in a mailer. Product labels vary with the container, so measure the flat area of the bottle, jar or box and leave about 1/8 inch of clearance from seams and curves. Sheet formats are usually 4 x 6 inches for small sticker packs or 8.5 x 11 inches for name and file labels. Common order quantities start in the hundreds for events and run into the thousands for product labels, and the price per sticker usually drops as quantity rises because setup is shared across more pieces.
+- Giveaway logo stickers: 2 x 2 or 3 x 3 inches, die-cut or kiss-cut
+- Mailer and bag stickers: 2 x 3.5 inches
+- Sticker packs: 4 x 6 inch kiss-cut sheets
+- Office and name labels: 8.5 x 11 inch sheets
+- Product labels: sized to the container, on rolls
+## Which sticker format should you choose?
+Pick the format by who handles the sticker and how many you need. If the sticker is a gift or a handout, die-cut singles feel most like a finished product. If people need to peel it quickly or you want instructions on the back, choose kiss-cut. If several designs belong together, use kiss-cut sheets. If your team applies the same label over and over, use rolls.
+- Events, trade shows and swag bags: die-cut singles in vinyl
+- Product inserts with instructions or a website on the backing: kiss-cut singles
+- School, office and classroom labeling: kiss-cut sheets on paper
+- Product, food and shipping labels: roll labels sized to the container
+- Outdoor use on equipment or vehicles: vinyl or polyester, with a laminate
+Send us your artwork and tell us where the sticker will go and how many you need, and we will suggest the format and material and send a proof showing the cut line before anything is printed.`,
+  },
+  {
+    slug: "notepad-sizes-and-sheets-per-pad",
+    title: "What size custom notepad should you order? 4.25 x 5.5 vs 5.5 x 8.5 vs 8.5 x 11, and 25, 50 or 100 sheets",
+    description: "A comparison of the common custom notepad sizes (4.25 x 5.5, 5.5 x 8.5, 8.5 x 11 and 3.5 x 8.5 list pads), how many sheets per pad to choose, which paper and chipboard backing to use, how to design the writing area, and which notepad fits giveaways, offices, clinics and real estate.",
+    date: '2026-12-12',
+    keywords: ["custom notepad sizes", "notepad printing", "how many sheets in a notepad", "branded notepads for business", "notepad paper weight", "notepad printing los angeles"],
+    shortAnswer: "The most popular custom notepad is 4.25 x 5.5 inches (a quarter letter sheet) with 50 sheets, because it is cheap to produce, fits on any desk and works as a giveaway. Choose 5.5 x 8.5 inches (half letter) for notes and instructions people keep, 8.5 x 11 inches for desk pads and meeting notes, and a narrow 3.5 x 8.5 or 4.25 x 11 inch list pad for to-do and shopping lists. Notepads are usually printed on uncoated 20 lb or 24 lb bond, glued along the top edge and backed with stiff chipboard.",
+    related: [
+      { href: "/services", label: "All print services, including custom branded notepads" },
+      { href: "/guides/letterhead-paper-24lb-bond-vs-28lb-vs-70lb-text-vs-80lb-text", label: "Guide: what paper should your letterhead be printed on?" },
+      { href: "/guides/padded-vs-booked-vs-snap-set-carbonless-forms", label: "Guide: padded vs booked carbonless forms" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "How many sheets are in a custom notepad?", a: "Custom notepads are usually made with 25, 50 or 100 sheets per pad, and 50 sheets is the most common choice for branded giveaway pads." },
+      { q: "What paper is best for notepads?", a: "Uncoated paper such as 20 lb or 24 lb bond is best, because ballpoint pens, pencils and markers write cleanly on it and it tears off neatly." },
+      { q: "Can notepads be printed in full color?", a: "Yes, notepads can be printed in full color or in one or two spot colors, and lighter backgrounds keep the writing area readable." },
+      { q: "Do notepads need bleed?", a: "Only if color runs to the edge of the sheet, in which case add 1/8 inch of bleed and keep text and logos 1/4 inch inside the trim." },
+      { q: "Should I order notepads or carbonless forms?", a: "Order notepads when each sheet is a single original, and carbonless forms when you need one or more copies of what is written." },
+    ],
+    body: `A branded notepad is one of the few printed pieces people keep within arm's reach for weeks. We print custom branded notepads and pad them in our own bindery, and most of the planning comes down to three choices: size, sheet count and paper. This guide walks through each one.
+## What sizes do custom notepads come in?
+Most custom notepads are cut from standard letter size paper, which keeps them efficient to print. The four sizes we see most often are 4.25 x 5.5 inches (a quarter of a letter sheet), 5.5 x 8.5 inches (half letter), 8.5 x 11 inches (full letter) and narrow list pads of 3.5 x 8.5 or 4.25 x 11 inches. Square pads of 3 x 3 or 4 x 4 inches are also possible for short notes. Because four quarter letter pads or two half letter pads come from one sheet, these sizes waste the least paper, which usually helps the price. Odd sizes are possible, but they can leave more trim waste on each sheet. Think about where the pad will live before choosing: a reception counter, a car dashboard, a refrigerator door and a conference table all suit different shapes.
+## 4.25 x 5.5 vs 5.5 x 8.5 vs 8.5 x 11 vs list pads: how do they compare?
+Each size trades writing space against how easy it is to carry and how many you can afford to give away. Here is a side-by-side view.
+- 4.25 x 5.5 inches (quarter letter). Best for: giveaways, phone messages, quick notes. Durability: good with a chipboard back. Typical use: real estate, insurance, banks, trade shows. Pros: lowest cost per pad, fits any desk. Cons: small writing area.
+- 5.5 x 8.5 inches (half letter). Best for: instructions, intake notes and notes people keep. Durability: good. Typical use: medical and dental offices, service counters, hotels. Pros: room for several lines and a logo. Cons: costs more per pad than quarter letter.
+- 8.5 x 11 inches (full letter). Best for: desk pads, meeting notes, planning sheets. Durability: very good with a heavy back. Typical use: offices, schools, conference rooms. Pros: largest writing area, can carry a printed grid or schedule. Cons: highest cost per pad, not portable.
+- 3.5 x 8.5 or 4.25 x 11 inches (list pads). Best for: to-do and shopping lists. Durability: good. Typical use: refrigerator and kitchen gifts, real estate closings. Pros: long, narrow shape suits lists. Cons: less space for wide logos.
+## How many sheets should a notepad have?
+Choose 25, 50 or 100 sheets per pad depending on how long you want the pad to last and how much you want to spend. Fifty sheets is the most common choice for branded pads: it feels substantial, lasts several weeks of normal use and keeps the cost per pad reasonable. Twenty-five sheets suits event giveaways where you want to hand out more pads for the same budget, and 100 sheets suits desk pads and office supply pads that should last months. On 20 lb bond, a 50 sheet pad is roughly 1/4 inch thick and a 100 sheet pad roughly 1/2 inch, before the backing. If the pad goes into a mailer or a folder pocket, check that thickness against the space you have. For giveaways, it often makes more sense to print more pads with fewer sheets, since every recipient sees your logo on the first page.
+- 25 sheets: event and trade show giveaways
+- 50 sheets: the standard branded notepad
+- 100 sheets: desk pads and pads used every day
+## What paper and backing do notepads use?
+Notepads are almost always printed on uncoated paper, because ballpoint pens, pencils, gel pens and markers write cleanly on it and do not smear. Common choices are 20 lb bond (about 75 gsm), which is copy paper weight and tears off easily, and 24 lb bond (about 90 gsm), which feels a little more premium and shows less ink through from the sheet below. Heavier 60 lb or 70 lb uncoated text is used for pads where each sheet is kept, such as recipe or planning pads. After printing, the sheets are stacked with a stiff chipboard backer, then a padding adhesive is brushed along one edge so each sheet tears away cleanly. Most pads are glued along the top edge; side gluing is common on list pads and some desk pads. Avoid gloss coated paper for any notepad, since pen ink can bead and smudge on it.
+- Standard: 20 lb bond, top glued, chipboard back
+- Premium: 24 lb bond or 70 lb uncoated text
+- Avoid: gloss or silk coated paper for writing surfaces
+## How do you design a notepad people actually use?
+Leave most of the page for writing. Put the logo and contact details in a band about 1 to 1.5 inches deep at the top or bottom, and keep the rest of the sheet light. If you add writing lines, print them as a pale tint, around 10 to 20 percent of a color, so they guide handwriting without competing with it; standard ruled spacing is about 9/32 inch (college ruled) or 11/32 inch (wide ruled). Full color background images can look striking but make writing hard to read, so keep any image very light or limited to the header. Keep text and logos at least 1/4 inch inside the trim, and add 1/8 inch of bleed if color touches the edge. Remember that the top 1/4 inch or so of a top-glued pad is covered by the padding adhesive.
+- Header or footer band: 1 to 1.5 inches deep
+- Writing lines: 10 to 20 percent tint, 9/32 or 11/32 inch spacing
+- Safe zone: 1/4 inch from trim; bleed 1/8 inch if color touches the edge
+- Glue edge: leave the top 1/4 inch clear of important details on top-glued pads
+## Which notepad should you choose?
+Choose by where the pad will be used and whether it is a gift or a working tool. For a giveaway that keeps your name on a desk, quarter letter pads with 50 sheets are the best value. For a working pad at a front desk or clinic, half letter pads with a simple ruled area are more useful. For an office desk or meeting room, full letter pads with 50 or 100 sheets work best.
+- Real estate, insurance and bank giveaways: 4.25 x 5.5 inches, 50 sheets, 20 lb bond
+- Medical, dental and service counters: 5.5 x 8.5 inches, 50 sheets, light ruled lines
+- Offices and conference rooms: 8.5 x 11 inches, 50 or 100 sheets
+- Kitchen and to-do list gifts: 3.5 x 8.5 or 4.25 x 11 inches, side or top glued
+- Need copies of what is written: use carbonless forms instead of a notepad
+Send us your logo and tell us how the pads will be used, and we will suggest a size and sheet count and show you a proof before printing.`,
+  },
+  {
+    slug: "appointment-card-printing-size-stock-and-layout",
+    title: "How should you print appointment cards? Size, writable stock and layout for medical and dental offices",
+    description: "How to print appointment cards that staff can write on: the standard 3.5 x 2 inch size and folded options, uncoated vs matte vs gloss vs soft-touch stock for pen writing, what information to include, line spacing and layout, and whether to combine appointment cards with clinician business cards.",
+    date: '2026-12-12',
+    keywords: ["appointment card printing", "appointment cards for dental office", "medical appointment cards", "writable business card stock", "appointment reminder cards", "appointment card printing los angeles"],
+    shortAnswer: "Most appointment cards are printed at the standard business card size of 3.5 x 2 inches, with the practice's logo and contact details on the front and blank lines for the date and time on the back. The writing side must be uncoated or have a pen-friendly finish, because gloss coatings, UV and soft-touch laminates make ballpoint ink skip or smear. Many offices print the appointment layout on the back of each clinician's business card, so one card does both jobs.",
+    related: [
+      { href: "/business-card-printing-los-angeles", label: "Business card printing in Los Angeles" },
+      { href: "/healthcare-printing-los-angeles", label: "Healthcare and medical printing in Los Angeles" },
+      { href: "/guides/dental-office-printed-forms-checklist", label: "Guide: which printed forms does a dental office need?" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What size is an appointment card?", a: "The standard appointment card is 3.5 x 2 inches, the same as a business card, so it fits in a wallet and a standard card holder." },
+      { q: "Can you write on matte business cards?", a: "Ballpoint pen usually writes on matte coated card stock, but an uncoated stock or an uncoated back is the most reliable choice for every kind of pen." },
+      { q: "Can you write on gloss or soft-touch cards?", a: "Not reliably, because ballpoint ink tends to skip on gloss and UV coatings and can smear on soft-touch laminate, so keep those finishes on the front only." },
+      { q: "How many lines should an appointment card have?", a: "One appointment needs lines for date, day and time; practices that book a series of visits often print three to six rows instead." },
+      { q: "Should appointment cards be bilingual?", a: "For many Los Angeles practices yes, and English and Spanish labels side by side on the writing lines usually fit on a standard card." },
+    ],
+    body: `An appointment card is small, but it is handled by staff dozens of times a day and kept by patients until the next visit. We print business cards and clinician cards for medical and dental practices, and appointment cards follow the same specs with one extra requirement: someone has to write on them quickly with whatever pen is at the front desk.
+## What size is a standard appointment card?
+The standard appointment card is 3.5 x 2 inches, the same size as a business card. That size fits wallets, phone cases and the card holders already on most front desks, and it can be printed alongside staff business cards on the same order. If you need more room, there are two common options. A folded card is printed flat at 3.5 x 4 inches and folded to 3.5 x 2 inches, which gives four panels: the front for your logo, the inside for one or more appointments, and the back for directions, a cancellation policy or a second language. A larger 4 x 6 inch reminder card works when the card goes into a bag with aftercare instructions rather than a wallet. Square 2 x 2 inch cards look modern but leave very little writing space, so they are rarely a good fit for appointments.
+- Standard: 3.5 x 2 inches
+- Folded: 3.5 x 4 inches flat, folds to 3.5 x 2
+- Larger reminder card: 4 x 6 inches
+## Uncoated vs matte vs gloss vs soft-touch: which card stock can you write on?
+The writing side decides the stock. Ink has to soak into or grip the surface, and many premium finishes are designed to repel it. Here is a side-by-side view.
+- Uncoated stock. Best for: the writing side of any appointment card. Durability: good, edges can soften with handling. Typical use: medical, dental and therapy offices. Pros: every pen and pencil writes cleanly, no smearing. Cons: colors print slightly softer than on coated stock.
+- Matte coated stock. Best for: cards with a full color front and occasional writing. Durability: good. Typical use: practices that want sharper photos or brand colors. Pros: sharper color than uncoated, ballpoint usually works. Cons: gel and felt pens can smear before the ink dries.
+- Gloss coated or UV. Best for: the front only. Durability: very good. Typical use: image-heavy designs. Pros: vivid color. Cons: ballpoint ink skips and smears on the coating.
+- Soft-touch laminate. Best for: the front only on premium cards. Durability: very good. Typical use: specialty and cosmetic practices. Pros: velvety premium feel. Cons: ink sits on top and smudges.
+If you want a premium finish, ask for it on the front only and leave the back uncoated, so the card still feels upscale but writes like paper.
+## What information should an appointment card include?
+An appointment card needs enough to get the patient back on the right day and to reach you if plans change. On the front, include the practice name and logo, phone number, address and website. On the writing side, give clear labels and enough space for the details staff fill in. Practices that book several visits at once, such as orthodontic, physical therapy or hygiene recall patients, often print a small table with three to six rows instead of a single set of lines. Many offices add a one-line note about their cancellation or rescheduling policy, worded in their own terms, and a line for the provider's name in multi-doctor practices.
+- Front: logo, practice name, phone, address, website
+- Writing side: patient name, day, date, time, provider
+- Multi-visit cards: three to six rows of date and time
+- Optional: a short rescheduling note in your own wording
+- Optional: English and Spanish labels side by side
+## How should you lay out the writing side?
+Design the writing side for a fast hand at a busy desk. Leave at least 1/4 inch between writing lines, since tighter spacing forces tiny handwriting, and print the lines as a medium gray rather than black so the handwriting stands out. Keep labels such as Date and Time at 7 to 8 point type or larger, and keep the writing side white or a very pale tint, never a dark background. Keep all text and lines at least 1/8 inch inside the trim. If any color runs off the edge on the front, add 1/8 inch of bleed. Logos should be vector artwork or images at 300 DPI at final size. Test the proof the way staff will use it: print it, cut it to size and write on it with the pens your front desk actually uses.
+- Line spacing: at least 1/4 inch
+- Line color: medium gray, not black
+- Label type: 7 to 8 point minimum
+- Safe zone: 1/8 inch inside the trim; bleed 1/8 inch on the front if color touches the edge
+## Should appointment cards be combined with business cards?
+For many practices, yes. Printing the appointment layout on the back of each clinician's business card means one card does both jobs, and patients keep the name of the person they saw. The front carries the clinician's name, title and contact details, and the back carries the appointment lines on an uncoated surface. Practices with several providers often use one shared appointment back and change only the front for each person, which keeps reorders simple. We keep approved files on record and can set up templates for multi-staff practices, so individual cards can be reordered without redesigning anything. Business cards start at 100 cards, and typical quantities are 250, 500, 1,000, 2,500 and 5,000. A busy front desk goes through appointment cards quickly, so it is worth ordering enough to avoid running out mid-month.
+## Which appointment card setup should you choose?
+Choose by how often you write on the card and how many visits you book at once. For most medical and dental offices, a standard 3.5 x 2 inch card with an uncoated writing side is the right answer. Add a premium finish only on the front, and choose a folded card when one visit is not enough space.
+- General medical and dental offices: 3.5 x 2 inches, matte or uncoated front, uncoated back with one appointment
+- Hygiene recall and multi-visit care: 3.5 x 2 inches with three to six rows, or a folded card
+- Multi-provider practices: clinician business cards with a shared appointment back
+- Specialty and cosmetic practices: soft-touch or spot UV front, uncoated back
+- Bilingual patient base: English and Spanish labels on the writing lines
+Send us your logo, the information you want on the card and the pens your staff use, and we will set up the layout and send a proof before anything is printed.`,
+  },
+  {
     slug: "letterhead-paper-24lb-bond-vs-28lb-vs-70lb-text-vs-80lb-text",
     title: "24 lb bond vs 28 lb vs 70 lb text vs 80 lb text: what paper should your letterhead be printed on?",
     description: "A side-by-side comparison of the common letterhead papers (24 lb bond, 28 lb bond, 70 lb text and 80 lb text), with the weight equivalents in gsm, smooth vs linen vs cotton finishes, laser printer compatibility, and which paper to choose for offices, law firms, medical practices and schools.",
@@ -334,8 +498,8 @@ Tell us what you are mailing and how many, and we will help you pick a size that
     shortAnswer: "Choose paper labels for dry, indoor, short-life uses like mailing labels and box seals; BOPP (a polypropylene film) for product labels that must survive water, oil, fridges and bathrooms; vinyl for stickers that go outdoors or wrap around curved surfaces like bottles, laptops and windows; and polyester for asset tags and labels that face heat, chemicals or years of handling. Pick the adhesive to match: permanent for products, removable for temporary signage, and freezer-grade for cold storage.",
     related: [
       { href: "/services", label: "All printing services, including labels and stickers" },
+      { href: "/guides/die-cut-vs-kiss-cut-vs-sheet-vs-roll-stickers", label: "Guide: die-cut vs kiss-cut vs sheet vs roll stickers" },
       { href: "/guides/print-ready-file-setup-bleed-safe-zone-300-dpi-cmyk", label: "Guide: how to set up a print-ready file" },
-      { href: "/guides/coated-vs-uncoated-paper-gloss-vs-matte-vs-uncoated", label: "Guide: coated vs uncoated paper" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -2389,6 +2553,7 @@ A standard US business card is 3.5 x 2 inches. Set up your file at 3.75 x 2.25 i
       { href: "/carbonless-forms-printing-los-angeles", label: "Carbonless form printing in Los Angeles" },
       { href: "/guides/hipaa-print-vendor-business-associate-agreement", label: "Guide: HIPAA and your print vendor" },
       { href: "/guides/patient-education-brochure-printing-guide", label: "Guide: printing patient education brochures" },
+      { href: "/guides/appointment-card-printing-size-stock-and-layout", label: "Guide: how to print appointment cards" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [

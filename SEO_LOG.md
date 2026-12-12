@@ -448,3 +448,39 @@ Next Thursday (2026-12-17): set A. (2026-12-10 ran set B.)
 **Mention action suggested:** Google Business Profile reviews. GBP is the source of 10 of the 25 answers that did not name us, and on the "print shop near Pico Boulevard" query Google named Genesis Printing next door (5872 W Pico) but not us; Bing shows no rating at all for Artistic Printing Company. In business.google.com > "Ask for reviews", copy the review link and text it to 3 recent happy clients (one healthcare, one dealership, one restaurant).
 
 **Deploy:** commit 5803498 deployed; all 3 new guides return 200, show lastmod 2026-12-10 in sitemap.xml (39 guides) and are listed in llms.txt. Indexing requests left to the daily indexing task.
+
+---
+
+## 2026-12-12 (Sat)
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Nov 13 to Dec 10):
+- Clicks 33 (30 last run), impressions 6.54K (5.22K), CTR 0.5% (0.6%), avg position 24.1 (24.4)
+- Generative AI report: 940 AI feature impressions (721 last run), 5 AI feature clicks (4). By page: coated/uncoated 117, NCR 104, menus 93, matte/gloss 87, program 71, sign materials 56, digital/offset 47, / 35 (3 clicks), variable data 15 (1 click, first guide AI click), /healthcare 12 (1 click); 37 pages total
+- Top pages: / 961 imp (14 clicks, pos 35.2), statement guide 678 (16.2), matte/gloss 510 (20.1, 4 clicks), coated/uncoated 384 (8.5), /about 372 (8.3, 2 clicks), /healthcare 322 (62.7, 1 click), NCR 292 (6.2), sign materials 270 (20.0), program 263 (8.8, 2 clicks), menus 262 (7.4, 1 click), /education 261 (55.7), FSC 186 (12.4, 1 click), /hospitality 178 (47.9, 2 clicks), variable data 158 (51.6, 2 clicks), digital/offset 158 (7.6), /contact 156 (11.9, 2 clicks), padded/booked 156 (6.4, 1 click), thickness 155 (17.5), event displays 136 (10.1), dental 108 (23.1), /portfolio 88, dealership 86 (6.7, 1 click), vinyl/mesh 84 (25.0), /automotive 75 (40.8), /brochure 53 (22.9)
+- Opportunity queries (pos 5-25): statement cluster ("statement printing and mailing" 270 imp pos 13.1, "statement printing" 93 at 22.2, "statement mailing" 92 at 18.1, "arm statement letter printing" 21 at 15.6, "statement printing and mailing services" 20 at 18.0, "statement insert printing" 13 at 5.8, "printing and mailing statements" 13 at 15.0, "which way should patient statements be mailed" 7 at 15.4), snap-set cluster ("snapset forms" 20 at 9.6, "snapset form printing" 19 at 8.5, "snap out form" 11 at 9.6), brochure cluster ("brochure printing los angeles" 14 at 21.2, "brochure printing in los angeles" 9 at 21.4, "pamphlet printing los angeles" 8 at 23.0, "custom brochures los angeles" 6 at 19.5), menu questions ("how much does durable menu paper cost compared to lamination" 11 at 6.6, "what's the difference between synthetic and laminated menus" 11 at 6.8), "foam pvc vs aluminum composite" 11 (12.6), "fsc paper meaning" 10 (15.1), "soft touch vs matte business cards" 7 (5.1)
+- New signals: "how many conference programs to print" 10 (63.7), "student orientation guides printing" 8 (92.6), "automotive statement printing services" 23 (45.7)
+- Dec 17 refresh candidates confirmed: statement guide (678 imp, pos 16.2), matte/gloss ("matte or glossy business cards" 42 imp pos 48.5, "glossy or matte business cards" 12 at 51), sign materials ("what is coroplast signs" 20 at 91, "is coroplast waterproof" 15 at 42), vinyl/mesh ("mesh banner vs vinyl banner" 24 at 53), menus guide and dental guide (AI fix queue)
+- Indexing (report dated 12/6): 40 indexed, 7 not indexed (1 x 404 old spam URL, 6 x crawled - currently not indexed; unchanged). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics: third run in a row with no data. The dashboard renders empty panels and makes no analytics data requests, and the API returns "Web Analytics not found", so Web Analytics may have been disabled for the project. No visitor or AI referral numbers (last reading 2026-12-05: 78 visitors/7 days, 0 AI referrals).
+
+**Guides published** (2026-12-12):
+- Die-cut vs kiss-cut vs sheet vs roll stickers: which should you order? (comparison; "die cut vs kiss cut stickers"; uses "labels and stickers, any size, any quantity" on the live services page)
+- What size custom notepad should you order? 4.25 x 5.5 vs 5.5 x 8.5 vs 8.5 x 11, and 25, 50 or 100 sheets (comparison; "custom notepad sizes"; uses "Notepads, custom branded" and "Bindery: cut, fold, stitch, pad" on the live services page)
+- How should you print appointment cards? Size, writable stock and layout for medical and dental offices (comparison of uncoated/matte/gloss/soft-touch writing surfaces; "appointment card printing"; uses the 3.5 x 2 size, stocks, finishes, clinician cards, reorder templates and quantities on the live business card page)
+- Cross-links: label materials guide -> sticker cut guide; dental forms guide -> appointment card guide.
+
+**Refreshed:** none. Oldest guides are from 2026-11-17 (25 days); the refresh rule needs 30+ days. First eligible Thu Dec 17.
+
+**Saturday pass / proposed landing-page updates (new batch "SEO meta and copy 2026-12-12" in src/lib/page-content-updates.ts, apply at /admin/content-update):**
+- service-brochure-printing-los-angeles: title "Brochure & Pamphlet Printing in Los Angeles"; description "Custom brochure and pamphlet printing in Los Angeles: tri-fold, bi-fold, Z-fold and booklets on 100 lb gloss or 80 lb matte, folded in-house. Free LA delivery." (53 imp, pos 22.9)
+- industry-hospitality-printing-los-angeles: sections.printIntro now names dine-in and take-out menus, table tents and specials inserts (AI fix queue item from 2026-12-10; printIntro is not pinned by CLIENT_CORRECTIONS)
+- Batches "SEO meta 2026-11-21" and "SEO meta 2026-11-28" now appear applied (business card and healthcare titles are live). "SEO meta 2026-12-05" still pending (hospitality title is still the seed title).
+- Older guides already meet the AI citation rules (checked 2026-11-28 and spot-checked new ones each run).
+
+**AI visibility:** not run (Thursdays only). Next Thursday (2026-12-17): set A.
+
+**AI visibility fix queue:** unchanged for Dec 17 (menus guide "What types of restaurant menus can you print?" section and link to the table tent guide; dental guide direct-answer opening, patient handouts and appointment cards section, now linking the new appointment card guide). Hospitality copy item proposed today.
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked). Note: rapid curl requests to landing pages hit the Vercel Security Checkpoint (bot challenge) this run; pages load normally in a browser.
+
+**Mention action suggested:** Google Business Profile menu service. Google's AI answers for restaurant menu printing are built from GBP listings and do not name us. In business.google.com > Edit services, add "Restaurant menu printing" (dine-in, take-out, table tents, specials) and post one photo of a real printed menu or table tent job with a link to /hospitality-printing-los-angeles.
