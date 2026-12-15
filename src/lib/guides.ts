@@ -18,6 +18,136 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: "ada-signs-braille-tactile-vs-visual-signs",
+    title: "Which signs need Braille? ADA tactile signs vs visual-only signs compared",
+    description: "A side-by-side comparison of ADA sign types: which signs need raised tactile text and Grade 2 Braille, which only need readable visual characters, which are exempt, and the exact character heights, mounting heights and placement rules to give your sign printer.",
+    date: "2026-12-15",
+    keywords: ["which signs need braille", "ADA sign requirements", "ADA tactile signs", "braille room signs", "ADA signage los angeles", "ADA mounting height signs"],
+    shortAnswer: "Under the 2010 ADA Standards, signs that identify a permanent room or space, such as room numbers, restroom signs and exit stair doors, need raised tactile characters with Grade 2 Braille below them. Directional and informational signs, such as hours, arrows and rules, only need visual characters with a non-glare finish and good contrast. Temporary signs posted 7 days or less, building directories, company names and menus are exempt.",
+    related: [
+      { href: "/large-format-printing-los-angeles", label: "Large format printing, including ADA-compliant wayfinding signage" },
+      { href: "/healthcare-printing-los-angeles", label: "Healthcare printing: wayfinding signage for clinics and hospitals" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "Do all ADA signs need Braille?", a: "No, only signs that identify permanent rooms and spaces, exit doors and a few elevator and transit uses need tactile characters and Braille, while directional and informational signs need only visual characters." },
+      { q: "What height should an ADA room sign be mounted at?", a: "Tactile characters must sit between 48 inches above the floor, measured to the baseline of the lowest tactile line, and 60 inches, measured to the baseline of the highest tactile character." },
+      { q: "Which side of the door does an ADA sign go on?", a: "On a single door the sign goes on the wall on the latch side, and on double doors with two active leaves it goes to the right of the doors." },
+      { q: "What type of Braille is required on ADA signs?", a: "Grade 2, also called contracted Braille, placed below the raised text with at least 3/8 inch of space between them." },
+      { q: "Are there extra sign rules in California?", a: "Yes, California projects follow the California Building Code Chapter 11B, which adds requirements on top of the federal standards, so confirm the final layout with your architect or a CASp inspector." },
+    ],
+    body: `ADA signage questions come up every time a clinic opens a new suite, a school renumbers classrooms or an office adds restrooms. We produce ADA-compliant signage with tactile lettering and Grade 2 Braille, and the first thing we sort out with a client is which signs actually need tactile text and which only need to be readable. This guide follows the 2010 ADA Standards for Accessible Design, sections 216 and 703.
+## Which signs need tactile text and Braille?
+Signs that identify a permanent room or space need raised tactile characters with Braille. The test is whether the room's function or name is likely to stay the same, not whether the sign is metal or plastic. In practice that means the signs a person who is blind would need to find by touch at the door.
+- Room numbers and room names, such as Exam 3, Conference Room or Room 214
+- Restroom signs, including family and single-user restrooms
+- Doors at exit stairways, exit passageways and exit discharge, such as EXIT STAIR or EXIT
+- Elevator floor designations and car controls (usually supplied by the elevator vendor)
+If a sign shows a pictogram to label a permanent room, such as a restroom symbol, the pictogram needs a clear field at least 6 inches high, and the matching words go below that field in tactile characters and Braille. A room sign can also carry changeable information, like an occupant name, which does not need to be tactile, as long as the permanent part of the sign is.
+## Tactile signs vs visual-only signs vs exempt signs: how do they compare?
+The three groups differ in what they must include and where they go. Here is a side-by-side view.
+- Tactile and Braille signs. Best for: permanent room and space identification and exit doors. Durability: built to be touched every day, usually acrylic or photopolymer with raised characters. Typical use: exam rooms, classrooms, restrooms, stair doors. Pros: meets the strictest requirement, also serves sighted visitors. Cons: tighter rules on font, size, spacing and mounting height, and costs more than a flat sign.
+- Visual-only signs. Best for: directional and informational messages. Durability: wide choice, from printed PVC and aluminum composite to vinyl on walls. Typical use: arrows to Radiology, hours of operation, Employees Only, wayfinding boards. Pros: no Braille, more design freedom, can be printed in full color. Cons: still has rules on finish, contrast and character height for the viewing distance.
+- Exempt signs. Best for: messages that are temporary or not about the building. Typical use: signs posted 7 days or less, building directories, company names and logos, menus, seat and row numbers. Pros: no ADA sign rules apply. Cons: a long-term sign posted as temporary is not exempt.
+## What are the size and font rules for tactile characters?
+Tactile characters have the tightest specifications on any sign. They must be raised at least 1/32 inch, all upper case, in a plain sans serif font with no italic, script or decorative styles. Character height, measured on the uppercase letter I, must be between 5/8 inch and 2 inches. Stroke width can be no more than 15 percent of that height, and spacing between characters must be between 1/8 inch and four times the stroke width. Line spacing is 135 to 170 percent of the character height. The Braille must be Grade 2 (contracted), with domed dots, placed below the entire block of raised text, with at least 3/8 inch between the Braille and the characters above it and between the Braille and any border. The finish of the sign and its characters must be non-glare, with dark characters on a light background or light on dark. When you send artwork for a tactile sign, give us the exact wording, the room number format and whether a pictogram is needed, and we lay out the Braille translation to match.
+- Raised: 1/32 inch minimum
+- Height: 5/8 to 2 inches, uppercase sans serif
+- Braille: Grade 2, below the text, 3/8 inch minimum separation
+- Finish: non-glare, high contrast
+## Where should an ADA room sign be mounted?
+Mounting height and location matter as much as the sign itself, because a correct sign in the wrong place still fails. Tactile characters must be at least 48 inches above the floor, measured to the baseline of the lowest tactile line, and no more than 60 inches above the floor, measured to the baseline of the highest tactile character. For a single door, the sign goes on the wall on the latch side, not on the door. If the door has a closer and no hold-open device, the sign may go on the push side of the door itself. For double doors with one active leaf, the sign goes on the inactive leaf; with two active leaves, it goes on the wall to the right of the doors. The sign also needs an 18 by 18 inch clear floor space centered on the tactile characters, outside the swing of the door, so a person reading the sign by touch is not hit by the door. Wall-mounted signs that stick out into a hallway between 27 and 80 inches high may protrude no more than 4 inches.
+## How big should text be on directional and overhead signs?
+Visual characters are sized by how far away the reader is and how high the sign hangs. For a sign mounted 40 to 70 inches above the floor and read from less than 6 feet away, the minimum character height is 5/8 inch, adding 1/8 inch for every foot of viewing distance beyond 6 feet. Signs mounted higher than 70 inches and up to 10 feet need characters at least 2 inches tall for viewing distances under 15 feet, and signs above 10 feet need at least 3 inches for distances under 21 feet, again growing with distance. Overhead signs that hang over a hallway or walkway need at least 80 inches of headroom to their bottom edge. Visual-only characters can be upper and lower case, but they still need a conventional font, a stroke width of 10 to 30 percent of the character height, a non-glare finish and strong contrast. That is why directional signs printed on glossy acrylic often fail in bright lobbies: glare makes them hard to read.
+## What do Los Angeles projects need beyond the federal standards?
+Projects in Los Angeles also have to meet the California Building Code, Chapter 11B, which adopts the federal rules and adds several of its own. California has additional requirements for things like Braille dot spacing, tactile exit signs at exit doors, and the geometric symbols on restroom doors (a circle for women, a triangle for men, and a triangle inside a circle for unisex restrooms), centered 58 to 60 inches above the floor. Because local inspectors check the California rules, we recommend confirming the final sign schedule with your architect or a Certified Access Specialist (CASp) before production. A sign schedule that lists each room, the exact wording, the sign type (tactile or visual), the size and the mounting location makes the job fast to quote and easy to proof. Our role is to print and produce the signs to the specification you approve, with a proof showing the Braille and layout before anything is made.`,
+  },
+  {
+    slug: "how-many-to-print-programs-brochures-business-cards-forms",
+    title: "How many should you print? Quantity planning for event programs, brochures, business cards and forms",
+    description: "A practical way to decide print quantities: how many event and conference programs to order per expected guest, how many brochures and rack cards to print for a display or mailing, how many business cards per person, and how to size a carbonless form reorder so you never run out.",
+    date: "2026-12-15",
+    keywords: ["how many programs to print", "how many conference programs to print", "how many business cards to order", "how many brochures to print", "print quantity planning", "how many forms to order"],
+    shortAnswer: "Order event programs for your confirmed attendance plus about 10 percent, brochures for one to three months of real use, and business cards for roughly six months to a year per person. For forms, multiply weekly usage by the number of weeks between reorders and add a two to four week safety stock, so the next order arrives before the shelf is empty.",
+    related: [
+      { href: "/brochure-printing-los-angeles", label: "Brochure and booklet printing in Los Angeles" },
+      { href: "/education-printing-los-angeles", label: "Printing for schools: event programs, handbooks and enrollment forms" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "How many programs should I print for a conference?", a: "Start from registered attendees, subtract your usual no-show share, and add about 10 percent for walk-ins, speakers, staff and spares." },
+      { q: "Is it cheaper to print more copies at once?", a: "Usually the price per piece drops as quantity rises because setup is shared across more copies, but extra copies that are never used are not savings." },
+      { q: "How many business cards should I order?", a: "Most people use a box of 250 or 500 in six months to a year, while people who network or sell every day may go through 1,000." },
+      { q: "How do I avoid running out of carbonless forms?", a: "Track how many books or pads you use each month and reorder when you reach a set minimum, called a reorder point, instead of when the shelf is empty." },
+    ],
+    body: `Print quantity is one of the first things we ask on every quote, and one of the hardest for buyers to answer. Order too few and you reprint at a higher price per piece; order too many and boxes of outdated brochures sit in a closet. This guide gives simple planning rules for the pieces we print most often, so you can pick a number with confidence.
+## How many event or conference programs should you print?
+Most events should print programs for confirmed attendance plus about 10 percent. Start with the most reliable number you have: tickets sold, RSVPs, or registered attendees. If your event usually has no-shows, subtract that share first, using your own history from past years if you have it. Then add a buffer for walk-ins, speakers, volunteers, staff, sponsors, and the copies people take home for a family member. A 10 percent buffer covers most school ceremonies and conferences; free community events with walk-up traffic may need 15 to 20 percent. For multi-day conferences, plan one program per attendee, not one per day, because most people keep the same copy. Graduations and award ceremonies are the exception where families often want extra copies as keepsakes, so a larger buffer makes sense. If your attendance number is uncertain, ask for prices at two quantities, such as 300 and 400, so you can see what the extra copies really cost before you decide.
+- Confirmed attendance minus expected no-shows
+- Plus 10 percent for most events
+- Plus 15 to 20 percent for open or walk-up events and keepsake events
+## How many brochures and rack cards should you print?
+Print brochures for one to three months of real use, unless the content will not change for a year. The right number depends on where they go. For a display rack or front counter, count how many you hand out or restock in a typical week and multiply by the number of weeks until the content may change, such as a price, a staff name or a seasonal offer. For a mailing, the quantity is your mailing list count plus a few percent for samples and file copies. For a trade show, plan on a share of expected booth traffic rather than total attendance, because most visitors walk past. A common mistake is ordering a year of brochures that include phone extensions, staff photos or services that change in month three. If parts of the brochure change often, a shorter run on a digital press, or a rack card for the changeable part, keeps the main brochure accurate.
+- Counter or rack: weekly handout count x weeks until the next content change
+- Mailing: list count plus 2 to 5 percent
+- Events: a share of expected booth traffic, not total attendance
+## How many business cards should each person order?
+Most people do well with a box of 250 or 500 business cards, which usually lasts six months to a year. Sales staff, real estate agents, dealership staff and anyone who networks or leaves a card at every appointment may use 1,000 in the same time. Clinicians and office staff who mostly hand cards to patients or visitors often use fewer. Two things should shorten the run: an upcoming change to a title, phone number, address or logo, and a new hire who may not stay long. Because cards for a whole office are usually set up from one template, adding a person later is quick, so there is little reason to overorder for people who rarely use them. For offices with many staff, ordering the same quantity for everyone at once keeps reorders simple, and keeping the approved template on file means the next order is a name and title change, not a new design.
+- Light use: 250 per person
+- Typical office use: 500 per person
+- Heavy daily use: 1,000 per person
+## How do you size a reorder of carbonless or office forms?
+For forms, the goal is to never run out, so plan by usage, not by a round number. First, find how many forms you use in a typical week, by counting books, pads or sets used over a month and dividing by four. Second, decide how many weeks you want between orders; many offices reorder every three to six months. Third, multiply weekly usage by those weeks. Finally, set a reorder point: the stock level at which you place the next order, usually two to four weeks of usage, which covers production and delivery time plus a margin for a busy month. For example, an office that uses 40 numbered work orders a week and reorders every 12 weeks needs about 480 sets per order, and should reorder when stock falls to about 120. Numbered forms add one more step: note the last number used, so the next run continues the sequence without gaps or duplicates.
+- Weekly usage x weeks between orders = order quantity
+- Reorder point = 2 to 4 weeks of usage
+- For numbered forms, record the last number on every order
+## When does a bigger print run actually save money?
+A bigger run lowers the price per piece, but it only saves money if the extra pieces get used. Every print job has fixed setup work, such as preparing files, plates or press setup, and trimming and finishing setup, which is spread across the run. That is why the price per piece drops as quantity rises, and why the drop is steep on offset presses and flatter on digital presses. Digital printing is usually more economical for short runs and versioned pieces, while offset becomes more economical as quantities climb into the thousands of the same design. The hidden costs of overprinting are storage space, pieces that go out of date and the temptation to keep using a brochure after it is wrong. When a quote shows a large price break at a higher quantity, ask yourself whether you will use the extra pieces before the content changes. If the answer is yes, take the break; if not, the smaller run is cheaper in practice.
+## What should you tell your printer when you are not sure of the quantity?
+Tell us how the piece will be used and we can help you pick a number. The most useful details are the expected audience or usage per week, how long the content will stay accurate, whether the piece is mailed, handed out or applied to something, and your deadline. We can then quote two or three quantities side by side, for example 250, 500 and 1,000 business cards or 300 and 400 programs, so you can see the real price difference. If you are unsure between two quantities for an event, it is usually safer to choose the higher number for one-time pieces like programs, because a reprint the week of the event is the most expensive outcome, and the lower number for pieces that change often, like rack cards and price lists. For repeat items like forms and business cards, we keep your approved files ready, so reordering is quick when the reorder point is reached.`,
+  },
+  {
+    slug: "patient-intake-form-printing-layout-paper-bilingual",
+    title: "How should a patient intake form be printed? Size, layout, paper and bilingual versions",
+    description: "How to lay out and print a patient intake form that patients can fill in quickly and staff can read and scan: page size, field and checkbox sizes, writing space, paper weight, single sheet vs padded vs carbonless formats, and how to set up English and Spanish versions.",
+    date: "2026-12-15",
+    keywords: ["patient intake form printing", "medical intake form layout", "printed patient registration forms", "bilingual patient forms", "intake form paper", "clinic forms printing los angeles"],
+    shortAnswer: "Most clinics print patient intake forms on 8.5 x 11 inch paper, one or two sides, on 20 or 24 lb bond, with writing lines at least 3/8 inch apart, checkboxes about 1/8 to 3/16 inch square and body text at 10 to 12 pt. Print them as padded single sheets for clipboards, as 2-part carbonless only when the patient needs a copy, and as separate English and Spanish versions with matching layouts so staff can find each field in either language.",
+    related: [
+      { href: "/healthcare-printing-los-angeles", label: "Healthcare printing: patient intake forms, consents and bilingual materials" },
+      { href: "/carbonless-forms-printing-los-angeles", label: "Carbonless NCR forms printing in Los Angeles" },
+      { href: "/contact", label: "Request a quote" },
+    ],
+    faqs: [
+      { q: "What size should a patient intake form be?", a: "8.5 x 11 inches is the standard, because it fits clipboards, copiers, scanners and file folders, and most intake forms fit on one or two sides." },
+      { q: "What paper weight is best for intake forms?", a: "20 lb bond is fine for single-sided forms, and 24 lb bond reduces show-through when the form is printed on both sides." },
+      { q: "Should intake forms be carbonless?", a: "Only if the patient or another office needs an exact copy at the time of the visit; otherwise a single sheet is cheaper and easier to scan." },
+      { q: "Should bilingual forms be one form or two?", a: "Two matching versions, one in English and one in Spanish, are usually easier to read than a side-by-side form, as long as fields sit in the same place on both." },
+      { q: "Does the printer need a BAA for blank intake forms?", a: "No, blank forms contain no patient information, so a business associate agreement is only needed when a printer handles completed forms or patient data." },
+    ],
+    body: `Even practices that use online check-in still hand out printed intake forms every day, for walk-ins, patients without a smartphone, and anyone who prefers paper. We print patient intake forms, single and multi-part, in English and Spanish for clinics, hospices and home health agencies across Los Angeles. This guide covers the layout and print choices that make a form faster to fill in and easier for staff to read, enter and scan.
+## What size and page count should a patient intake form be?
+Most patient intake forms should be 8.5 x 11 inches, on one or two sides of a single sheet. Letter size fits standard clipboards, copiers, scanners, file folders and the trays of document scanners used for electronic records, so it moves through the office without folding or trimming. A one-page form, printed on both sides, is usually enough for demographics, insurance, emergency contact and a short medical history. Longer packets, such as a full medical history, consent, financial policy and privacy acknowledgment, work best as separate sheets in a set order rather than one dense page, because staff can scan and file each one by type. If you need two or more sheets, number every page (Page 1 of 3) and repeat the patient name and date of birth fields at the top of each, so a loose page can always be matched to the right chart. Half-letter 5.5 x 8.5 inch forms are better kept for short slips, such as sign-in or update forms.
+## How much writing space should each field have?
+Give every field more room than you think, because patients write larger on a clipboard than at a desk. A good starting point is a writing line height of at least 3/8 inch, and 1/2 inch for fields where people write a lot, like address, medications and allergies. Name and address fields should run most of the page width. Checkboxes should be about 1/8 to 3/16 inch square, with the label right next to the box, so it is clear which box goes with which answer. Body text and labels read best at 10 to 12 pt in a plain sans serif or serif font; going smaller to fit more questions makes the form slower to fill in, especially for older patients. Group related questions under clear headings, such as Patient Information, Insurance, Emergency Contact and Medical History, and keep the order the same as the screens your staff type into, so data entry follows the form from top to bottom. Leave at least 0.5 inch margins, which keeps text clear of clipboards and scanner edges.
+- Line height: 3/8 inch minimum, 1/2 inch for long answers
+- Checkboxes: 1/8 to 3/16 inch, label beside the box
+- Text: 10 to 12 pt
+- Margins: 0.5 inch minimum
+## Single sheet vs padded vs carbonless intake forms: which should you choose?
+The right format depends on who needs a copy and how the form is handed out. Here is a side-by-side view.
+- Loose single sheets. Best for: forms that are scanned and filed. Durability: standard bond paper. Typical use: registration and history forms handed out with a clipboard. Pros: lowest cost, easy to scan, easy to update. Cons: can get mixed up in a busy front office.
+- Padded single sheets. Best for: front desks that tear off forms as patients arrive. Durability: pads of 25, 50 or 100 sheets with a chipboard back. Typical use: sign-in, update and short history forms. Pros: tidy, easy to count, quick to grab. Cons: the glued edge leaves a slight strip on each sheet.
+- 2-part carbonless sets. Best for: forms where the patient or another office needs an exact copy right away. Durability: CB and CF paper, white and canary. Typical use: financial agreements, receipts, referral or transport forms. Pros: instant copy with no copier. Cons: costs more, and the copy should not be used for long-term records because carbonless images can fade.
+For most clinics, the answer is single sheets or pads for intake, and carbonless only for the forms that truly need a copy.
+## What paper should intake forms be printed on?
+Use 20 lb bond for single-sided forms and 24 lb bond when the form is printed on both sides. Both are uncoated papers that take ballpoint pen, pencil and gel pen without smearing, and both run cleanly through office copiers, laser printers and scanners if you ever need to print extra copies in house. 24 lb bond (about 60 lb offset) is slightly heavier and more opaque, so handwriting on the back does not show through the front, and it holds up better on a clipboard. Avoid coated gloss or silk paper for any form people write on: ink can sit on the surface and smudge, and glare can make scanned images harder to read. White paper gives the best contrast for scanning. If you want to tell forms apart at a glance, use a colored header bar or a small color tab in the corner instead of colored paper, because pale colored paper reduces contrast in scans and copies.
+## How should you set up English and Spanish versions?
+Most clinics are best served by two matching forms, one in English and one in Spanish, rather than one crowded form with both languages side by side. Matching means the same page size, the same field order and the same position for each field on the page, so staff who read only one language can still find the date of birth or insurance ID on either version. Put a small form code and version date in the footer of each, such as INT-01 EN Rev 12/2026 and INT-01 ES Rev 12/2026, so the front desk knows the two belong together and reorders the right pair. Have a qualified translator, ideally one familiar with medical terms, review the Spanish wording, because a literal translation can change the meaning of medical history questions. Spanish text usually runs longer than English, so design the English layout with some spare space in each label. We produce bilingual patient forms routinely and lay out both versions from one master design, so updates stay in step.
+## What should go on the form so staff can process it quickly?
+A few small details save staff time on every form. Put the practice name, logo and phone number at the top, and the form name in large type, so a form left in a stack is easy to identify. Add an Office Use Only box in a consistent spot, usually the top right or bottom of the first page, for chart number, date received and staff initials. Repeat the patient name and date of birth at the top of every page. Use the date format your system uses, such as MM/DD/YYYY, printed as a guide in the field. End with a signature and date line, with enough length for a real signature, about 3 inches. Print a version date in the footer of every form, so outdated copies are easy to find and pull when you update a question. When you send us a form to reprint, include any changes since the last version, and we will send a proof to approve before anything goes on press. Blank forms contain no patient information, so no business associate agreement is needed to print them.`,
+  },
+  {
     slug: "die-cut-vs-kiss-cut-vs-sheet-vs-roll-stickers",
     title: "Die-cut vs kiss-cut vs sheet vs roll stickers: which should you order?",
     description: "A side-by-side comparison of die-cut, kiss-cut, sheet and roll stickers and labels: how each is cut, what it is best for, how to set up a cut line with bleed and a safe zone, common sizes, and which format to choose for giveaways, packaging, product labels and events.",
@@ -2348,6 +2478,7 @@ A dealership keeps print under control by standardizing items and tracking usage
       { href: "/guides/saddle-stitch-vs-perfect-binding-vs-spiral-vs-wire-o", label: "Guide: booklet binding types compared" },
       { href: "/education-printing-los-angeles", label: "School and education printing" },
       { href: "/guides/vinyl-vs-mesh-banners-school-fences-sports-fields", label: "Guide: vinyl vs mesh banners for schools" },
+      { href: "/guides/how-many-to-print-programs-brochures-business-cards-forms", label: "Guide: how many programs to print" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -2554,6 +2685,7 @@ A standard US business card is 3.5 x 2 inches. Set up your file at 3.75 x 2.25 i
       { href: "/guides/hipaa-print-vendor-business-associate-agreement", label: "Guide: HIPAA and your print vendor" },
       { href: "/guides/patient-education-brochure-printing-guide", label: "Guide: printing patient education brochures" },
       { href: "/guides/appointment-card-printing-size-stock-and-layout", label: "Guide: how to print appointment cards" },
+      { href: "/guides/patient-intake-form-printing-layout-paper-bilingual", label: "Guide: how to lay out and print patient intake forms" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [

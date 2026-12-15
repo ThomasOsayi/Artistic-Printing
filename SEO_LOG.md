@@ -48,6 +48,9 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 | /guides/foil-stamping-vs-spot-uv-vs-embossing | foil stamping vs spot UV vs embossing / print finishes (comparison) |
 | /guides/envelope-sizes-10-vs-9-vs-6x9-vs-9x12 | business envelope sizes, #10 vs #9 vs 6x9 vs 9x12 (comparison; USPS letter vs flat; letterhead and envelopes) |
 | /guides/paper-vs-vinyl-vs-bopp-vs-polyester-labels | label and sticker materials: paper vs BOPP vs vinyl vs polyester (comparison; adhesives, die-cut vs kiss-cut) |
+| /guides/ada-signs-braille-tactile-vs-visual-signs | which signs need Braille / ADA sign requirements: tactile vs visual-only vs exempt signs (comparison; mounting height, CBC 11B) |
+| /guides/how-many-to-print-programs-brochures-business-cards-forms | how many programs to print / print quantity planning (programs, brochures, business cards, form reorder points) |
+| /guides/patient-intake-form-printing-layout-paper-bilingual | patient intake form printing (layout, field sizes, paper, single vs padded vs carbonless, EN/ES versions) |
 | Landing pages (Firestore) | healthcare, hospitality, education, automotive printing LA; banner, large format, business card, brochure, flyer printing LA |
 
 ## AI visibility panel (created on first Thursday run)
@@ -486,3 +489,35 @@ Next Thursday (2026-12-17): set A. (2026-12-10 ran set B.)
 **Mention action suggested:** Google Business Profile menu service. Google's AI answers for restaurant menu printing are built from GBP listings and do not name us. In business.google.com > Edit services, add "Restaurant menu printing" (dine-in, take-out, table tents, specials) and post one photo of a real printed menu or table tent job with a link to /hospitality-printing-los-angeles.
 
 **Deploy:** commit b4f6e47 deployed (READY); all 3 new guides return 200, show lastmod 2026-12-12 in sitemap.xml (42 guides, 58 URLs, every URL has a lastmod) and are listed in llms.txt (200). Indexing requests left to the daily indexing task.
+
+---
+
+## 2026-12-15 (Tue)
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Nov 16 to Dec 13):
+- Clicks 37 (33 last run), impressions 8.06K (6.54K), CTR 0.5% (0.5%), avg position 24.4 (24.1)
+- Generative AI report: 1.15K AI feature impressions (940 last run), 5 AI feature clicks (5). By page: coated/uncoated 189, NCR 107, matte/gloss 94, menus 93, sign materials 76, program 71, FSC 58, digital/offset 48, / 38 (2 clicks), padded/booked 37, statement 32, event displays 27, dental 26, variable data 25 (2 clicks), /healthcare 11 (1 click)
+- Top pages: / 1,093 imp (12 clicks, pos 36.1), statement guide 775 (15.8), coated/uncoated 676 (9.0, 3 clicks), matte/gloss 562 (19.9, 4 clicks), /healthcare 339 (63.3, 1 click), FSC 334 (13.5, 3 clicks), sign materials 326 (18.7), variable data 325 (52.3, 3 clicks), NCR 312 (6.3), /about 310 (8.0, 2 clicks), /education 272 (56.5), program 270 (9.4, 2 clicks), menus 264 (7.6, 1 click), /hospitality 199 (48.1, 2 clicks), padded/booked 168 (6.4, 1 click), digital/offset 166 (8.2), event displays 166 (10.2), thickness 163 (18.3), /contact 154 (12.4, 1 click), dental 119 (22.0), flyer paper weight 97 (16.5), dealership 92 (6.6, 1 click), foil 91 (7.1), /portfolio 86, vinyl/mesh 85 (25.0), /brochure 81 (24.5), /automotive 78 (42.8), /services 75 (3.3), letterhead 69 (5.4)
+- Opportunity queries (pos 5-25): statement cluster ("statement printing and mailing" 309 imp pos 13.1, "statement printing" 106 at 21.9, "statement mailing" 98 at 18.1, "arm statement letter printing" 28 at 15.1, "statement insert printing" 22 at 5.6, "statement printing and mailing services" 21 at 17.8, "printing and mailing statements" 14 at 15.0, "mailing statement" 10 at 12.2), snap-set cluster ("snapset forms" 21 at 9.7, "snapset form printing" 20 at 8.4, "snap out form" 11 at 9.6), brochure cluster ("brochure printing los angeles" 21 at 21.2, "brochure printing in los angeles" 16 at 22.5, "custom brochures los angeles" 9 at 18.7), "fsc paper meaning" 14 (13.3), "foam pvc vs aluminum composite" 12 (12.8), "coated vs uncoated paper" 8 (14.4), "uncoated finish vs matte" 9 (11.0), "educational print fulfillment los angeles ca" 17 (20.5), "commercial printer los angeles" 15 (23.5)
+- New signals: "variable data printing" 99 imp (pos 73), "how many conference programs to print" 10 (63.7) -> quantity guide, "clinic marketing materials printing" 23 (80), "school training materials printing" 20 (54), "entertainment studio printing services" 18 (47), "movie poster printing los angeles" 10 (50)
+- Dec 17 refresh candidates confirmed: statement guide (775 imp, pos 15.8), matte/gloss ("matte or glossy business cards" 48 imp pos 47.6, "glossy or matte business cards" 12 at 51), sign materials ("is coroplast waterproof" 18 at 42, "what is coroplast signs" 20 at 91), vinyl/mesh ("mesh banner vs vinyl banner" 24 at 52.6), menus and dental (AI fix queue)
+- Indexing (report dated 12/10): 51 indexed (40), 7 not indexed (1 x 404 old spam URL, 6 x crawled - currently not indexed). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics: API still returns "Web Analytics not found" for artistic-printing (fourth run without data; last reading 2026-12-05: 78 visitors/7 days, 0 AI referrals). Web Analytics likely needs to be re-enabled in the Vercel project settings.
+- AI referral traffic: not available (see above).
+
+**Guides published** (2026-12-15):
+- Which signs need Braille? ADA tactile signs vs visual-only signs compared (comparison; "which signs need braille" / "ADA sign requirements"; uses the ADA-compliant signage with tactile lettering and Grade 2 Braille on the live large format page; specs from the 2010 ADA Standards sections 216, 307 and 703, with a CBC Chapter 11B note)
+- How many should you print? Quantity planning for event programs, brochures, business cards and forms ("how many programs to print"; from the "how many conference programs to print" query)
+- How should a patient intake form be printed? Size, layout, paper and bilingual versions ("patient intake form printing"; uses the single and multi-part intake forms, bilingual EN/ES and BAA facts on the live healthcare page)
+- Cross-links: dental checklist -> intake form guide; school program guide -> quantity guide.
+
+**Refreshed:** none. Oldest guides are from 2026-11-17 (28 days); the refresh rule needs 30+ days. First eligible Thu Dec 17.
+
+**AI visibility fix queue:** unchanged for Dec 17 (menus guide "What types of restaurant menus can you print?" section and table tent guide link; dental guide direct-answer opening, patient handouts and appointment cards section, now also linking the intake form guide).
+
+**Proposed landing-page updates:** none (Saturday task). Still waiting to be applied at /admin/content-update: batches "SEO meta 2026-12-05" and "SEO meta and copy 2026-12-12".
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 (guide list generated from guides.ts); sitemap.xml 200, 42 guides before this deploy.
+
+**Mention action suggested:** claim the free Nextdoor Business Page (https://business.nextdoor.com/) for Artistic Printing at 5878 W Pico Blvd, with the same name, phone, hours, website and "Printing services" category as Google, plus 2 shop photos; neighbors' recommendations there are a local mention source.
+
