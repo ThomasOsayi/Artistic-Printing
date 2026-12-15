@@ -521,3 +521,5 @@ Next Thursday (2026-12-17): set A. (2026-12-10 ran set B.)
 
 **Mention action suggested:** claim the free Nextdoor Business Page (https://business.nextdoor.com/) for Artistic Printing at 5878 W Pico Blvd, with the same name, phone, hours, website and "Printing services" category as Google, plus 2 shop photos; neighbors' recommendations there are a local mention source.
 
+
+**Deploy:** commit 8d0f313 deployed; all 3 new guides return 200, show lastmod 2026-12-15 in sitemap.xml (45 guides) and are listed in llms.txt (200). Indexing requests left to the daily indexing task.
