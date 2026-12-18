@@ -58,7 +58,7 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 Fixed panel (created 2026-11-19). Run 5 per Thursday, alternating set A and set B so all 10 are covered every 2 weeks. Engines: Perplexity (logged out), Bing, Google (AI Overview).
 - Set A: (1) commercial printer in Los Angeles (2) where to print NCR forms in Los Angeles (3) dental office printing Los Angeles (4) same week business card printing Los Angeles (5) banner printing near Mid-City Los Angeles
 - Set B: (6) restaurant menu printing Los Angeles (7) printing for car dealerships Los Angeles (8) school banner printing Los Angeles (9) medical forms printing Los Angeles (10) print shop near Pico Boulevard Los Angeles
-Next Thursday (2026-12-17): set A. (2026-12-10 ran set B.)
+Next Thursday (2026-12-24): set B. (2026-12-17 ran set A.)
 
 ---
 
@@ -523,3 +523,43 @@ Next Thursday (2026-12-17): set A. (2026-12-10 ran set B.)
 
 
 **Deploy:** commit 8d0f313 deployed; all 3 new guides return 200, show lastmod 2026-12-15 in sitemap.xml (45 guides) and are listed in llms.txt (200). Indexing requests left to the daily indexing task.
+
+---
+
+## 2026-12-17 (Thu)
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (to Dec 16):
+- Clicks 46 (37 last run), impressions 10.6K (8.06K), CTR 0.4% (0.5%), avg position 23.1 (24.4)
+- Generative AI report: 1.76K AI feature impressions (1.15K last run), 7 AI feature clicks (5). By page: coated/uncoated 367, NCR 127, matte/gloss 107, FSC 98, letterhead 95, sign materials 94, menus 86, program 71, digital/offset 52, padded/booked 51, / 46 (2 clicks), foil 43 (1 click), pantone 42, notepad 39, statement 37, variable data 35 (2 clicks), appointment card 15 (1 click), /healthcare 10 (1 click)
+- Top pages: / 1,247 imp (11 clicks, pos 37.2), coated/uncoated 1,182 (7.9, 3 clicks), statement 884 (15.4), matte/gloss 608 (19.7, 4 clicks), FSC 542 (12.2, 7 clicks), variable data 511 (53.0, 3 clicks), sign materials 382 (17.9), /healthcare 364 (64.7, 1 click), NCR 360 (6.2), /education 302 (55.7), program 282 (9.7, 2 clicks), foil 275 (6.6, 2 clicks), /about 266 (8.2, 2 clicks), menus 253 (7.8, 1 click), /hospitality 219 (50.5, 2 clicks), letterhead 218 (4.9, 1 click), padded/booked 195 (6.1, 2 clicks), event displays 191 (9.6), digital/offset 176 (8.3), thickness 171 (19.4), notepad 149 (8.7), /contact 147 (13.9), dental 122 (21.3), labels 121 (10.0), /brochure 109 (23.3), dealership 108 (6.6, 1 click), /automotive 90 (45.3)
+- Opportunity queries (pos 5-25): statement cluster ("statement printing and mailing" 348 at 12.8, "statement mailing" 122 at 17.7, "statement printing" 121 at 21.2, "arm statement letter printing" 32 at 14.5, "statement insert printing" 24 at 5.6, "statement printing and mailing services" 22 at 17.5), snap-set ("snapset forms" 23 at 9.7, "snapset form printing" 22 at 8.4), brochure ("brochure printing los angeles" 26 at 20.2, "brochure printing in los angeles" 19 at 21.2, "custom brochures los angeles" 12 at 20.0), "educational print fulfillment los angeles ca" 31 (18.3), "commercial printer los angeles" 16 (23.7), "coated vs uncoated paper" 20 (13.4), "fsc paper meaning" 18 (12.2), "los angeles polyester labels" 18 (12.3), "foam pvc vs aluminum composite" 14 (12.1), "what's the difference between synthetic and laminated menus" 12 (6.9), "how much does durable menu paper cost compared to lamination" 11 (6.6), "printing for auto dealerships" 11 (15.8)
+- New signals used today: "school training materials printing" 24 (53.9), "clinic marketing materials printing" 26 (80.8)
+- Indexing (report dated 12/13): 54 indexed (51), 7 not indexed (1 x 404 old spam URL, 6 x crawled - currently not indexed). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics: API still returns "Web Analytics not found" (fifth run without data). AI referral traffic: not available.
+
+**Guides published** (2026-12-17):
+- Matte vs gloss vs anti-graffiti vs slip-resistant laminate: which overlaminate does your sign or graphic need? (comparison; "matte vs gloss laminate" / "floor graphic laminate"; uses the laminates and substrates listed on the live large format page)
+- How should you print a training manual? Paper, binding, tabs and page count (comparison of binder, coil, Wire-O, perfect bound, saddle stitch; "training manual printing" / "school training materials printing"; uses digital printing and in-house bindery from the services page)
+- What marketing materials should a medical clinic print? A checklist by where patients see them ("clinic marketing materials printing"; uses healthcare page items: welcome kits, clinician cards, patient education, ADA wayfinding, bilingual EN/ES)
+
+**Refreshed:** Laminated vs synthetic vs paper menus (updated 2026-12-17; AI fix queue item). Added "What types of restaurant menus can you print?" (dine-in, take-out tri-folds, inserts, drink/dessert/kids sizes, table tents) and "How do paper, laminated and synthetic menus compare on cost over time?" (answers the "durable menu paper cost compared to lamination" query, no prices), 2 new FAQs, keywords, and a related link to the table tent guide.
+
+**AI visibility (set A; recorded in the AI Search Visibility dashboard):**
+- Named in 1 of 12 answers today. Google AI 0/6 (5 questions + rerun of q1), Bing Copilot 1/6 (Copilot answered only q2 on the first run; q2 rerun showed no answer). Perplexity skipped (sign-in wall); ChatGPT and Claude skipped (browser signed in).
+- Google: all five overviews were built from Google Business Profiles. (1) commercial printer: Platinum Print USA, Commercial Printing, B Printing & Signs (same on rerun). (2) NCR forms: B Printing & Signs, Universal Reprographics, The Printshop LA; our carbonless page ranks organically below. (3) dental office: SprintRay, Platinum Print USA, Print Depot; our /healthcare page is organic #2 under the overview. (4) same-week business cards: long overview with ratings table (B Printing & Signs, Platinum Print USA, RushMyPrints, Print Service LA, Sharp Printing, Staples, FedEx Office, Office Depot); every local pick shows "Provides: Business card printing" from GBP services. (5) Mid-City banners: Design Printing (5364 Venice Blvd), Minuteman Press, Print Depot, Sharp Printing; we are not in the local pack even though the shop is in Mid-City.
+- Bing: q2 Copilot named Artistic Printing #2 (after LA Print Center) with address, phone and a cited link to /carbonless-forms-printing-los-angeles. It quoted "Most reorders 24-48 hrs" from the live carbonless page, where the spec table still shows the placeholder text "Most reorders 24 to 48 hrs [confirm]" and "Minimum [Confirm with Estevan]" (src/app/(main)/carbonless-forms-printing-los-angeles/page.tsx lines 41-42). No Copilot answer for q1, q3, q4, q5. q3 dental: we are #2 in the Bing local pack.
+- 28-day dashboard (42 rows): named in 6 (14%); 14-day rate 20% (5 of 25). Gap sources in answers that did not name us: google.com (GBP) 16, yelp.com 4, supercopyinla 3, laprintcenter 3, staples 2. Named instead most: B Printing & Signs 6, Platinum Print USA 5, Minuteman Press 5, Printing Fly 5, Commercial Printing 4.
+- Cited page checked: laprintcenter.com/ncr-printing (cited by Bing and ranked by Google for q2). About 355 words, thin, BreadcrumbList schema only; what it has that our carbonless page lacks is a one-line answer up top on how to order (online, phone or in person) with the street address in the copy.
+
+**AI visibility fix queue:**
+- Next run (Sat Dec 19): dental checklist guide refresh (still queued: direct-answer opening for "dental office printing", patient handouts and appointment cards section, links to appointment card, intake form and new clinic marketing guides).
+- Sat Dec 19: propose a carbonless page copy update with a first-line "how to order" answer (call, email a file or quote form; free LA pickup and delivery; 5878 W Pico Blvd) if the page has a Firestore field for it; the page is a code page, so otherwise list for Thomas.
+- For Thomas: confirm or remove the carbonless page placeholders ("Most reorders 24 to 48 hrs [confirm]", "Minimum [Confirm with Estevan]"); Copilot is already quoting the turnaround.
+
+**Proposed landing-page updates:** none (Saturday task). Still waiting at /admin/content-update: "SEO meta 2026-12-05" and "SEO meta and copy 2026-12-12".
+
+**Mention action suggested:** Google Business Profile services. GBP is the source of 16 of the 36 answers that did not name us, and Google's local picks show "Provides: Business card printing" lines pulled from GBP services. In business.google.com > Edit profile > Services, add "Business card printing", "Banner printing", "Carbonless (NCR) form printing", "Medical and dental office printing" and "Large format printing", each with a one-line description, and confirm the service area includes Mid-City.
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 and lists the 3 new guides; sitemap.xml 200, 48 guides, every URL has a lastmod.
+
+**Deploy:** commit 684ce52 deployed; all 3 new guides and the refreshed menus guide return 200 and show lastmod 2026-12-17 in sitemap.xml; menus guide shows "Updated December 17, 2026". Indexing requests left to the daily indexing task.
