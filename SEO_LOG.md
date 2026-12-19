@@ -51,6 +51,10 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 | /guides/ada-signs-braille-tactile-vs-visual-signs | which signs need Braille / ADA sign requirements: tactile vs visual-only vs exempt signs (comparison; mounting height, CBC 11B) |
 | /guides/how-many-to-print-programs-brochures-business-cards-forms | how many programs to print / print quantity planning (programs, brochures, business cards, form reorder points) |
 | /guides/patient-intake-form-printing-layout-paper-bilingual | patient intake form printing (layout, field sizes, paper, single vs padded vs carbonless, EN/ES versions) |
+| /guides/business-card-sizes-standard-vs-square-vs-slim | business card sizes: standard 3.5x2 vs square 2x2 vs slim 3.5x1.75 (comparison; file sizes with bleed) |
+| /guides/flyer-sizes-8-5x11-vs-5-5x8-5-vs-4x6-vs-11x17 | flyer sizes: 8.5x11 vs 5.5x8.5 vs 4x6/5x7 vs 11x17 (comparison; handout vs posted) |
+| /guides/certificate-and-diploma-printing-paper-size-foil-seals | certificate / diploma printing (size, cover stock, foil vs embossed vs seal stickers, names) |
+| Also published Dec 8-17 (not mapped above until now): die-cut vs kiss-cut stickers, notepad sizes, appointment cards, letterhead paper, presentation folders, table tents, overlaminates, training manuals, clinic marketing materials | see guide slugs |
 | Landing pages (Firestore) | healthcare, hospitality, education, automotive printing LA; banner, large format, business card, brochure, flyer printing LA |
 
 ## AI visibility panel (created on first Thursday run)
@@ -563,3 +567,40 @@ Next Thursday (2026-12-24): set B. (2026-12-17 ran set A.)
 **Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 and lists the 3 new guides; sitemap.xml 200, 48 guides, every URL has a lastmod.
 
 **Deploy:** commit 684ce52 deployed; all 3 new guides and the refreshed menus guide return 200 and show lastmod 2026-12-17 in sitemap.xml; menus guide shows "Updated December 17, 2026". Indexing requests left to the daily indexing task.
+
+---
+
+## 2026-12-19 (Sat)
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Nov 20 to Dec 17):
+- Clicks 50 (46 last run), impressions 11.4K (10.6K), CTR 0.4% (0.4%), avg position 22.4 (23.1)
+- Generative AI report: 1.98K AI feature impressions (1.76K last run), 8 AI feature clicks (7). By page: coated/uncoated 414 (1 click), letterhead 133, NCR 132, FSC 130, matte/gloss 109, sign materials 101, menus 75, program 65, notepad 63, foil 56 (1 click), padded/booked 55, digital/offset 52, pantone 52, / 50 (2 clicks), labels 42, statement 41, variable data 40 (2 clicks), dental 27, appointment card 17 (1 click), /healthcare 10 (1 click)
+- Top pages: coated/uncoated 1,332 imp (5 clicks, pos 7.9), / 1,264 (11 clicks, 37.0), statement 929 (15.1), FSC 610 (9 clicks, 11.4), matte/gloss 609 (4 clicks, 19.5), variable data 564 (3 clicks, 52.6), sign materials 394 (17.2), NCR 380 (6.3), /healthcare 367 (1 click, 64.2), foil 352 (2 clicks, 6.4), /education 297 (55.7), letterhead 284 (3 clicks, 4.8), program 274 (2 clicks, 10.5), /about 253 (8.4), menus 224 (8.0), labels 215 (10.2), /hospitality 211 (2 clicks, 50.8), padded/booked 205 (2 clicks, 6.1), event displays 200 (9.4), notepad 197 (8.3), digital/offset 175, thickness 174 (19.7), /contact 156, /brochure 131 (23.1), dental 114 (21.5), dealership 108 (1 click), /automotive 91 (46.0)
+- Opportunity queries (pos 5-25): statement cluster ("statement printing and mailing" 360 at 12.7, "statement mailing" 128 at 17.4, "statement printing" 128 at 20.5, "arm statement letter printing" 34 at 14.1, "statement insert printing" 24 at 5.6), "los angeles polyester labels" 74 (12.5), snap-set ("snapset forms" 25 at 9.7, "snapset form printing" 23 at 8.3), brochure ("brochure printing los angeles" 32 at 20.3, "brochure printing in los angeles" 22 at 21.0, "custom brochures los angeles" 15 at 20.6), "educational print fulfillment los angeles ca" 31 (19.2), "coated vs uncoated paper" 22 (13.3), "fsc paper meaning" 18 (12.2), "foam pvc vs aluminum composite" 15 (11.9), "commercial printer los angeles" 16 (23.7), "can foam or pvc be used for signage..." 11 (4.3)
+- Weak industry pages: "medical printing services" 72 (74.6), "healthcare printing services" 68 (66.6), "printing for schools" 48 (70.1), "education print fulfillment" 47 (74.9), "school printing services" 28 (53.0), "hospitality printing solutions" 38 (64.3), "variable data printing" 178 (70.8)
+- Indexing (report dated 12/13): 54 indexed, 7 not indexed (1 x 404 old spam URL, 6 x crawled - currently not indexed; unchanged). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics: API still returns "Web Analytics not found" (sixth run without data). AI referral traffic: not available.
+
+**Guides published** (2026-12-19):
+- Standard vs square vs slim business cards: which business card size should you choose? (comparison; "business card sizes"; uses the 3.5 x 2, 2 x 2 and 3.5 x 1.75 sizes, stocks, finishes, file formats and design help on the live business card page)
+- Which flyer size should you print? 8.5 x 11 vs 5.5 x 8.5 vs 4 x 6 vs 11 x 17 compared (comparison; "flyer sizes"; uses the sizes, stocks, 4/0 and 4/4 printing and file specs on the live flyer page; no turnaround or prices)
+- How should you print certificates and diplomas? Size, paper, foil seals and names compared (comparison of sizes, stocks and foil vs embossed vs seal stickers; "certificate printing"; uses "Diplomas & Certificates, Foil & embossed" on the live education page)
+- Cross-links: thickness guide -> sizes guide; flyer paper weight guide -> flyer sizes guide; foil guide and school checklist -> certificate guide.
+
+**Refreshed:** Dental office printed forms checklist (updated 2026-12-19; AI fix queue item, 114 imp pos 21.5). New answer-first opening for "dental office printing", new sections "What patient handouts and folders should a dental office print?" (post-op sheets, home care handouts, treatment brochures, 9 x 12 treatment plan folders) and "What signage and marketing pieces do dental offices print?" (ADA signs, referral cards, postcards; links ADA and clinic marketing guides), appointment card section now links the appointment card guide, 2 new FAQs, new keywords, related link to the clinic marketing guide.
+
+**Saturday pass / proposed landing-page updates (new batch "SEO copy 2026-12-19" in src/lib/page-content-updates.ts, apply at /admin/content-update):**
+- industry-education-printing-los-angeles: sections.printIntro rewritten around "school printing services" with K-12, colleges, districts, catalogs, handbooks, bilingual enrollment forms, graduation programs, diplomas and certificates, banners and signage (page pos 55.7; title from 11-28 is live, so the gap is on-page wording)
+- industry-healthcare-printing-los-angeles: sections.printIntro rewritten around "medical and healthcare printing services" naming hospitals, clinics, dental offices, hospices, home health, intake/carbonless/consent forms, patient education, bilingual EN/ES, ADA wayfinding, BAA (page pos 64.2)
+- Carbonless page (code page, changed directly): AI fix queue item done. Hero now has a first-line "how to order" answer (call (323) 939-8911, send the current form or a phone photo via the quote form, or drop it off at 5878 W Pico Blvd) and a new FAQ "How do I order carbonless forms?". Placeholders "Most reorders 24 to 48 hrs [confirm]" and "Minimum [Confirm with Estevan]" left for Thomas/Estevan.
+- Still pending at /admin/content-update: "SEO meta 2026-12-05" (hospitality and automotive titles still show seed titles live) and "SEO meta and copy 2026-12-12".
+- Older guides: already meet the AI citation rules (rechecked the dental guide in full today).
+
+**AI visibility:** not run (Thursdays only). Next Thursday (2026-12-24): set B.
+
+**AI visibility fix queue:** dental guide and carbonless "how to order" done today. Next (Tue Dec 22): no queued item; pick the refresh from Search Console (statement guide still 929 imp at pos 15.1 with 0 clicks, or matte/gloss guide for "matte or glossy business cards" 59 imp pos 44.7).
+
+**Technical:** robots.txt and llms.txt checked after deploy (see below).
+
+**Mention action suggested:** Apple Business Connect (https://businessconnect.apple.com/): claim or verify the Artistic Printing place card at 5878 W Pico Blvd with the same name, phone (323) 939-8911, hours, website and "Printing services" category as Google, plus 3 shop photos. Apple Maps and Siri feed local answers, and it is free.
+

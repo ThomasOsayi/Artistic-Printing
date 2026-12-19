@@ -18,6 +18,171 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: 'business-card-sizes-standard-vs-square-vs-slim',
+    title: 'Standard vs square vs slim business cards: which business card size should you choose?',
+    description: 'A side-by-side comparison of the three common business card sizes: standard 3.5 x 2 inch, square 2 x 2 inch and slim 3.5 x 1.75 inch, with file sizes including bleed, what fits on each, and a recommendation by use.',
+    date: '2026-12-19',
+    keywords: ['business card sizes', 'standard business card size', 'square business cards', 'slim business cards', 'business card dimensions with bleed', 'business card printing Los Angeles'],
+    shortAnswer:
+      'Choose the standard 3.5 x 2 inch card for almost every business, because it fits every wallet, card holder and scanner. Pick a square 2 x 2 inch card when the design is mostly a logo or image and you want it to stand out, and a slim 3.5 x 1.75 inch card when you need only a name, title and one or two contact lines.',
+    related: [
+      { href: '/business-card-printing-los-angeles', label: 'Business card printing in Los Angeles' },
+      { href: '/guides/16pt-vs-18pt-vs-22pt-vs-32pt-business-cards', label: 'Guide: 16 pt vs 18 pt vs 22 pt vs 32 pt business cards' },
+      { href: '/guides/matte-vs-gloss-vs-soft-touch-business-cards', label: 'Guide: matte vs gloss vs soft-touch business cards' },
+      { href: '/contact', label: 'Request a quote' },
+    ],
+    faqs: [
+      { q: 'What is the standard business card size in the US?', a: 'The standard US business card is 3.5 x 2 inches, which is 3.75 x 2.25 inches when you add a 0.125 inch bleed on every side.' },
+      { q: 'Do square business cards fit in a wallet?', a: 'A 2 x 2 inch square card fits in a wallet card slot, but it sits loose in standard 3.5 x 2 inch card holders and display trays.' },
+      { q: 'What size file should I send for a slim business card?', a: 'Send a 3.75 x 2 inch file for a 3.5 x 1.75 inch slim card, which includes a 0.125 inch bleed on all four sides.' },
+      { q: 'Are square and slim cards more expensive than standard cards?', a: 'They can be, because standard 3.5 x 2 inch cards gang up efficiently on a press sheet; ask for a quote on both sizes before you decide.' },
+      { q: 'Can the front and back of a card be different sizes?', a: 'No, both sides of a card are printed on the same trimmed piece, so set up both sides of the file at the same size and orientation.' },
+    ],
+    body: `Business card size decides how much you can fit, how the card behaves in a wallet or card holder, and how well it stands out on a desk. Our business card page lists three standard sizes: 3.5 x 2 inch standard, 2 x 2 inch square and 3.5 x 1.75 inch slim, plus custom sizes. Here is how they compare.
+## What are the standard business card sizes?
+The three common business card sizes in the US are standard 3.5 x 2 inches, square 2 x 2 inches and slim 3.5 x 1.75 inches. Standard is by far the most common, and it matches the slots in wallets, card holders, Rolodex style files and most card scanners. Square cards trade height and width for a bold, compact shape that suits a logo or a single image. Slim cards keep the standard 3.5 inch width but lose a quarter inch of height, which makes them feel modern and lean but leaves less room for text. Any of the three can be printed in portrait or landscape orientation, on one side or both sides (4/0 or 4/4). Custom sizes are possible too, but stick with one of these three unless the card has a specific reason to be different, because odd sizes do not fit standard holders and envelopes.
+## How do standard, square and slim cards compare side by side?
+Standard cards are the safe default, square cards are the attention choice, and slim cards are the minimal choice.
+- Standard 3.5 x 2 in: best for nearly every business, staff cards and appointment cards; fits every wallet slot and card holder; room for logo, name, title, phone, email, website and address; the only downside is that it looks like every other card
+- Square 2 x 2 in: best for designers, salons, restaurants, retail brands and image-led logos; stands out on a table and in a hand; room for a logo and three or four short lines; it rattles in standard card holders and has little space for a full address
+- Slim 3.5 x 1.75 in: best for consultants, executives and brands with a minimal look; fits wallet slots with a little room to spare; room for a name, title and two or three contact lines; text must be smaller or fewer lines, and it can get lost in a stack of standard cards
+If you need more than five lines of contact information, standard is the only size that keeps everything readable without shrinking type.
+## What file size should you send for each business card?
+Send each card file at the trim size plus a 0.125 inch bleed on every side, at 300 DPI, with important text kept inside a safe zone.
+- Standard 3.5 x 2 in card: file 3.75 x 2.25 in; keep text inside 3.25 x 1.75 in
+- Square 2 x 2 in card: file 2.25 x 2.25 in; keep text inside 1.75 x 1.75 in
+- Slim 3.5 x 1.75 in card: file 3.75 x 2 in; keep text inside 3.25 x 1.5 in
+The safe zone here is 0.125 inch inside the trim line, and 0.1875 inch is safer still for borders and small type, because a thin border placed right at the trim will show uneven margins after cutting. Bleed means any background color or photo extends past the trim line so no white edge appears after cutting. Our business card page asks for PDF, AI, INDD or PSD files at 300 DPI with 0.125 inch bleed, and our designers can also set up a card from your logo or an old card if you do not have a print-ready file.
+## How much text fits on each size?
+A standard card comfortably holds a logo plus six or seven lines of contact text at 7 to 9 point type, a square card holds a logo plus three or four short lines, and a slim card holds two or three lines beside or under a name. The practical limit is readability: body text below about 7 point becomes hard to read for many people, especially on textured or uncoated stock. If your square or slim design keeps forcing you to drop below that, move the secondary details to the back of the card or switch to the standard size. A useful pattern for square and slim cards is to put the logo or brand image alone on the front and the name and contact details on the back. For staff cards in medical, dental and service offices, a standard card is usually best, because the back can carry an appointment grid or a short list of services, as our appointment card guide explains.
+## Which business card size should you choose?
+Choose by how the card will be used, not only by how it looks on screen.
+- Sales teams, healthcare, dental, legal, real estate, auto dealerships: standard 3.5 x 2 in, so cards fit holders at the front desk and in client wallets
+- Restaurants, salons, boutiques, creative studios, image-led brands: square 2 x 2 in, especially with a thick stock or a special finish
+- Consultants, executives, architects, minimalist brands: slim 3.5 x 1.75 in, with very little text
+- Appointment and reminder cards: standard 3.5 x 2 in on a writable matte or uncoated stock
+- Loyalty and punch cards: standard 3.5 x 2 in, so they live in a wallet slot without bending
+If you are unsure, order the standard size and spend the difference on a better stock or finish. Card thickness and finish, such as 16 pt to 32 pt stock, matte, soft-touch, spot UV, foil or rounded corners, change how a card feels far more than a small change in size.
+## Do size, stock and finish affect each other?
+Yes. A small card on thin stock can feel flimsy, so square and slim cards usually look best on 16 pt or thicker stock, and they pair well with soft-touch lamination, spot UV or foil stamping. Rounded corners work on all three sizes and keep cards from fraying in a wallet. Very thick stocks such as 32 pt triple-layer cards are a good match for square cards, because the extra weight makes a small card feel substantial. If staff will write on the card, choose an uncoated or matte surface rather than a gloss or soft-touch one, since some coatings resist ballpoint ink. Order every card in the same family at the same size and on the same stock, so a new hire's cards match the rest of the team. When you request a quote, list the size, stock, finish, one or two sided printing and quantity per name, and we can quote standard and square side by side if you are still deciding.`,
+  },
+  {
+    slug: 'flyer-sizes-8-5x11-vs-5-5x8-5-vs-4x6-vs-11x17',
+    title: 'Which flyer size should you print? 8.5 x 11 vs 5.5 x 8.5 vs 4 x 6 vs 11 x 17 compared',
+    description: 'A side-by-side comparison of the most common flyer sizes, letter 8.5 x 11, half-letter 5.5 x 8.5, 4 x 6 and 5 x 7 handbills, and tabloid 11 x 17, with best uses, file sizes with bleed, paper stocks and a recommendation by job.',
+    date: '2026-12-19',
+    keywords: ['flyer sizes', 'standard flyer size', 'half page flyer size', '8.5 x 11 vs 5.5 x 8.5 flyer', 'what size flyer should I print', 'flyer printing Los Angeles'],
+    shortAnswer:
+      'Print 8.5 x 11 inch flyers when you need room for details or will post them on bulletin boards, and 5.5 x 8.5 inch half-letter flyers for most handouts, since two fit on a letter sheet. Use 4 x 6 or 5 x 7 inch handbills for counter stacks and bag stuffers, and 11 x 17 inch tabloid flyers when the piece works like a small poster in a window.',
+    related: [
+      { href: '/flyer-printing-los-angeles', label: 'Flyer printing in Los Angeles' },
+      { href: '/guides/best-paper-weight-for-flyers-text-vs-cover-stock', label: 'Guide: best paper weight for flyers' },
+      { href: '/guides/rack-cards-vs-brochures-vs-flyers', label: 'Guide: rack cards vs brochures vs flyers' },
+      { href: '/contact', label: 'Request a quote' },
+    ],
+    faqs: [
+      { q: 'What is the standard flyer size?', a: 'The standard flyer size in the US is 8.5 x 11 inches, the same as letter paper, with 5.5 x 8.5 inch half-letter flyers a close second.' },
+      { q: 'What size is a half page flyer?', a: 'A half page flyer is 5.5 x 8.5 inches, which is a letter sheet cut in half; the print file is 5.75 x 8.75 inches with a 0.125 inch bleed.' },
+      { q: 'What size flyer is best for handing out?', a: 'A 5.5 x 8.5 inch half-letter or a 4 x 6 inch handbill is best for handing out, because it fits in a hand, a bag or a pocket without folding.' },
+      { q: 'Is 11 x 17 a flyer or a poster?', a: 'An 11 x 17 inch tabloid piece is the largest common flyer size and the smallest common poster size, so it works for both window flyers and small posters.' },
+      { q: 'Can a flyer be mailed without an envelope?', a: 'Yes, but a mailed flyer must meet USPS size and thickness rules for its mail class, so a heavier card stock and a set size such as 6 x 9 or 6 x 11 inches are common for self-mailers.' },
+    ],
+    body: `Flyer size affects what fits, how people carry the flyer and how many pieces you get from each press sheet. Our flyer page lists 8.5 x 11, 5.5 x 8.5 (half letter), 4 x 6, 5 x 7 and 11 x 17 inch flyers as standard sizes, plus custom cuts. Here is how to choose between them.
+## What are the standard flyer sizes in the US?
+The standard flyer sizes in the US are 8.5 x 11 inches (letter), 5.5 x 8.5 inches (half letter), 4 x 6 and 5 x 7 inches (handbills), and 11 x 17 inches (tabloid). These sizes exist because they divide or match standard paper sheets cleanly. Two half-letter flyers fit on one letter sheet, and two letter flyers fit on one tabloid sheet, so standard sizes waste less paper and are usually the most economical to print. Letter flyers are the default for notices, events and promotions with real detail. Half-letter flyers are the default handout. Handbills at 4 x 6 and 5 x 7 inches are closer to postcards and suit quick offers. Tabloid flyers are big enough to read from a few feet away, so they double as small posters. Custom sizes such as 4 x 9 inch rack cards or 6 x 11 inch mailers are possible when a flyer has to fit a rack or a postal size.
+## How do the flyer sizes compare side by side?
+Each size suits a different job, and the right choice depends on where the flyer will be seen.
+- 8.5 x 11 in (letter): best for event details, menus of services, community notices and bulletin boards; room for a headline, image, several paragraphs and a map; fits folders and three-ring binders; too big for a pocket
+- 5.5 x 8.5 in (half letter): best for handouts, counter stacks, class and clinic notices and bag stuffers; room for a headline, image and five to eight short lines; fits a hand or bag; less room for maps and fine detail
+- 4 x 6 in and 5 x 7 in (handbills): best for coupons, grand openings, takeout inserts and street teams; room for a headline, offer and contact details; often printed on card stock; very little space for detail
+- 11 x 17 in (tabloid): best for storefront windows, lobbies, school hallways and event posting; readable from across a room; usually posted rather than handed out; costs more per piece
+If the flyer will be handed out, go small. If it will be posted, go big.
+## What file size should you send for each flyer?
+Send each flyer at the trim size plus a 0.125 inch bleed on all sides, at 300 DPI, with text kept at least 0.125 inch, and ideally 0.25 inch, inside the trim.
+- 8.5 x 11 in flyer: file 8.75 x 11.25 in
+- 5.5 x 8.5 in flyer: file 5.75 x 8.75 in
+- 4 x 6 in flyer: file 4.25 x 6.25 in
+- 5 x 7 in flyer: file 5.25 x 7.25 in
+- 11 x 17 in flyer: file 11.25 x 17.25 in
+Our flyer page asks for PDF, AI, PSD or JPG files at 300 DPI with a 0.125 inch bleed. A common mistake is designing at letter size and asking for a half-letter flyer, which shrinks every line of type by about 30 percent. Design at the final size from the start so headline and body text stay readable. Our print-ready file setup guide covers bleed, safe zones, CMYK color and fonts in more detail.
+## Which paper stock works for each flyer size?
+Larger flyers work on lighter text stocks, while small flyers and handbills feel better on heavier stock. Our flyer page lists 70 lb text, 100 lb gloss text, 100 lb matte text, 14 pt card and 100 lb cover.
+- 8.5 x 11 in: 70 lb text for notices and high-volume handouts, 100 lb gloss or matte text for promotional pieces with photos
+- 5.5 x 8.5 in: 100 lb gloss or matte text for most handouts, 100 lb cover when it should feel sturdier
+- 4 x 6 in and 5 x 7 in: 14 pt card or 100 lb cover, so a small piece does not feel like scrap paper
+- 11 x 17 in: 100 lb gloss text for posting, or 100 lb cover if it will be handled or reused
+Choose matte or uncoated stock if people will write on the flyer, such as sign-up sheets or class schedules, and gloss for photo-heavy promotions. Our flyer paper weight guide compares text and cover stocks in detail.
+## Which flyer size should you choose?
+Choose the flyer size from how people will meet the flyer.
+- Handing out at events, on the street or at a counter: 5.5 x 8.5 in, or 4 x 6 in for a simple offer
+- Posting on community boards, in clinics or in school hallways: 8.5 x 11 in
+- Storefront windows, lobbies and event entrances: 11 x 17 in
+- Takeout bags, shopping bags and order inserts: 4 x 6 or 5 x 7 in on card stock
+- Coupons with a tear-off: 8.5 x 11 or 5.5 x 8.5 in with a perforated strip
+- Bilingual English and Spanish flyers: 8.5 x 11 in, or a 5.5 x 8.5 in flyer with one language per side
+If you are printing two sizes from the same design, such as a posted letter flyer and a half-letter handout, ask us to adapt the layout for each size instead of scaling, so the headline stays large on both.
+## Should a flyer be printed on one side or two?
+Print on one side (4/0) for posted flyers and on both sides (4/4) for handouts. A posted flyer only ever shows one side, so the back is wasted money. A handout gets turned over, which makes the back useful for a map, a menu, a schedule, a coupon or the same message in a second language. Two-sided printing on a 5.5 x 8.5 inch flyer gives you about the same space as one side of a letter flyer, in a size that is easier to carry. On text weight paper, a dark full-bleed background on one side can show through slightly on the other, so use 100 lb text or a cover stock for heavy two-sided designs. When you request a quote, list the size, stock, one or two sided printing, quantity, and whether you need perforation, folding or direct mail addressing, and we can quote two sizes side by side.`,
+  },
+  {
+    slug: 'certificate-and-diploma-printing-paper-size-foil-seals',
+    title: 'How should you print certificates and diplomas? Size, paper, foil seals and names compared',
+    description: 'A guide to printing award certificates and diplomas: 8.5 x 11 vs 11 x 14 vs 5.5 x 8.5 sizes, 65 lb to 100 lb cover, parchment, linen and cotton stocks, foil stamping vs embossed vs foil seal stickers, and printing names on preprinted blanks vs fully printed certificates.',
+    date: '2026-12-19',
+    keywords: ['certificate printing', 'diploma printing', 'award certificate paper', 'certificate paper weight', 'foil stamped certificates', 'certificate printing Los Angeles'],
+    shortAnswer:
+      'Most award certificates and high school diplomas print at 8.5 x 11 inches in landscape on 65 lb to 100 lb cover stock, often parchment, linen or a cotton paper, while many college diplomas use 11 x 14 inches. Add gold or silver foil stamping or an embossed seal for official documents, and print names with variable data, or order foil-stamped blanks if your staff will add names later.',
+    related: [
+      { href: '/education-printing-los-angeles', label: 'Printing for schools and education in Los Angeles' },
+      { href: '/guides/foil-stamping-vs-spot-uv-vs-embossing', label: 'Guide: foil stamping vs spot UV vs embossing' },
+      { href: '/guides/variable-data-printing-how-it-works', label: 'Guide: how variable data printing works' },
+      { href: '/contact', label: 'Request a quote' },
+    ],
+    faqs: [
+      { q: 'What size is a standard certificate?', a: 'The standard certificate size in the US is 8.5 x 11 inches, usually printed landscape, because it fits standard frames, folders and document covers.' },
+      { q: 'What paper weight is best for certificates?', a: '65 lb to 80 lb cover suits most award certificates, and 100 lb cover or a heavy cotton paper is better for diplomas and documents meant to be framed or kept for years.' },
+      { q: 'Can I print names on foil-stamped certificates in my office printer?', a: 'Often yes, if the stock is laser or inkjet compatible and the foil is suited to it, but test one sheet first because printer heat and rollers can affect some foils and textured papers.' },
+      { q: 'What is the difference between foil stamping and a foil seal sticker?', a: 'Foil stamping presses metallic foil into the paper with heat and a die, while a foil seal sticker is a separate adhesive seal applied by hand after printing.' },
+      { q: 'How many extra certificates should I order?', a: 'Order a few extra blanks beyond your final list, because late additions, misspelled names and reprints happen at almost every ceremony.' },
+    ],
+    body: `Certificates and diplomas are some of the few printed pieces people keep for decades, so paper, size and finish matter more than usual. Our education page lists diplomas and certificates, foil and embossed, alongside programs and other school printing. This guide covers the choices for schools, training programs, healthcare employers and businesses that hand out awards.
+## What size should a certificate or diploma be?
+Most certificates and high school diplomas are 8.5 x 11 inches, usually in landscape orientation, and many college and university diplomas are 11 x 14 inches. Smaller awards and recognition cards are often 5.5 x 8.5 inches, and some programs use 8 x 10 inches to fit photo frames.
+- 8.5 x 11 in: awards, training and course completion certificates, continuing education, employee recognition and most high school diplomas; fits standard document frames, 9 x 12 inch folders and diploma covers
+- 11 x 14 in: college and university diplomas, licenses and certificates meant for a wall; fits 11 x 14 inch frames and larger diploma covers
+- 5.5 x 8.5 in: classroom awards, attendance and honor roll certificates and small recognition pieces
+- 8 x 10 in: certificates meant for ready-made photo frames
+Pick the size of the frame or diploma cover first, then print to match it, because a certificate that is even slightly larger than the frame opening will not fit.
+## Which paper is best for certificates?
+Choose a cover weight stock between 65 lb and 100 lb, with a texture or tone that feels official. Common choices compare like this:
+- 65 lb cover parchment: best for school awards and training certificates; a classic mottled look; light enough for many office printers; the least formal of these options
+- 80 lb cover smooth or linen: best for employee recognition and course completion; crisp, clean and professional; takes foil well; linen texture can make fine type slightly less sharp
+- 100 lb cover or heavy cotton paper: best for diplomas, licenses and certificates meant for framing; feels substantial and lasts; may need testing before it runs through an office printer
+- Uncoated or matte stocks in natural white or cream: best when a signature in ink must not smear
+For any certificate that people will sign by hand, avoid gloss coated stock, because ink can sit on top of the coating and smudge. If certificates need to last in a frame for years, ask for an acid-free paper.
+## Foil stamping, embossing or a foil seal sticker: which should you use?
+Use foil stamping for crests, borders and titles, embossing for a raised official seal, and foil seal stickers for small runs or last-minute certificates.
+- Foil stamping: metallic gold, silver or colored foil pressed into the paper with heat and a die; looks premium and stays sharp; best for runs where the same crest or border appears on every sheet; needs a die, so it suits recurring designs
+- Embossing: the paper itself is pressed into a raised shape, often a seal or crest; can be combined with foil (foil embossing) for the most formal look; best for diplomas and licenses
+- Foil seal stickers: separate adhesive seals applied by hand after printing; low setup and flexible; best for small batches; they can peel or catch over time
+Full color printing alone can imitate a gold border, but printed gold ink does not shine like foil. Our foil stamping vs spot UV vs embossing guide explains how each finish is made and when it is worth the cost.
+## Should names be printed by us or added later?
+Have names printed with the certificate when you have a final list in advance, and order blank foil-stamped certificates when names will be added later. With variable data printing, each certificate is printed with its own name, date, course or honor from a spreadsheet, so every sheet comes out finished and in order. Send one row per person with separate columns for each field, check spelling against official records, and confirm how names with accents, hyphens or two last names should appear. Preprinted blanks suit organizations that hand out certificates all year, such as training programs and clinics, because staff can print names on a laser or inkjet printer as needed. If you plan to do that, tell us your printer model so we can suggest a stock and foil that suit it, and always test one blank before running a full stack. Our variable data printing guide covers how to set up the data file.
+## What should a certificate or diploma include?
+A certificate should state who earned it, what it is for, who issued it and when, plus signatures. Most include:
+- The issuing organization's name, logo or crest
+- A title such as "Certificate of Completion," "Certificate of Achievement" or "Diploma"
+- The recipient's full name, set as the largest text after the title
+- What was completed or achieved, such as a course, program, honor or number of hours
+- Date, and city or campus if relevant
+- One to three signature lines with printed names and titles
+- A seal area for foil, embossing or a seal sticker
+- An optional certificate or serial number for records
+Keep text at least 0.5 inch inside the trim on framed pieces, because frame lips and mats cover the outer edge. Ask for a proof with the longest name on your list, so you know it fits on one line.
+## How many certificates should you order, and how should they be finished?
+Order a small percentage of extra blanks beyond your final list, because late enrollments, name changes and misprints happen at nearly every ceremony. For graduation and award events, plan the order backward from the event date, leaving time for a proof round, for any personalization and for signatures. Pair each certificate with a presentation option: a 9 x 12 inch pocket folder, a padded diploma cover or a frame. If certificates will be signed by hand, sign with a pigment-based pen and let them dry flat before stacking. Deliver them flat in boxes, never rolled, so they do not curl. Schools often order certificates alongside graduation or awards programs, so ask for both at once and keep the fonts and colors consistent. When you request a quote, include the size, orientation, stock, foil or embossing, number of names, and whether names should be printed or left blank.`,
+  },
+  {
     slug: "matte-vs-gloss-vs-anti-graffiti-vs-slip-resistant-laminate",
     title: "Matte vs gloss vs anti-graffiti vs slip-resistant laminate: which overlaminate does your sign or graphic need?",
     description: "A side-by-side comparison of the four overlaminates used on large format prints: matte, gloss, anti-graffiti and floor-rated slip-resistant film, with when each one is worth it, when you can skip laminate, and how floor decals are specified.",
@@ -620,6 +785,7 @@ If you tell us your table sizes, how often the message changes and how the table
       { href: "/business-card-printing-los-angeles", label: "Business card printing in Los Angeles (spot UV, foil, soft-touch)" },
       { href: "/guides/matte-vs-gloss-vs-soft-touch-business-cards", label: "Guide: matte vs gloss vs soft-touch business cards" },
       { href: "/brochure-printing-los-angeles", label: "Brochure and booklet printing in Los Angeles" },
+      { href: '/guides/certificate-and-diploma-printing-paper-size-foil-seals', label: 'Guide: printing certificates and diplomas' },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -1851,6 +2017,7 @@ We check every banner file against the stand template and send a proof showing w
     related: [
       { href: "/education-printing-los-angeles", label: "Education printing in Los Angeles" },
       { href: "/guides/school-event-program-booklet-printing-guide", label: "Guide: school event and graduation programs" },
+      { href: '/guides/certificate-and-diploma-printing-paper-size-foil-seals', label: 'Guide: printing certificates and diplomas' },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -2001,6 +2168,7 @@ If you send equal panels, we correct the widths and send a proof showing how the
       { href: "/guides/digital-vs-offset-printing-which-to-choose", label: "Guide: digital vs offset printing" },
       { href: "/guides/postcard-sizes-4x6-vs-5x7-vs-6x9-vs-6x11", label: "Guide: which postcard size to mail" },
       { href: "/guides/coated-vs-uncoated-paper-gloss-vs-matte-vs-uncoated", label: "Guide: coated vs uncoated paper" },
+      { href: '/guides/flyer-sizes-8-5x11-vs-5-5x8-5-vs-4x6-vs-11x17', label: 'Guide: which flyer size to print' },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -2373,6 +2541,7 @@ The first cycle takes the most time, because the template, envelope order and da
     related: [
       { href: "/business-card-printing-los-angeles", label: "Business card printing in Los Angeles" },
       { href: "/guides/matte-vs-gloss-vs-soft-touch-business-cards", label: "Guide: matte vs gloss vs soft-touch cards" },
+      { href: '/guides/business-card-sizes-standard-vs-square-vs-slim', label: 'Guide: standard vs square vs slim business card sizes' },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -2792,9 +2961,10 @@ A standard US business card is 3.5 x 2 inches. Set up your file at 3.75 x 2.25 i
   {
     slug: "dental-office-printed-forms-checklist",
     title: "Which printed forms does a dental office need?",
-    description: "A checklist of the intake forms, consent and lab forms, appointment cards and recall postcards most dental offices print, with sizes, paper and carbonless options.",
+    description: "A checklist of the intake forms, consent and lab forms, appointment cards, recall postcards, patient handouts and treatment folders most dental offices print, with sizes, paper, carbonless options and a reorder plan.",
     date: '2026-11-17',
-    keywords: ["dental office forms printing Los Angeles", "dental patient forms", "dental intake forms printing", "dental lab prescription forms", "dental office printing"],
+    updated: '2026-12-19',
+    keywords: ["dental office printing Los Angeles", "dental office forms printing Los Angeles", "dental post-op instruction sheets", "dental treatment plan folders", "dental patient forms", "dental intake forms printing", "dental lab prescription forms", "dental office printing"],
     shortAnswer: "Most dental offices print a new patient registration form, medical and dental history forms, a HIPAA notice of privacy practices acknowledgment, a financial policy, procedure consent forms and lab prescriptions, plus appointment cards and recall postcards. Clipboard forms usually print on 8.5 x 11 inch paper, and lab prescriptions work best as 2-part or 3-part carbonless sets.",
     related: [
       { href: "/healthcare-printing-los-angeles", label: "Healthcare and dental printing" },
@@ -2803,16 +2973,19 @@ A standard US business card is 3.5 x 2 inches. Set up your file at 3.75 x 2.25 i
       { href: "/guides/patient-education-brochure-printing-guide", label: "Guide: printing patient education brochures" },
       { href: "/guides/appointment-card-printing-size-stock-and-layout", label: "Guide: how to print appointment cards" },
       { href: "/guides/patient-intake-form-printing-layout-paper-bilingual", label: "Guide: how to lay out and print patient intake forms" },
+      { href: "/guides/clinic-marketing-materials-what-to-print", label: "Guide: marketing materials a medical clinic should print" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
+      { q: "What does dental office printing usually include?", a: "Dental office printing usually covers intake and consent forms, lab prescriptions, appointment cards, recall postcards, post-op instruction sheets, treatment plan folders and office signage." },
+      { q: "What paper should post-op instruction sheets be printed on?", a: "Post-op instruction sheets work well on 60 lb or 70 lb uncoated offset paper at 8.5 x 11 or 5.5 x 8.5 inches, padded so staff can tear one off at the chair." },
       { q: "What size are dental appointment cards?", a: "Dental appointment cards are usually 3.5 x 2 inches, the same size as a business card, printed on matte or uncoated stock so staff can write on them." },
       { q: "Should dental lab prescriptions be carbonless?", a: "Yes, most offices use 2-part carbonless lab prescriptions so the lab gets the original and the office keeps an identical copy for the chart." },
       { q: "What paper is best for patient intake forms?", a: "20 lb bond or 60 lb offset paper works well for clipboard forms, and 24 lb bond reduces show-through on two-sided forms." },
       { q: "How big can a dental recall postcard be?", a: "To mail at the USPS postcard rate, a card must be between 3.5 x 5 inches and 4.25 x 6 inches." },
       { q: "Who decides what goes on dental consent forms?", a: "The dentist and the practice compliance or legal advisor decide the wording; the printer handles layout, paper and consistent reprints." },
     ],
-    body: `Even dental offices that run digital intake still print a core set of forms, cards and lab slips every month. This checklist covers what most practices order, the common sizes and paper, and which pieces work best as carbonless sets.
+    body: `Dental office printing covers three things: the forms patients and staff fill in, the cards and postcards that bring patients back, and the handouts, folders and signs that explain care. Even offices that run digital intake still print these every month. This checklist covers what most practices order, the common sizes and paper, which pieces work best as carbonless sets, and how to keep reorders simple.
 ## Which printed forms does a dental office need?
 Most dental offices need three groups of printed pieces: patient intake forms, clinical and lab forms, and patient communication pieces. Intake covers the new patient registration form, the medical history and dental history forms, the HIPAA notice of privacy practices acknowledgment, the financial policy and insurance information. Clinical and lab forms include procedure consent forms, treatment plans and estimates, lab prescriptions and referral slips to specialists. Patient communication covers appointment cards, recall and reminder postcards, and office brochures or welcome folders. The exact list depends on your specialty: an oral surgeon prints more consent forms, an orthodontist prints more treatment and financial agreements, and a pediatric office adds parent and guardian forms. Your dentist, office manager or compliance advisor decides what each form says. Our job is to make sure every form prints cleanly, reads easily on a clipboard and stays consistent each time you reorder.
 ## What does the new patient packet usually include?
@@ -2838,7 +3011,16 @@ Appointment cards, recall postcards and referral pads are the pieces patients ta
 - Recall postcards: commonly 4 x 6 inches; to qualify for USPS postcard rates a card must be at least 3.5 x 5 inches and no larger than 4.25 x 6 inches
 - Referral pads: 4.25 x 5.5 or 5.5 x 8.5 inches, padded in 50 or 100 sheets, often 2-part carbonless
 - Welcome folders: 9 x 12 inch pocket folders that hold the new patient packet and office information
-Many practices print appointment cards with the office logo on the front and a writable grid on the back. Our guide to matte, gloss and soft-touch business cards explains which finishes accept pen best.
+Many practices print appointment cards with the office logo on the front and a writable grid on the back for two or three appointments. Our appointment card guide covers writable stocks and grid layouts, and our guide to matte, gloss and soft-touch business cards explains which finishes accept pen best.
+## What patient handouts and folders should a dental office print?
+Most dental offices print post-operative instruction sheets, home care handouts and a treatment plan folder, because patients remember far less of a chairside conversation than of a page they can take home.
+- Post-op instruction sheets: extractions, implants, root canals, crowns and whitening; 8.5 x 11 or 5.5 x 8.5 inches on 60 lb or 70 lb uncoated offset, padded in 50 or 100 sheets so assistants can tear one off at the chair
+- Home care handouts: brushing, flossing, night guards and aligner care; often a two-sided letter sheet or a 4 x 9 inch rack card
+- Treatment option brochures: implants, orthodontics, sleep appliances or cosmetic care; tri-fold 8.5 x 11 inch brochures on 100 lb gloss or matte text
+- Treatment plan folders: 9 x 12 inch pocket folders with a business card slit, so the estimate, financial policy and post-op sheet go home together
+Write handouts in plain language at a short reading level, keep matching English and Spanish versions with identical layouts, and add a form number and revision date to every sheet. The clinical wording comes from the dentist; we make sure it prints clearly and reorders exactly. Our patient education brochure guide covers sizes, paper and reading level in more detail.
+## What signage and marketing pieces do dental offices print?
+Beyond forms and handouts, most practices print a small set of signs and marketing pieces: a front desk sign with hours and insurance information, operatory and restroom signs, a new patient welcome folder, referral cards for patients to share, and postcards for new movers or seasonal reminders. Interior signs for permanent rooms such as restrooms and exam rooms are covered by the ADA sign rules, which require tactile lettering and Braille in specific places; our ADA sign guide explains which signs need them. For outreach, a 4 x 6 inch postcard or a 5.5 x 8.5 inch flyer is usually enough, and our clinic marketing guide lists what to print by where patients see it, from the waiting room to the mailbox. Keep logos, colors and fonts the same across forms, cards, folders and signs, so the office looks consistent from the first postcard to the checkout desk.
 ## Can a commercial printer print dental prescription pads?
 Prescription pads for controlled substances are a special case. In California, prescriptions for controlled substances must be written on tamper-resistant security prescription forms produced by a printer approved by the California Department of Justice, and each form carries a unique serial number. Order those pads through an approved security printer and follow the current requirements from the Department of Justice and the Dental Board of California. Everything else in this checklist, including intake forms, consent forms, lab prescriptions, referral slips, appointment cards and recall postcards, is standard commercial printing. It helps to keep a simple reorder sheet at the front desk that lists each form by name and form number, the quantity per order and the date of the last order. When a form starts running low, staff can reorder in one message instead of hunting for an old file.`,
   },

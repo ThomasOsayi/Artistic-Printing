@@ -59,6 +59,7 @@ const FAQS = [
   { q: 'What does NCR mean?', a: 'No Carbon Required. Each sheet is coated so writing on the top copy transfers to the sheets underneath, with no carbon paper in between.' },
   { q: 'How many parts do I need?', a: 'One copy for every person who keeps the form. Customer plus office is two part; add a third for a file or another department.' },
   { q: 'What sizes do carbonless forms come in?', a: 'The common sizes are 8.5 x 11 letter, 5.5 x 8.5 half letter and 4.25 x 5.5 quarter letter, with 8.5 x 14 legal for longer forms. Custom sizes can be cut to fit a clipboard, register or envelope.' },
+  { q: 'How do I order carbonless forms?', a: 'Call (323) 939-8911, send your current form or a phone photo of it through the quote form on this page, or drop it off at 5878 W Pico Blvd. Tell us the size, number of parts, quantity and whether you want the sets numbered, padded or booked.' },
   { q: 'Can you number each set?', a: 'Yes. Tell us the starting number and every set is numbered in sequence, so a missing receipt or ticket is easy to spot.' },
   { q: 'Can I run carbonless forms through my office printer?', a: 'Only if they are made on laser-compatible carbonless stock and supplied as loose collated sets. Padding glue and book bindings will not feed through a printer.' },
   { q: 'Is there a minimum order?', a: '[Confirm minimum quantity with Estevan.]' },
@@ -104,6 +105,9 @@ export default function CarbonlessPage() {
             <div>
               <p style={{ margin: '0 0 32px', maxWidth: 520, fontSize: 19, fontWeight: 500 }}>
                 Our most-ordered job. NCR sets for clinics, restaurants, auto shops and contractors in Los Angeles. Numbered, padded or bound into books, and delivered free across LA.
+              </p>
+              <p style={{ margin: '0 0 32px', maxWidth: 520, fontSize: 16, fontWeight: 500 }}>
+                To order, call (323) 939-8911, send your current form or a phone photo of it through the quote form below, or drop it off at 5878 W Pico Blvd.
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
                 <Link href="#quote" className="ap-btn ap-btn-k">Quote my forms</Link>

@@ -141,6 +141,33 @@ export const CONTENT_UPDATES: ContentUpdate[] = [
       },
     },
   },
+  // ─── Batch: SEO copy for low-position industry pages (2026-12-19) ─────
+  // Titles from 2026-11-28 are live, but both pages still rank ~55-65, so the gap is on-page wording.
+  // Education: 297 imp, 0 clicks, pos 55.7 ("printing for schools" 48 imp pos 70, "education print
+  // fulfillment" 47 pos 75, "printing for education" 34 pos 54, "school printing services" 28 pos 53).
+  // Healthcare: 367 imp, 1 click, pos 64.2 ("medical printing services" 72 imp pos 75, "healthcare
+  // printing services" 68 pos 67, "healthcare print services" 35 pos 80). printIntro now uses the
+  // query wording and names items already listed on each page.
+  {
+    id: 'industry-education-printing-los-angeles',
+    label: 'Education (SEO copy 2026-12-19)',
+    fields: {
+      sections: {
+        printIntro:
+          'School printing services for K-12 schools, community colleges, universities and districts across LA: course catalogs, handbooks, bilingual enrollment forms, graduation programs, diplomas and certificates, banners and campus signage, printed and delivered free in LA County.',
+      },
+    },
+  },
+  {
+    id: 'industry-healthcare-printing-los-angeles',
+    label: 'Healthcare (SEO copy 2026-12-19)',
+    fields: {
+      sections: {
+        printIntro:
+          'Medical and healthcare printing services for LA hospitals, clinics, dental offices, hospices and home health agencies: patient intake and carbonless forms, consent forms, patient education brochures, bilingual EN/ES materials and ADA wayfinding signage, with a BAA available.',
+      },
+    },
+  },
   // ─── Batch: client-requested removals (Dec 2026) ─────────────────────
   // Also applied at render time (see CLIENT_CORRECTIONS below) so the live
   // site is correct even before this batch is run from /admin.
