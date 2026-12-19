@@ -600,7 +600,8 @@ Next Thursday (2026-12-24): set B. (2026-12-17 ran set A.)
 
 **AI visibility fix queue:** dental guide and carbonless "how to order" done today. Next (Tue Dec 22): no queued item; pick the refresh from Search Console (statement guide still 929 imp at pos 15.1 with 0 clicks, or matte/gloss guide for "matte or glossy business cards" 59 imp pos 44.7).
 
-**Technical:** robots.txt and llms.txt checked after deploy (see below).
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 and lists the 3 new guides; sitemap.xml 200, 51 guides, every URL has a lastmod.
 
-**Mention action suggested:** Apple Business Connect (https://businessconnect.apple.com/): claim or verify the Artistic Printing place card at 5878 W Pico Blvd with the same name, phone (323) 939-8911, hours, website and "Printing services" category as Google, plus 3 shop photos. Apple Maps and Siri feed local answers, and it is free.
+**Mention action suggested:** Google Business Profile photo post for business cards (Google's AI answer for same-week business cards on 12-17 was built from GBP listings with "Provides: Business card printing"). In business.google.com > Add update, post a photo of standard, square and slim cards from a real job side by side, a two-line caption naming the three sizes and the stocks, and the button "Learn more" linking to /guides/business-card-sizes-standard-vs-square-vs-slim. (Apple Business Connect was already suggested 2026-11-21.)
 
+**Deploy:** commit 16b038b deployed; all 3 new guides, the refreshed dental guide and the carbonless page return 200; new and refreshed guides show lastmod 2026-12-19 in sitemap.xml; dental guide shows "Updated December 19, 2026"; carbonless page shows the how-to-order line. Indexing requests left to the daily indexing task.
