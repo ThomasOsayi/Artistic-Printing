@@ -18,6 +18,133 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: 'pamphlet-vs-brochure-vs-booklet-which-to-print',
+    title: 'Pamphlet vs brochure vs booklet: what is the difference and which should you print?',
+    description: 'A side-by-side comparison of pamphlets, brochures and booklets: page counts, folds and binding, common sizes, paper weights, typical uses, and a recommendation for clinics, schools, hotels and businesses.',
+    date: '2026-12-29',
+    keywords: ['pamphlet vs brochure', 'pamphlet vs booklet', 'brochure vs booklet', 'what is a pamphlet', 'pamphlet printing Los Angeles', 'booklet printing Los Angeles'],
+    shortAnswer:
+      'A brochure is a single folded sheet that promotes a business or service, a pamphlet is a short informational piece on one topic, usually folded and unbound, and a booklet is several sheets bound together, usually saddle-stitched in multiples of 4 pages. Print a brochure to sell, a pamphlet to explain one subject, and a booklet when the content needs more than about 6 panels.',
+    related: [
+      { href: '/brochure-printing-los-angeles', label: 'Brochure and booklet printing in Los Angeles' },
+      { href: '/guides/tri-fold-vs-bi-fold-vs-z-fold-vs-gate-fold-brochures', label: 'Guide: tri-fold vs bi-fold vs Z-fold vs gate fold brochures' },
+      { href: '/guides/saddle-stitch-vs-perfect-binding-vs-spiral-vs-wire-o', label: 'Guide: booklet binding types compared' },
+      { href: '/contact', label: 'Request a quote' },
+    ],
+    faqs: [
+      { q: 'Is a pamphlet the same as a brochure?', a: 'Not quite: both are usually folded and unbound, but a brochure promotes a business or service while a pamphlet informs readers about a single topic, such as a health condition or a policy.' },
+      { q: 'How many pages does a booklet need?', a: 'A saddle-stitched booklet needs a page count that is a multiple of 4, such as 8, 12, 16 or 24 pages, because every folded sheet makes 4 pages.' },
+      { q: 'What size is a standard tri-fold brochure?', a: 'A standard tri-fold brochure starts as an 8.5 x 11 inch sheet and folds to about 3.67 x 8.5 inches, which fits a 4 x 9 inch rack pocket.' },
+      { q: 'When should a brochure become a booklet?', a: 'Move to a booklet when your content no longer fits the 6 panels of a tri-fold without shrinking type below about 9 point, or when readers need to look things up by page.' },
+      { q: 'What paper is best for pamphlets?', a: 'Most pamphlets print on 80 lb or 100 lb gloss or matte text, and uncoated text is better when readers need to write notes on the piece.' },
+    ],
+    body: `People use the words pamphlet, brochure and booklet interchangeably, and print buyers often find out mid-order that they meant something different. We print all three for clinics, schools, hotels and dealerships across Los Angeles, so here is how they differ and how to pick the right one.
+## What is the difference between a pamphlet, a brochure and a booklet?
+The difference is purpose and construction. A brochure is a single sheet folded into panels, written to promote a business, a service or an event. A pamphlet is a short, unbound informational piece on one subject, such as a health condition, a school policy or a set of instructions, and it is often printed as a folded sheet too. A booklet is several sheets folded and bound together, usually with staples through the spine, so it reads like a small book. Libraries and publishers use a stricter definition: UNESCO describes a pamphlet as a non-periodical publication of at least 5 and at most 48 pages, excluding covers. In everyday print buying, though, most people mean a folded informational leaflet when they say pamphlet. The quickest way to avoid confusion is to describe the piece by its specs when you order: flat size, folded size, number of pages or panels, and whether it is folded or bound.
+## How do pamphlets, brochures and booklets compare side by side?
+Each format suits a different amount of content and a different job.
+- Brochure: best for marketing a business, service or property; built from one sheet folded into 4 to 8 panels; typical sizes are 8.5 x 11 tri-fold, 8.5 x 14 tri-fold and 11 x 17 bi-fold; pros are low cost, fast to read and rack-friendly; cons are limited space and a sales tone that does not suit detailed information
+- Pamphlet: best for patient education, safety instructions, policies and how-to information; usually one folded sheet, sometimes a small stapled piece; typical sizes are 8.5 x 11 tri-fold and 5.5 x 8.5 folded; pros are focused, easy to hand out and easy to reprint as information changes; cons are room for only one topic
+- Booklet: best for catalogs, event programs, handbooks and menus with many items; several sheets bound by saddle stitching or perfect binding; typical finished sizes are 5.5 x 8.5 and 8.5 x 11; pros are lots of room, page numbers and a table of contents; cons are higher cost per piece and longer production
+## When should you print a brochure?
+Print a brochure when the main goal is to make someone want to call, visit or buy. A brochure has to work in a few seconds: a strong front panel, a short list of what you offer, a few photos and clear contact details. The most common format is an 8.5 x 11 inch sheet folded into a tri-fold of about 3.67 x 8.5 inches per panel, which fits a 4 x 9 inch rack pocket and a #10 envelope. An 11 x 17 inch sheet folded once to 8.5 x 11 makes a larger bi-fold with four full pages, which works well for real estate, schools and service menus. Brochures usually print on 100 lb gloss text for a crisp, photo-friendly finish, or on 80 lb or 100 lb cover when the piece should feel stiffer and last longer on a counter. Keep text 0.125 inch inside each fold and trim line, and plan the panel order before you design, because the panel a reader sees first is not the first panel on the flat sheet.
+## When should you print a pamphlet?
+Print a pamphlet when the reader needs information on one topic and the piece is not mainly selling. Healthcare is the clearest example: patient education pamphlets on a procedure, aftercare or a condition, handed over at the front desk or in the exam room. Schools use pamphlets for enrollment steps, safety procedures and parent guides, and businesses use them for warranty, care or safety instructions. A pamphlet is usually an 8.5 x 11 inch tri-fold or a 5.5 x 8.5 inch piece folded or lightly stapled, printed on 80 lb or 100 lb text. Choose uncoated or matte text if people will write on it or take notes, since gloss coatings resist ballpoint ink. Because information changes, keep a version date in small type on the back panel so staff can tell old stock from new. For bilingual audiences, print separate English and Spanish versions rather than crowding both languages into six panels, which keeps the type at a readable 10 to 12 point size.
+## When should you print a booklet?
+Print a booklet when the content needs more space than a folded sheet can hold, or when readers will look things up rather than read once. Catalogs, event and graduation programs, student handbooks, training guides, menus with many sections and annual reports are all booklets. The most common binding is saddle stitching, where folded sheets nest inside each other and are stapled through the spine. Because each folded sheet makes 4 pages, a saddle-stitched booklet must have a page count that is a multiple of 4, such as 8, 12, 16, 20 or 24 pages, including the cover. Thicker books with many pages are usually perfect bound, with a glued flat spine that can carry a title. Interior pages typically print on 70 lb or 80 lb text, with a heavier 80 lb or 100 lb cover for durability, or on the same stock throughout as a self-cover booklet. Our binding guide compares saddle stitching, perfect binding, spiral and Wire-O in detail.
+## Which one should you choose?
+Choose by what the reader needs to do with the piece.
+- Introduce a business, service or location: tri-fold or bi-fold brochure
+- Explain one procedure, policy or set of instructions: pamphlet, usually a tri-fold on writable text stock
+- List products, classes, events or a schedule: booklet, saddle-stitched up to a moderate page count and perfect bound beyond that
+- Fill a lobby or hotel rack: tri-fold brochure or a 4 x 9 inch rack card
+- Hand out at an event with a program and sponsors: booklet with a cover on heavier stock
+If you are unsure, count your content. If it fits 6 panels at a comfortable 9 to 11 point body size with room for photos, a tri-fold will do. If it needs 8 or more pages, plan a booklet from the start rather than squeezing it into a brochure. When you request a quote, give us the flat or finished size, the number of panels or pages, the paper you want and the quantity, and we can price a brochure and a booklet version side by side.`,
+  },
+  {
+    slug: 'catalog-printing-size-page-count-paper-binding',
+    title: 'How do you print a product catalog? Size, page count, paper, binding and mailing',
+    description: 'A practical guide to catalog printing: common catalog sizes, page counts in multiples of 4, text and cover paper weights, saddle stitch vs perfect binding, file setup with bleed and creep, and how catalogs mail.',
+    date: '2026-12-29',
+    keywords: ['catalog printing', 'product catalog printing', 'catalog printing Los Angeles', 'catalog page count', 'catalog paper weight', 'catalog size'],
+    shortAnswer:
+      'Most product catalogs print at 8.5 x 11 inches or 5.5 x 8.5 inches, with a page count in multiples of 4, interior pages on 70 lb to 100 lb gloss or matte text, and a cover on 80 lb to 100 lb cover stock. Saddle stitching suits catalogs up to a moderate page count, and perfect binding suits thicker catalogs that need a flat spine.',
+    related: [
+      { href: '/brochure-printing-los-angeles', label: 'Brochure and booklet printing in Los Angeles' },
+      { href: '/guides/saddle-stitch-vs-perfect-binding-vs-spiral-vs-wire-o', label: 'Guide: saddle stitch vs perfect binding vs spiral vs Wire-O' },
+      { href: '/guides/digital-vs-offset-printing-which-to-choose', label: 'Guide: digital vs offset printing' },
+      { href: '/contact', label: 'Request a quote' },
+    ],
+    faqs: [
+      { q: 'What is the most common catalog size?', a: 'The most common catalog size in the US is 8.5 x 11 inches, followed by the smaller 5.5 x 8.5 inch digest size.' },
+      { q: 'Why does my catalog page count have to be a multiple of 4?', a: 'Each sheet in a saddle-stitched catalog is folded in half to make 4 pages, so the total, including the cover, must divide evenly by 4.' },
+      { q: 'What paper weight is best for a catalog?', a: 'Most catalogs use 80 lb or 100 lb gloss text inside for sharp product photos, with a 100 lb cover for a heavier, more durable feel.' },
+      { q: 'Should I send my catalog as spreads or single pages?', a: 'Send a single PDF of individual pages in reading order with 0.125 inch bleed, and let the printer arrange the pages for the press.' },
+      { q: 'Does a catalog mail as a letter or a flat?', a: 'An 8.5 x 11 inch catalog mails as a flat, because USPS letters can be no larger than 6.125 x 11.5 inches and 0.25 inch thick.' },
+    ],
+    body: `A catalog is a booklet with a job: show products or services clearly enough that someone orders. Manufacturers, distributors, schools with course catalogs, dealerships and wholesalers all print them, and the same handful of decisions come up every time. Here is how we walk customers through them.
+## What size should a printed catalog be?
+Most catalogs print at 8.5 x 11 inches, because it gives large product photos room, files cleanly in a binder or a desk drawer, and is the size most people expect from a catalog. The second most common size is 5.5 x 8.5 inches, a digest format built from 8.5 x 11 inch sheets folded in half, which suits short price lists, menus of services and catalogs that travel in a bag or a glovebox. A 6 x 9 inch catalog is a middle option that feels like a small book. Landscape 11 x 8.5 inch catalogs work well for wide products such as furniture, signage or vehicles, but they cost a little more to bind and mail. Pick the size before design starts, because changing size later means reflowing every page. If you will mail the catalog, check postal sizing at the same time, since a small change in size can move the piece into a different postage category.
+## How many pages should a catalog have?
+A saddle-stitched catalog must have a page count in multiples of 4, including the cover, because every sheet is folded in half to make 4 pages. Common counts are 8, 12, 16, 24, 32 and 48 pages. Start by listing everything the catalog has to carry: cover, an introduction or how-to-order page, product sections, an index or price list, contact details and the back cover. Then estimate how many products fit per page; a clean 8.5 x 11 layout usually holds 4 to 8 products with photos, names, item numbers and short descriptions. If your total lands between multiples of 4, either add useful content, such as a best sellers page, an order form or a FAQ, or tighten a section, rather than leaving blank pages. Perfect bound catalogs do not need multiples of 4 in the same strict way, but they still print in signatures, so ask before finalizing an unusual page count.
+## Which paper should you use for a catalog?
+Choose paper for how photos should look and how long the catalog needs to last.
+- 70 lb text: lighter and lower in mailing weight; good for price lists and long catalogs with many pages
+- 80 lb gloss or matte text: the most common interior stock; sharp photos, good opacity and a solid feel
+- 100 lb gloss or matte text: richer feel and less show-through for image-heavy, premium catalogs
+- 80 lb to 100 lb cover: a separate heavier cover, called a plus cover, that protects the catalog and feels substantial
+- Self-cover: the cover prints on the same text stock as the interior, which saves cost on short-life catalogs
+Gloss makes product colors pop, matte reads more comfortably for text-heavy pages, and uncoated text is the right choice for any page customers will write on, such as an order form. Heavier paper also adds thickness and weight, which affects both the binding choice and postage.
+## Should a catalog be saddle-stitched or perfect bound?
+Saddle stitching suits most catalogs up to a moderate page count, and perfect binding suits thicker catalogs. In saddle stitching, folded sheets nest inside each other and are stapled through the spine. It is economical, lies fairly flat when open and works from 8 pages up until the book gets too thick to fold cleanly, which on 80 lb text is usually somewhere above 64 pages. Perfect binding glues the pages into a flat spine, like a paperback. It looks more like a publication, can carry the catalog title and season on the spine so it stands out on a shelf, and handles a high page count, but it needs enough pages to form a spine and does not lie as flat when open. Spiral and Wire-O binding are useful for catalogs and spec books that must lie completely flat on a counter, such as parts catalogs. Our binding guide compares all four methods in more detail.
+## How should you set up catalog files for print?
+Send one PDF with individual pages in reading order, not printer spreads, at the finished page size plus a 0.125 inch bleed on every side. Keep text, prices and item numbers at least 0.25 inch inside the trim, and a little more near the spine. In saddle-stitched catalogs, the inner sheets push slightly outward as pages nest, an effect called creep, so content near the outer edge of center pages gets trimmed closer than on outer pages; generous margins absorb it. Images should be 300 DPI at their printed size, in CMYK, with fonts embedded. Use the same template for every page so product grids, item numbers and headers line up through the whole book. If your catalog shows specific brand colors, ask whether they will print in CMYK or as Pantone spot colors. For catalogs with seasonal updates, keep a master file where prices sit on their own layer or in a separate price insert, so a price change does not mean reprinting the whole book.
+## How do catalogs mail, and how many should you print?
+An 8.5 x 11 inch catalog mails as a flat, because USPS letter-size mail can be no larger than 6.125 x 11.5 inches and no thicker than 0.25 inch. Flats can be up to 12 x 15 inches and 0.75 inch thick, and postage depends on weight, so paper choice and page count change the mailing cost. A 5.5 x 8.5 inch catalog can sometimes mail at letter size if it is thin enough and sealed according to USPS rules for booklets, so ask before you design if postage matters. Catalogs can also be addressed directly on the back cover with variable data, which skips the envelope. For quantity, short runs of a few hundred usually print digitally, and longer runs are often more economical on an offset press, as our digital vs offset guide explains. Print enough for the season plus trade shows and walk-in customers, and plan a smaller reprint rather than a large stockpile if prices change often.`,
+  },
+  {
+    slug: 'patient-recall-reminder-postcards-dental-medical',
+    title: 'What should a dental or medical recall postcard include? Size, paper, wording and HIPAA',
+    description: 'How to print patient recall and appointment reminder postcards for dental and medical offices: USPS postcard sizes, card stock, address side layout, what to print and what to leave off for privacy, and variable data mailing.',
+    date: '2026-12-29',
+    keywords: ['dental recall postcards', 'patient reminder postcards', 'healthcare postcard printing', 'medical recall postcards', 'appointment reminder postcard', 'dental postcard printing Los Angeles'],
+    shortAnswer:
+      'A recall postcard should include the patient name and address, your practice name and logo, a short reminder such as "It is time for your next checkup", your phone number and website, and your office address. Print it at 4 x 6 or 4.25 x 6 inches on 14 pt or 16 pt card stock to mail at the USPS postcard price, and leave off diagnoses, procedures and other health details.',
+    related: [
+      { href: '/healthcare-printing-los-angeles', label: 'Healthcare printing in Los Angeles' },
+      { href: '/guides/postcard-sizes-4x6-vs-5x7-vs-6x9-vs-6x11', label: 'Guide: postcard sizes for mailing' },
+      { href: '/guides/dental-office-printed-forms-checklist', label: 'Guide: dental office printing checklist' },
+      { href: '/contact', label: 'Request a quote' },
+    ],
+    faqs: [
+      { q: 'Are appointment reminder postcards allowed under HIPAA?', a: 'Yes, the US Department of Health and Human Services says providers may send appointment reminders without patient authorization, but the card should show only the minimum information needed.' },
+      { q: 'What size is a recall postcard?', a: 'Most recall postcards are 4 x 6 or 4.25 x 6 inches, which are within the USPS postcard price limits of 3.5 x 5 to 4.25 x 6 inches.' },
+      { q: 'What card stock should recall postcards use?', a: 'Use 14 pt or 16 pt card stock, which falls within the USPS postcard thickness range of 0.007 to 0.016 inch, with a writable matte or uncoated back if staff will handwrite cards.' },
+      { q: 'Can you print the patient names and addresses for us?', a: 'Yes, we do variable data addressing, postal presorting and CASS certification, so each card can be printed with the patient name and address from your list.' },
+      { q: 'Should recall postcards say what treatment is due?', a: 'Keep it general, such as "your next visit" or "your checkup", because anyone who handles the card can read the address side.' },
+    ],
+    body: `Recall and reminder postcards bring patients back for cleanings, checkups, eye exams and follow-up visits, and they are one of the most common healthcare mail pieces we print. A postcard is cheap to mail and easy to read, but it is also open for anyone to see, so the layout and wording need some care. Here is how dental and medical offices set them up.
+## What should a recall postcard include?
+A recall postcard should give the patient one clear message and an easy way to act on it. On the address side, print the patient name and mailing address, your practice name and return address, and postage or a permit indicia. On the message side, include a friendly headline such as "It is time for your next checkup", one or two short lines on why regular visits matter, your phone number in large type, your website or online booking address, office hours if they help, and your logo. Many practices add a photo of the office or the team, which makes the card feel personal and helps new patients recognize the building. If you offer online booking, a short booking URL or a QR code that opens the scheduling page saves the patient a phone call. Keep the whole card to about 30 to 50 words of message text, so it reads in a few seconds at the mailbox.
+## What should you leave off a recall postcard?
+Leave off anything that reveals health information beyond the fact that the person is a patient. The US Department of Health and Human Services says providers may send appointment reminders without patient authorization, and postcards are acceptable, but practices should limit what the card discloses to the minimum necessary. Avoid diagnoses, procedure names, test results, medication names and specialty details that hint at a condition. "Your next visit is due" or "time for your checkup" is safer than "your periodontal maintenance is due" or "your diabetic eye exam is overdue". Be careful with practice names too: a specialist practice whose name itself reveals a sensitive condition may prefer to send reminders in a sealed envelope instead. If your recall card is printed with patient names and addresses, your print vendor is handling patient data, so put a business associate agreement in place and send the list through a secure transfer method. This is general guidance, so confirm your wording with your compliance lead.
+## What size and card stock should recall postcards use?
+Use a size and thickness that qualifies for the USPS postcard price. To mail at that price, a card must be rectangular, between 3.5 x 5 and 4.25 x 6 inches, and between 0.007 and 0.016 inch thick.
+- 4 x 6 inch: the most common recall card; room for a headline, a photo, your phone number and a short message
+- 4.25 x 6 inch: the largest size at the postcard price, with a little more room for the message
+- 5 x 7 or 6 x 9 inch: more space and more presence in the mailbox, but these mail at letter or flat prices instead of the postcard price
+Print on 14 pt or 16 pt card stock, which is about 0.014 or 0.016 inch thick and survives sorting machines. Gloss or UV coating on the front makes photos look bright, and a matte or uncoated back keeps the address and any handwriting readable. If staff handwrite cards or fill in a date, choose an uncoated back, because gloss and UV coatings resist ballpoint ink. Our postcard sizes guide compares the larger formats in more detail.
+## How should the address side be laid out?
+Lay out the address side so USPS sorting equipment can read it. On a horizontal card, put your return address in the upper left corner, the postage stamp or permit indicia in the upper right, and the patient address block in the right half of the card, roughly centered top to bottom. Keep the bottom 5/8 inch of the card clear across the rightmost 4.75 inches, because that strip is reserved for the Intelligent Mail barcode that is added by the post office or during presort. Use a clean sans serif font at 10 point or larger for addresses, in black on a white or very light background, with no text or images behind the address. The left half of the address side can carry your message, office hours or a short list of services. Build the file at the trim size plus a 0.125 inch bleed on every side, at 300 DPI, and keep logos and text at least 0.125 inch inside the trim.
+## Should you print blank recall cards or fully addressed mailings?
+There are two ways to run recall cards, and the right one depends on how your office works.
+- Blank cards: printed in bulk with your design on the front and a blank address area; best for small offices that send a handful each week; pros are a low cost per card and flexible timing; cons are staff time to address, stamp and mail each card
+- Addressed mailings: printed with each patient name and address from a list exported from your practice software; best for monthly or quarterly recall runs; pros are no staff time, CASS address checks and presort postage; cons are a minimum list size for presort discounts and the need for a secure file transfer
+We do variable data addressing, postal presorting and CASS certification, and we can drop the finished mailing at the postal facility. Presorted First-Class Mail prices require at least 500 pieces, so a monthly run that size is often more economical than stamping cards by hand.
+## How often should a practice send recall postcards?
+Send recall cards on the same schedule as your recall interval, usually a few weeks before each patient is due. Dental offices commonly recall hygiene patients every six months, and many medical, optometry and specialty practices recall once a year or after a set follow-up period. A simple routine is to export the list of patients due next month, print and mail the cards, then send a second, differently worded card to anyone who has not booked a few weeks later. Keep the design consistent from card to card so patients recognize your practice, but change the photo or headline seasonally to keep it fresh. Order blank card stock in a quantity that covers several months, and keep the artwork file ready so a reprint is quick. When you request a quote, tell us the size, stock, one or two sided printing, whether the cards will be addressed from a list, and roughly how many patients you recall each month.`,
+  },
+  {
     slug: 'business-card-sizes-standard-vs-square-vs-slim',
     title: 'Standard vs square vs slim business cards: which business card size should you choose?',
     description: 'A side-by-side comparison of the three common business card sizes: standard 3.5 x 2 inch, square 2 x 2 inch and slim 3.5 x 1.75 inch, with file sizes including bleed, what fits on each, and a recommendation by use.',
@@ -1450,6 +1577,7 @@ Send your list as a CSV or Excel file with separate columns for name, address, c
     related: [
       { href: "/flyer-printing-los-angeles", label: "Flyer and postcard printing in Los Angeles" },
       { href: "/guides/eddm-vs-targeted-direct-mail-which-to-choose", label: "Guide: EDDM vs targeted direct mail" },
+      { href: '/guides/patient-recall-reminder-postcards-dental-medical', label: 'Guide: dental and medical recall postcards' },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -1878,6 +2006,7 @@ Vector art always scales perfectly. For photos, send the largest original you ha
     related: [
       { href: "/brochure-printing-los-angeles", label: "Brochure and booklet printing in Los Angeles" },
       { href: "/guides/school-event-program-booklet-printing-guide", label: "Guide: school event and graduation programs" },
+      { href: '/guides/catalog-printing-size-page-count-paper-binding', label: 'Guide: how to print a product catalog' },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -2088,6 +2217,7 @@ Build a shared checklist with item, size, quantity, language versions and the da
       { href: "/brochure-printing-los-angeles", label: "Brochure printing in Los Angeles" },
       { href: "/guides/digital-vs-offset-printing-which-to-choose", label: "Guide: digital vs offset printing" },
       { href: "/guides/rack-cards-vs-brochures-vs-flyers", label: "Guide: rack cards vs brochures vs flyers" },
+      { href: '/guides/pamphlet-vs-brochure-vs-booklet-which-to-print', label: 'Guide: pamphlet vs brochure vs booklet' },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -2490,15 +2620,19 @@ Design the envelope and the mail piece so nothing about a patient's care shows f
     title: "How does statement printing and mailing work?",
     description: "A step-by-step look at statement printing and mailing: data files, statement layout, remittance stubs, double-window envelopes, CASS and NCOA address checks, presort and mail drop.",
     date: '2026-11-21',
-    keywords: ["statement printing and mailing", "statement printing services Los Angeles", "patient statement printing", "invoice printing and mailing", "remittance stub printing"],
+    updated: '2026-12-29',
+    keywords: ["statement printing and mailing", "statement insert printing", "print and mail statements", "outsource statement printing", "statement printing services Los Angeles", "patient statement printing", "invoice printing and mailing", "remittance stub printing"],
     shortAnswer: "You send a data file or print-ready statements, the printer merges each record onto your statement layout, prints and folds every page, inserts it with a return envelope into a #10 double-window envelope, checks and presorts the addresses for postal discounts, and drops the mail at the post office. Most monthly statement runs follow the same steps every cycle once the template is approved.",
     related: [
       { href: "/automotive-printing-los-angeles", label: "Automotive printing in Los Angeles" },
       { href: "/healthcare-printing-los-angeles", label: "Healthcare printing in Los Angeles" },
       { href: "/guides/hipaa-print-vendor-business-associate-agreement", label: "Guide: HIPAA and your print vendor" },
+      { href: "/guides/envelope-sizes-10-vs-9-vs-6x9-vs-9x12", label: "Guide: #10 vs #9 vs 6x9 vs 9x12 envelopes" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
+      { q: "What size should a statement insert be?", a: "Most statement inserts are about 3.5 x 8.5 inches, small enough to slide into a #10 envelope alongside a tri-folded statement and a #9 return envelope without catching on the windows." },
+      { q: "Is it cheaper to print statements in-house or outsource them?", a: "For a few dozen statements a month in-house printing is usually simpler, while runs of several hundred or more often cost less to outsource once staff time, envelopes and presort postage savings are counted." },
       { q: "What file do I need to send for statement printing?", a: "Most runs start from a CSV or Excel export with one row per account, or from a PDF where each statement is already laid out as its own page." },
       { q: "What size envelope do statements go in?", a: "Most statements are 8.5 x 11 inch pages tri-folded into a #10 double-window envelope that measures 4.125 x 9.5 inches, with a #9 return envelope inside." },
       { q: "How many pieces do I need for presort postage?", a: "USPS requires at least 500 pieces in a mailing to qualify for presorted First-Class Mail prices." },
@@ -2528,6 +2662,14 @@ Keep at least 0.25 inch of clear space around each address block so it shows ful
 Most statements mail in a #10 double-window envelope, which measures 4.125 x 9.5 inches. The upper window shows your return address and the lower window shows the customer's mailing address, so neither has to be printed on the envelope itself, and the same envelope stock works for every cycle. Inside goes a #9 return envelope, which measures 3.875 x 8.875 inches and slides into a #10 without folding. Return envelopes can be single-window, showing the remit-to address printed on the stub, or printed with your remit-to address directly. Security tint printed inside the envelopes keeps the contents from being read through the paper, which matters for balances and account numbers. If a statement can run to two or more pages, plan for it: multi-page statements are folded together and inserted as one set, which changes the weight and sometimes the postage.
 ## What are CASS, NCOA and presort?
 CASS, NCOA and presort are the postal steps that make sure statements arrive and qualify for lower postage. CASS certification standardizes each address against the USPS database, correcting street suffixes, adding ZIP+4 codes and flagging addresses that do not exist. NCOA processing checks names against the National Change of Address file so mail follows customers who have moved; presorted First-Class Mail requires a move update check within 95 days before the mailing. Presort then groups the pieces by ZIP code and adds an Intelligent Mail barcode, which qualifies the mailing for discounted presorted First-Class Mail prices when it has at least 500 pieces. Smaller runs still mail at standard First-Class prices. Use First-Class Mail for statements, since billing information is not eligible for Marketing Mail. Address corrections from each run are worth feeding back into your billing system so the next cycle is cleaner.
+## What inserts can you include with a statement?
+Most statement envelopes can carry one or two small inserts along with the statement and the return envelope, and many businesses use that space for announcements, offers or required notices. The most common insert is a buckslip of about 3.5 x 8.5 inches, printed on 60 lb or 70 lb text so it adds little weight, which slides into a #10 envelope without folding. Typical uses include a new payment option or online portal, a change of office hours or address, a service reminder for dealerships, a privacy or policy notice, and a seasonal promotion. Keep inserts narrower and shorter than the #10 envelope interior and the folded statement, so they do not cover the address in the window. Watch the weight: First-Class letter postage rises above 1 ounce, and a #10 envelope, a #9 return envelope, a two page statement and an insert can approach that limit, so weigh a finished sample before the run. A statement plus one insert printed at the same time costs far less than mailing the same message separately.
+## Should you print statements in-house or use a printing and mailing service?
+In-house printing suits a small number of simple statements, and a printing and mailing service suits regular runs of a few hundred or more.
+- In-house: best for a few dozen statements a month; uses your office printer, envelopes and stamps; pros are full control and same-day sending; cons are staff time to fold, stuff, seal and stamp every piece, toner and paper costs, and full First-Class postage with no presort discount
+- Printing and mailing service: best for monthly or quarterly cycles of several hundred statements or more; pros are no staff time, consistent print quality, CASS and NCOA address checks, presorted First-Class prices once a mailing reaches 500 pieces, and a fixed mail date every cycle; cons are a setup step for the first cycle and a file handoff each month
+- Hybrid: print statements in-house but order printed double-window and return envelopes and inserts from a printer, which improves the look without changing your process
+Count staff hours as well as postage when you compare. For medical, dental or financial statements, choose a vendor willing to sign a business associate agreement and to receive files through a secure transfer.
 ## How long does a statement cycle take to set up?
 The first cycle takes the most time, because the template, envelope order and data mapping are all new. Plan for an initial setup that includes a layout proof, a live-data proof of a few records and an envelope fit test before the first run. After that, recurring cycles follow a fixed calendar: you send the file on an agreed day, approve a short proof and the mail drops on schedule. Order envelopes in quantity ahead of time, because printed double-window envelopes are a separate production job and running out stalls a cycle. Keep a simple checklist for each cycle: file sent, proof approved, piece count matches the file, postage statement received. We handle variable data addressing, postal presorting and CASS certification, and we can drop the finished mailing at the postal facility, so a monthly run stays on one calendar.`,
   },

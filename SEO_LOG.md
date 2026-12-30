@@ -54,6 +54,9 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 | /guides/business-card-sizes-standard-vs-square-vs-slim | business card sizes: standard 3.5x2 vs square 2x2 vs slim 3.5x1.75 (comparison; file sizes with bleed) |
 | /guides/flyer-sizes-8-5x11-vs-5-5x8-5-vs-4x6-vs-11x17 | flyer sizes: 8.5x11 vs 5.5x8.5 vs 4x6/5x7 vs 11x17 (comparison; handout vs posted) |
 | /guides/certificate-and-diploma-printing-paper-size-foil-seals | certificate / diploma printing (size, cover stock, foil vs embossed vs seal stickers, names) |
+| /guides/pamphlet-vs-brochure-vs-booklet-which-to-print | pamphlet vs brochure vs booklet (comparison; "pamphlet printing los angeles") |
+| /guides/catalog-printing-size-page-count-paper-binding | catalog printing / product catalog (size, page count, paper, binding, mailing as flats) |
+| /guides/patient-recall-reminder-postcards-dental-medical | dental / medical recall and reminder postcards (USPS postcard size, stock, address side, HIPAA wording; "healthcare postcard printing") |
 | Also published Dec 8-17 (not mapped above until now): die-cut vs kiss-cut stickers, notepad sizes, appointment cards, letterhead paper, presentation folders, table tents, overlaminates, training manuals, clinic marketing materials | see guide slugs |
 | Landing pages (Firestore) | healthcare, hospitality, education, automotive printing LA; banner, large format, business card, brochure, flyer printing LA |
 
@@ -62,7 +65,7 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 Fixed panel (created 2026-11-19). Run 5 per Thursday, alternating set A and set B so all 10 are covered every 2 weeks. Engines: Perplexity (logged out), Bing, Google (AI Overview).
 - Set A: (1) commercial printer in Los Angeles (2) where to print NCR forms in Los Angeles (3) dental office printing Los Angeles (4) same week business card printing Los Angeles (5) banner printing near Mid-City Los Angeles
 - Set B: (6) restaurant menu printing Los Angeles (7) printing for car dealerships Los Angeles (8) school banner printing Los Angeles (9) medical forms printing Los Angeles (10) print shop near Pico Boulevard Los Angeles
-Next Thursday (2026-12-24): set B. (2026-12-17 ran set A.)
+Next Thursday (2026-12-31): set B (the Dec 22-26 runs did not happen, so set B is still due). (2026-12-17 ran set A.)
 
 ---
 
@@ -605,3 +608,32 @@ Next Thursday (2026-12-24): set B. (2026-12-17 ran set A.)
 **Mention action suggested:** Google Business Profile photo post for business cards (Google's AI answer for same-week business cards on 12-17 was built from GBP listings with "Provides: Business card printing"). In business.google.com > Add update, post a photo of standard, square and slim cards from a real job side by side, a two-line caption naming the three sizes and the stocks, and the button "Learn more" linking to /guides/business-card-sizes-standard-vs-square-vs-slim. (Apple Business Connect was already suggested 2026-11-21.)
 
 **Deploy:** commit 16b038b deployed; all 3 new guides, the refreshed dental guide and the carbonless page return 200; new and refreshed guides show lastmod 2026-12-19 in sitemap.xml; dental guide shows "Updated December 19, 2026"; carbonless page shows the how-to-order line. Indexing requests left to the daily indexing task.
+
+## 2026-12-29 (Tue)
+
+Note: no runs logged Dec 22, 24 or 26 (last commit before today was 2026-12-19).
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Dec 1 to Dec 28):
+- Clicks 97 (50 last run), impressions 20.5K (11.4K), CTR 0.5% (0.4%), avg position 19.5 (22.4)
+- Generative AI report: 4.02K AI feature impressions (1.98K last run), 12 AI feature clicks (8). Top: coated/uncoated 806 (1 click), letterhead 366 (1), foil 217 (1), certificates 101 (2 clicks, published 12-19), variable data 63 (2), print-ready setup 78 (1), / 59 (1), rack cards 53 (1), appointment cards 38 (1), hotel checklist 22 (1)
+- Top pages: coated/uncoated 2,846 imp (10 clicks, pos 7.8), / 1,356 (9, 35.3), FSC 1,261 (22 clicks, 9.5), variable data 1,258 (4, 52.2), foil 1,140 (8, 6.5), statement 1,049 (0, 13.4), letterhead 733 (15 clicks, 5.0), labels 651 (0, 8.9), matte/gloss 639 (5, 16.8), notepad 585 (0, 8.6), posters 565 (1, 28.0), /healthcare 438 (0, 60.9), NCR 428 (0, 6.1), sign materials 423 (0, 12.1), pantone 396, certificates 345 (4 clicks, 10.1), /education 341 (54.7), print-ready 338, flyer paper 323, envelopes 315 (54.5), /brochure 304 (1, 24.5), /hospitality 291 (2, 53.8)
+- Opportunity queries (pos 5-25): statement cluster ("statement printing and mailing" 370 at 11.8, "statement printing" 159 at 15.7, "statement mailing" 142 at 15.8, "arm statement letter printing" 54 at 15.3, "print and mail statements" 25 at 11.1, "statement insert printing" 22 at 5.7), "los angeles polyester labels" 91 (12.5), "glossy coated" 76 (10.0), "brochure printing los angeles" 68 (18.1) and "brochure printing in los angeles" 46 (18.3), "vinyl vs regular label" 52 (16.6), "coated vs uncoated paper" 46 (12.4), "educational print fulfillment los angeles ca" 38 (18.2), "hotel welcome guide printing" 24 (10.5), "custom brochures los angeles" 29 (20.2), "snapset forms" 20 (10.6), "soft touch business cards" 16 (9.4), "pamphlet printing los angeles" 32 (27.3), "flyer distribution los angeles" 30 (26.0)
+- Weak: "variable data printing" 404 (65.3), "medical printing services" 78 (65.2), "healthcare printing services" 77 (65.9), "printing for schools" 62 (64.5), "matte or glossy business cards" 76 (40.0), "catalog printing los angeles" 22 (45.2), "booklet printing los angeles" 31 (44.2), "healthcare postcard printing" 20 (61.8)
+- Indexing (report dated 12/24): 63 indexed (54), 5 not indexed (1 x 404 old spam URL, 4 x crawled - currently not indexed). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics: API still returns "Web Analytics not found" (seventh run). AI referral traffic: not available.
+
+**Guides published** (2026-12-29):
+- Pamphlet vs brochure vs booklet: what is the difference and which should you print? (comparison; "pamphlet vs brochure", "pamphlet printing los angeles" pos 27.3)
+- How do you print a product catalog? Size, page count, paper, binding and mailing ("catalog printing"; "catalog printing los angeles" pos 45.2)
+- What should a dental or medical recall postcard include? Size, paper, wording and HIPAA ("dental recall postcards", "healthcare postcard printing" pos 61.8; uses the live variable data addressing / presort / CASS / mail drop facts)
+- Cross-links: brochure fold guide -> pamphlet guide; binding guide -> catalog guide; postcard sizes guide -> recall postcard guide.
+
+**Refreshed:** Statement printing and mailing guide (updated 2026-12-29; 1,049 imp, 0 clicks, pos 13.4). New sections "What inserts can you include with a statement?" (3.5 x 8.5 buckslips, 60-70 lb text, window clearance, 1 oz First-Class weight check; targets "statement insert printing" pos 5.7) and "Should you print statements in-house or use a printing and mailing service?" (in-house vs service vs hybrid comparison; targets "print and mail statements"), 2 new FAQs, 3 new keywords, related link to the envelope sizes guide.
+
+**Proposed landing-page updates:** none (Tuesday). Still pending at /admin/content-update: "SEO meta 2026-12-05", "SEO meta and copy 2026-12-12", "SEO copy 2026-12-19".
+
+**AI visibility:** not run (Thursdays only). Next Thursday (2026-12-31): set B.
+
+**AI visibility fix queue:** none open. Candidates for Thursday/Saturday: hotel checklist refresh with a "hotel welcome guide / guest directory" section ("hotel welcome guide printing" pos 10.5); labels guide refresh for "vinyl vs regular label" and "los angeles polyester labels".
+
+**Mention action suggested:** claim the free Better Business Bureau business profile at https://www.bbb.org/get-listed (accreditation is not required for a free listing), using the same name, 5878 W Pico Blvd address, (323) 939-8911, hours, website and "Printing Services" category as Google.
