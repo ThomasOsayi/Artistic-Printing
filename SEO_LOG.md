@@ -637,3 +637,7 @@ Note: no runs logged Dec 22, 24 or 26 (last commit before today was 2026-12-19).
 **AI visibility fix queue:** none open. Candidates for Thursday/Saturday: hotel checklist refresh with a "hotel welcome guide / guest directory" section ("hotel welcome guide printing" pos 10.5); labels guide refresh for "vinyl vs regular label" and "los angeles polyester labels".
 
 **Mention action suggested:** claim the free Better Business Bureau business profile at https://www.bbb.org/get-listed (accreditation is not required for a free listing), using the same name, 5878 W Pico Blvd address, (323) 939-8911, hours, website and "Printing Services" category as Google.
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 and lists the 3 new guides; sitemap.xml 200, 70 URLs, every URL has a lastmod.
+
+**Deploy:** commit 79141ab deployed; the 3 new guides and the refreshed statement guide return 200 and show lastmod 2026-12-29 in sitemap.xml; statement guide shows "Updated December 29, 2026". Indexing requests left to the daily indexing task.
