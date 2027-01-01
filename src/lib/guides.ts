@@ -18,6 +18,184 @@ export interface Guide {
 
 export const guides: Guide[] = [
   {
+    slug: 'pdf-vs-ai-vs-eps-vs-png-vs-jpg-best-file-format-for-printing',
+    title: 'PDF vs AI vs EPS vs PNG vs JPG: which file format should you send to a printer?',
+    description: 'A side-by-side comparison of print file formats: PDF, AI, EPS, SVG, PSD, TIFF, PNG and JPG, vector vs raster, which logo files to keep, and which format to send for cards, flyers, brochures, banners and forms.',
+    date: '2027-01-01',
+    keywords: ['best file format for printing', 'PDF vs JPG for printing', 'vector vs raster for print', 'what file format do printers want', 'logo file types for printing', 'AI vs EPS vs PDF'],
+    shortAnswer:
+      'Send a print-ready PDF whenever you can: it keeps vector text and logos sharp, embeds fonts and images, and holds bleed and CMYK settings. Use AI, EPS or SVG for logo masters, TIFF or high-resolution JPG for photos, and PNG only for web graphics or when a transparent background is needed in a layout.',
+    related: [
+      { href: '/services', label: 'All printing services' },
+      { href: '/guides/print-ready-file-setup-bleed-safe-zone-300-dpi-cmyk', label: 'Guide: print-ready file setup (bleed, 300 DPI, CMYK)' },
+      { href: '/guides/pantone-vs-cmyk-spot-color-vs-process-printing', label: 'Guide: Pantone vs CMYK' },
+      { href: '/contact', label: 'Request a quote' },
+    ],
+    faqs: [
+      { q: 'What is the best file format to send a printer?', a: 'A PDF exported at the finished size with 0.125 inch bleed, embedded fonts and 300 DPI images is the best format for almost every print job.' },
+      { q: 'Can I print from a JPG?', a: 'Yes, if the JPG is at least 300 DPI at the size it will print and saved at high quality, but text and logos will be softer than in a vector PDF.' },
+      { q: 'Is PNG good for printing?', a: 'PNG works for printing only at 300 DPI at full size, and it is RGB by design, so it is better kept for web use or for placing a transparent graphic inside a layout file.' },
+      { q: 'What logo file should I give my printer?', a: 'Give a vector logo file, such as AI, EPS, SVG or a vector PDF, because it scales to any size from a business card to a banner without blurring.' },
+      { q: 'Can I send a Word or Canva file?', a: 'Export it to PDF first: Word and Canva can both save a print PDF, and Canva offers a PDF Print option with crop marks and bleed.' },
+    ],
+    body: `Almost every file problem we see at the shop comes down to format: a logo pulled from a website, a flyer saved as a small JPG, or a Word file that reflows on another computer. Here is how the common formats compare and which one to send for each kind of job.
+## What is the difference between vector and raster files?
+Vector files describe shapes with math, so they stay sharp at any size, while raster files are grids of pixels that blur or show jagged edges when enlarged. Logos, text, line art and most illustrations should be vector, which is why a vector logo can print on a 2 inch business card and a 10 foot banner from the same file. Photos are always raster, because a camera records pixels. What matters for a raster image is its resolution at the size it prints: 300 DPI for cards, flyers, brochures and booklets, and roughly 100 to 150 DPI at full size for banners and large signs seen from a distance. A 3000 x 2000 pixel photo prints sharp at 10 x 6.7 inches at 300 DPI, but only at about 20 x 13 inches at 150 DPI. Opening a small raster file in a vector program does not turn it into vector; it only places the same pixels in a new container.
+## How do PDF, AI, EPS, SVG, PSD, TIFF, PNG and JPG compare?
+Each format has a job, and only a few are good final print files.
+- PDF: best for final print files of almost anything; holds vector and raster together, embeds fonts, keeps bleed and CMYK; pros are that it prints the same on any system; cons are that editing needs the original design file
+- AI (Adobe Illustrator): best for logo masters, signs and layouts built in Illustrator; vector and fully editable; cons are that it needs Illustrator or a compatible program to open
+- EPS: best for older vector logo files; widely accepted; cons are that it is an aging format with weak transparency support
+- SVG: best for vector logos shared between web and print; cons are that some print workflows convert it first
+- PSD (Photoshop): best for layered photo work; cons are large files and text that is raster unless kept as live type
+- TIFF: best for high-quality photos and scans; lossless and CMYK-capable; cons are large files
+- JPG: best for photos; small files; cons are lossy compression and no transparency
+- PNG: best for web graphics and transparent backgrounds; cons are RGB only and large files at print resolution
+## Which file format should you send for each type of job?
+For almost every job, send a PDF. The difference is in how that PDF is built.
+- Business cards, flyers, postcards and brochures: a PDF at the finished size plus 0.125 inch bleed, with text at least 0.125 inch inside the trim and all fonts embedded
+- Booklets, catalogs and programs: one PDF of single pages in reading order, not spreads, so the pages can be imposed for the press
+- Banners, posters and large format: a PDF or TIFF at full size, or at a set scale such as 25 percent with images at 4 times the target DPI, with grommet and pocket areas kept clear of text
+- Carbonless and office forms: a PDF with fields and lines as vector, so thin rules and small type stay crisp on every part
+- Logos for any of the above: an AI, EPS, SVG or vector PDF master
+If your designer works in Canva, Word or Publisher, export to PDF rather than sending the working file, because fonts and layout can shift when the file opens on a different computer.
+## Why do JPG and PNG files cause problems in print?
+JPG and PNG are screen formats first, so they often arrive too small, in the wrong color mode or with artifacts. A logo saved from a website is usually 72 to 150 pixels tall, which prints at well under an inch at 300 DPI before it turns soft. JPG compression throws away detail each time the file is saved, leaving blocky halos around text and logos that show clearly on a flyer. PNG files are RGB, so bright web colors such as electric blue or lime green shift when converted to CMYK ink. Both formats flatten text into pixels, so small type and thin lines lose their crisp edges. They are fine inside a layout when used correctly: a 300 DPI photo as a JPG, or a transparent PNG placed over a colored background. What causes trouble is sending a whole flyer or menu as a low-resolution JPG screenshot and expecting it to print like the design on screen.
+## What logo files should every business keep?
+Every business should keep a small logo kit so that any printer, sign maker or web designer can get the right file without a redraw. Ask your designer for these and keep them in one shared folder.
+- A vector master in AI, EPS or vector PDF, with fonts converted to outlines
+- An SVG copy for web use and for printers who accept it
+- Full-color, one-color black and one-color white (reversed) versions
+- The exact brand colors written down as Pantone, CMYK, RGB and HEX values
+- A high-resolution PNG with a transparent background, at least 2000 pixels wide, for slides and documents
+If all you have is a low-resolution JPG, the logo can usually be redrawn as vector before printing; redrawing once is cheaper than reprinting blurry cards, banners and forms.
+## Which format should you choose?
+Choose PDF as the file you send, vector files as the masters you keep, and high-resolution TIFF or JPG for photos.
+- Sending a finished design for print: a print-ready PDF
+- Sharing a logo with a printer or sign maker: AI, EPS, SVG or a vector PDF
+- Supplying photos for a designer to place: TIFF or a high-quality JPG at 300 DPI at print size
+- Placing a graphic with a transparent background: PNG inside the layout, not as the final file
+- Working in Word, Canva or Publisher: export a PDF, and choose the print or high-quality setting
+When you are not sure whether a file will print well, send what you have with your quote request and ask before the job goes to press. A logo that needs a vector version or a photo that is too small for the size you want is quick to fix at the file stage and expensive to fix after printing.`,
+  },
+  {
+    slug: 'raffle-ticket-printing-size-numbering-perforated-stubs',
+    title: 'How should you print raffle tickets? Size, paper, numbering and perforated stubs',
+    description: 'How to print raffle tickets: standard ticket and stub sizes, card stock weights, sequential numbering, perforation, matching stub fields, single vs 2-part vs booked tickets compared, and California raffle rules to check first.',
+    date: '2027-01-01',
+    keywords: ['raffle ticket printing', 'raffle ticket size', 'numbered raffle tickets', 'raffle tickets with stubs', 'event ticket printing Los Angeles', 'how to print raffle tickets'],
+    shortAnswer:
+      'Most raffle tickets print at about 5.5 x 2.125 inches, on 10 pt to 14 pt card stock, with a perforated stub of roughly 1.5 to 2 inches. The ticket and its stub carry the same sequential number, the buyer keeps the ticket, and the stub with the buyer name and phone goes in the drawing drum.',
+    related: [
+      { href: '/education-printing-los-angeles', label: 'School and education printing in Los Angeles' },
+      { href: '/guides/variable-data-printing-how-it-works', label: 'Guide: variable data printing and numbering' },
+      { href: '/carbonless-forms-printing-los-angeles', label: 'Numbered carbonless forms in Los Angeles' },
+      { href: '/contact', label: 'Request a quote' },
+    ],
+    faqs: [
+      { q: 'What size is a standard raffle ticket?', a: 'A common raffle ticket is about 5.5 x 2.125 inches including the stub, and 4 x 2 or 4.25 x 1.75 inch tickets are popular smaller sizes.' },
+      { q: 'How are raffle tickets numbered?', a: 'Each ticket and its stub print the same number in sequence, such as 0001 to 1000, so every sold ticket can be matched to its stub at the drawing.' },
+      { q: 'What paper should raffle tickets be printed on?', a: 'Use a 10 pt to 14 pt card stock, uncoated or matte on the stub side so buyers can write their name and phone in ballpoint.' },
+      { q: 'How many raffle tickets should I print?', a: 'Print about 20 to 30 percent more than you expect to sell, in one numbered run, so the numbers stay continuous and you do not need a second batch.' },
+      { q: 'Who can hold a raffle in California?', a: 'In California, raffles are generally limited to eligible nonprofit organizations that register with the Attorney General before the raffle, so check the current rules before printing.' },
+    ],
+    body: `Schools, booster clubs, churches, nonprofits and associations across Los Angeles sell raffle tickets at fundraisers, galas and game nights. A good ticket is simple: easy to tear, easy to write on, and numbered so nobody argues at the drawing. Here is how to set one up.
+## What size should a raffle ticket be?
+Most raffle tickets are about 5.5 x 2.125 inches, which includes a ticket of roughly 3.5 to 4 inches and a stub of about 1.5 to 2 inches, split by a perforation. That size gives the stub enough room for three write-in lines and keeps the ticket close to business card size, so buyers can slip it in a wallet. Smaller 4 x 2 inch and 4.25 x 1.75 inch tickets work for low-price, high-volume raffles such as a 50/50 at a game, where the stub only needs a name and a phone number. Larger 7 x 2.75 inch tickets suit galas that print a photo of the grand prize, sponsor logos and the drawing details on the ticket. Keep the stub at least 1.5 inches wide; narrower stubs leave no room to write clearly and are hard to pull from a drum. Leave 0.125 inch bleed if the design runs to the edge, and keep numbers and text at least 0.125 inch away from the perforation and the trim.
+## What should a raffle ticket and its stub say?
+The ticket is the buyer's receipt, and the stub is the organizer's entry record, so each side carries different information. Put on the ticket:
+- The organization name and the event or raffle name
+- The ticket number
+- The drawing date, time and place, and whether the winner must be present
+- The prize or prizes
+- The ticket price
+- Any registration or license details your organization is required to show
+Put on the stub:
+- The same ticket number
+- Write-in lines for name, phone and email
+- Optional lines for the seller name, useful when students or volunteers sell
+Set the write-in lines at least 0.25 inch apart so handwriting fits. If the raffle has several prize tiers, list them on the ticket rather than the stub, which keeps the stub clean and readable when it is pulled. Bilingual English and Spanish tickets work well in LA; keep both languages on the ticket side and use short bilingual labels on the stub.
+## How does sequential numbering work?
+Sequential numbering prints a different number on every ticket in order, with the same number repeated on the ticket and its stub. A run of 1,000 tickets would read 0001 to 1000, with leading zeros so every number is the same width. The numbers are printed digitally as part of the run, the same variable data process we use on numbered carbonless forms, so there are no duplicates and no gaps. You can start at any number, which helps when a second run must continue the first, and you can add a letter prefix such as A0001 for a second prize category or a second event. Keep a simple log of which number ranges went to which seller or table, because it makes it easy to account for unsold tickets at the end. Print numbers in black or a dark color at 10 to 12 point so they are readable at a glance under event lighting.
+## Should raffle tickets be single, 2-part or in books?
+Choose the format by how the tickets are sold.
+- Single tickets with a perforated stub: best for most school, church and gala raffles; printed on card stock and cut to size; pros are low cost and quick tearing; cons are that loose stacks need rubber bands and a seller log
+- Booked or padded tickets: best for volunteers selling door to door or at tables; tickets are glued or stapled into books of 10, 25 or 50 with a numbered range per book; pros are easy tracking by book; cons are slightly more finishing
+- 2-part carbonless tickets: best when the buyer writes details once and both parties need a copy; pros are no double writing; cons are that the paper stock is thinner and less wallet-friendly than card stock
+- Roll tickets: best for door prizes and quick 50/50 draws where buyers do not write details; pros are speed; cons are generic designs and no write-in space
+For most fundraisers, single tickets with a perforated stub on 10 pt to 14 pt card, bound in books for each seller, give the best mix of cost and control.
+## What paper and finish work best for raffle tickets?
+Use a card stock between 10 pt and 14 pt, with an uncoated or matte surface on the stub side. Card stock tears cleanly along the perforation, stands up to handling in pockets and drums, and keeps stubs from sticking together. Uncoated and matte stocks take ballpoint pen and pencil, while gloss coatings smear and push buyers to use markers that bleed. Bright colored card stocks are a simple way to separate prize tiers or events, and they make counterfeit tickets easier to spot; a colored background printed on white card does the same. Perforation should be a micro-perf or a tear line with enough ties to hold through handling but tear in one motion. Skip heavy coatings and laminates, which make tearing harder. If the ticket includes a photo of the prize, a matte finish keeps it looking good without giving up writability.
+## What should you check before printing raffle tickets?
+Check the rules, the quantity and the numbering plan before you send the file. In California, raffles are generally limited to eligible nonprofit organizations, which must register with the Attorney General's Registry of Charities and Fundraisers before the raffle and report afterwards, so confirm your organization's status and any required ticket details before printing. Then settle the count: print about 20 to 30 percent more than you expect to sell, in one continuous run, so no second batch has to pick up the numbering later. Decide the number range and any prefix, and whether tickets will be booked per seller. Finally, proof one ticket and stub at actual size and tear it, write on it and read the number from arm's length. When you request a quote, tell us the size, the quantity, the number range, single or booked, and the paper, and we can have the tickets ready for pickup or free delivery across Los Angeles.`,
+  },
+  {
+    slug: 'conference-printing-checklist-badges-programs-signage',
+    title: 'What does a conference need printed? A checklist from registration to the closing session',
+    description: 'A conference and association event printing checklist: name badge insert sizes, programs and agendas, directional and session signs, banners, sponsor pieces and take-home materials, with sizes, stocks and quantity tips.',
+    date: '2027-01-01',
+    keywords: ['conference printing checklist', 'event printing checklist', 'association event printing', 'conference signage printing', 'name badge insert size', 'conference printing Los Angeles'],
+    shortAnswer:
+      'Most conferences need print in five groups: registration (name badges, lanyard inserts, check-in signs), programs and agendas, wayfinding and session signs, brand and sponsor pieces (banners, step-and-repeat, sponsor boards) and take-home materials (folders, flyers, certificates). Lock attendee names and the schedule last, and print the pieces that never change first.',
+    related: [
+      { href: '/banner-printing-los-angeles', label: 'Banner printing in Los Angeles' },
+      { href: '/large-format-printing-los-angeles', label: 'Large format printing in Los Angeles' },
+      { href: '/guides/retractable-banner-vs-x-banner-vs-tabletop-vs-step-and-repeat', label: 'Guide: event display options compared' },
+      { href: '/contact', label: 'Request a quote' },
+    ],
+    faqs: [
+      { q: 'What size are conference name badges?', a: 'The most common badge holder takes a 4 x 3 inch landscape insert, and 3 x 4 inch portrait and 4 x 6 inch inserts are popular for larger names and agendas on the back.' },
+      { q: 'How big should directional signs be at a conference?', a: 'Use 18 x 24 inch signs for easels and doors and 24 x 36 inch signs for main hallways, with arrows and room names readable from about 20 feet.' },
+      { q: 'How many programs should we print for a conference?', a: 'Print about one program per registered attendee plus 5 to 10 percent for walk-ins and speakers, and put the schedule in a mobile version too.' },
+      { q: 'What can be printed in advance for an annual conference?', a: 'Banners, sponsor-neutral signs, folders and branded backdrops can be printed early and reused, while badges, programs and session signs wait for final details.' },
+      { q: 'What paper is best for name badges?', a: 'Use 80 lb to 100 lb cover stock for badges in plastic holders, and 12 pt or 14 pt card for badges worn without a holder.' },
+    ],
+    body: `A conference runs on print: badges at check-in, a program in every hand, signs at every turn and banners behind every speaker. We print programs, banners, signage and collateral for associations, schools, healthcare groups and businesses in Los Angeles, and this checklist covers what most events need, in the order attendees see it.
+## What does conference registration need printed?
+Registration needs badges, check-in signs and anything attendees pick up on arrival. These pieces set the first impression, and badges are the one item that depends on the final attendee list.
+- Name badge inserts: 4 x 3 inch landscape for standard holders, 3 x 4 inch portrait or 4 x 6 inch for larger names and an agenda on the back
+- Lanyard or holder inserts for ribbons, such as Speaker, Sponsor and Staff
+- Check-in signs: A to Z name ranges or ticket types, 11 x 17 or 18 x 24 inches
+- Welcome sign or banner behind the registration table
+- Attendee bag or folder with the program and sponsor inserts
+- Wi-Fi and app cards, about 3.5 x 2 inches
+Print names at 36 to 48 point and first names larger than last names, because badges are read from across a conversation. Use 80 lb to 100 lb cover stock for inserts in holders and a heavier 12 pt or 14 pt card for badges worn on their own.
+## How should you print a conference program or agenda?
+Print a program as a folded card for a one-day event and as a saddle-stitched booklet when it carries sessions, speaker bios, maps and sponsors. A one-day agenda fits on an 8.5 x 11 inch sheet folded to 5.5 x 8.5 inches, printed on 80 lb or 100 lb text or a light cover stock. A multi-day program is usually a 5.5 x 8.5 or 8.5 x 11 inch booklet with a page count in multiples of 4, such as 16, 24 or 32 pages, on 70 lb or 80 lb text inside and an 80 lb to 100 lb cover. Put the day-by-day schedule near the front, the venue map inside the back cover and sponsor acknowledgments in one section rather than scattered through. Print session times and room names at 10 to 11 point minimum, since people read them standing in hallways. Because agendas change, publish the same schedule online or in the event app and print the program only after speakers and rooms are confirmed. Our event program guide covers page counts and paper in more detail.
+## What signs does a conference venue need?
+A venue needs directional signs that get attendees to the right room without asking staff, plus a sign at each session door. Plan signs by walking the path from the entrance to every room.
+- Directional signs: 18 x 24 inches on easels at decision points, 24 x 36 inches in main halls, with bold arrows and room names
+- Session door signs: 11 x 17 or 18 x 24 inches with the room name and a slot or dry-erase strip for session titles
+- Floor and exhibit maps: 24 x 36 inches or larger near entrances and the exhibit hall
+- Restroom, coat check and quiet room signs
+- Table numbers and reserved signs for meals
+Foam board is light and inexpensive for single-use signs, while PVC or coroplast holds up when the same signs come back every year. Use high-contrast colors and at least 2 inch tall letters for room names on 18 x 24 inch signs. Check the venue's rules on tape and stands first; many hotels require easels or floor stands.
+## What brand and sponsor pieces should you print?
+Brand and sponsor pieces make the event look finished in photos and deliver what sponsors paid for. Most of them are large format and reusable if designed without a year or date.
+- Stage banner or backdrop behind the speaker, sized to the stage width
+- Step-and-repeat backdrop for photos, commonly 8 x 8 feet
+- Retractable banner stands, typically 33 x 80 inches, for registration, sponsors and exhibitors
+- Sponsor recognition boards: 24 x 36 inch or larger boards with sponsor logos by tier
+- Podium signs and table throws
+- Sponsor inserts and ads in the program
+Ask sponsors for vector logo files early, since low-resolution logos are the most common cause of late changes. Keep year-specific text on a separate header strip or board, so the main banners and stands can be reused for several years. Our event display guide compares retractable banners, X-banners, tabletop displays and step-and-repeats side by side.
+## What take-home materials do attendees expect?
+Attendees expect a few pieces that help them act after the event, not a bag of paper. Keep take-home print focused on what people will actually use.
+- Presentation folders holding the program, handouts and sponsor inserts; 9 x 12 inches with two pockets and business card slits
+- Session handouts and slide notes, printed on 8.5 x 11 inch paper and hole punched if attendees use binders
+- Certificates of attendance or continuing education credit, on 8.5 x 11 inch cover stock with each name printed
+- Flyers and rack cards for the next event or membership
+- Business cards for staff and speakers who need them
+Print handouts only for sessions that need paper, such as workshops, and share the rest online. Certificates with attendee names are a good fit for variable data printing from the registration list.
+## When should each conference print item be ordered?
+Order the pieces that never change first and the pieces that depend on final names and times last. That sequence avoids reprints when speakers, rooms or registrations change in the final weeks.
+- First: reusable banners, backdrops, retractable stands, folders and directional signs without dates
+- Next: sponsor boards and program ads, once the sponsor list closes
+- Then: the program and session signs, once speakers and rooms are confirmed
+- Last: name badges, meal table numbers and certificates from the final attendee list
+Keep one spreadsheet of every item with its size, stock, quantity and file status, and agree on the final file dates with your printer so each group has time for a proof round. Print badges for late registrants on blank inserts you keep on hand, rather than reprinting the set. With free pickup and delivery across Los Angeles, signs and programs can arrive at the venue ready to set up.`,
+  },
+  {
     slug: 'pamphlet-vs-brochure-vs-booklet-which-to-print',
     title: 'Pamphlet vs brochure vs booklet: what is the difference and which should you print?',
     description: 'A side-by-side comparison of pamphlets, brochures and booklets: page counts, folds and binding, common sizes, paper weights, typical uses, and a recommendation for clinics, schools, hotels and businesses.',
@@ -1217,6 +1395,7 @@ For racks, keep the key message in the top 3 inches whichever format you choose.
       { href: "/flyer-printing-los-angeles", label: "Flyer and direct mail printing in Los Angeles" },
       { href: "/guides/eddm-vs-targeted-direct-mail-which-to-choose", label: "Guide: EDDM vs targeted direct mail" },
       { href: "/guides/digital-vs-offset-printing-which-to-choose", label: "Guide: digital vs offset printing" },
+      { href: "/guides/raffle-ticket-printing-size-numbering-perforated-stubs", label: "Guide: raffle ticket printing and numbering" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -2075,6 +2254,7 @@ Send a PDF with pages in reading order and we arrange the imposition. You get a 
     related: [
       { href: "/banner-printing-los-angeles", label: "Banner printing in Los Angeles" },
       { href: "/large-format-printing-los-angeles", label: "Large format printing in Los Angeles" },
+      { href: "/guides/conference-printing-checklist-badges-programs-signage", label: "Guide: conference printing checklist" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -2364,12 +2544,14 @@ Send a PDF and tell us the stock you want, then check the proof for trim, color 
     title: "What does a hotel need printed? A checklist for the front desk, guest rooms, dining and events",
     description: "A practical hotel printing checklist: key card sleeves, registration cards, in-room directories, door hangers, room service menus, valet tickets, event signage and back-of-house forms, with common sizes and stocks.",
     date: '2026-11-24',
-    keywords: ["hotel printing checklist", "hotel printed materials", "key card sleeves printing", "hotel collateral printing", "hospitality printing Los Angeles"],
-    shortAnswer: "Most hotels need printed pieces in five areas: the front desk (key card sleeves, registration cards), guest rooms (directories, door hangers, room service menus, tent cards), dining (menus, table tents), meetings and events (banners, signage, programs) and back of house (numbered valet tickets and carbonless work orders). Print the high-turnover items in larger runs and keep anything with prices or hours on short, easy-to-reprint runs.",
+    updated: '2027-01-01',
+    keywords: ["hotel printing checklist", "hotel printed materials", "key card sleeves printing", "hotel collateral printing", "hospitality printing Los Angeles", "hotel welcome guide printing", "hotel guest directory printing", "hotel compendium"],
+    shortAnswer: "Most hotels need printed pieces in five areas: the front desk (key card sleeves, registration cards), guest rooms (welcome guides and directories, door hangers, room service menus, tent cards), dining (menus, table tents), meetings and events (banners, signage, programs) and back of house (numbered valet tickets and carbonless work orders). Print the high-turnover items in larger runs and keep anything with prices or hours on short, easy-to-reprint runs.",
     related: [
       { href: "/hospitality-printing-los-angeles", label: "Restaurant and hospitality printing in Los Angeles" },
       { href: "/guides/laminated-vs-synthetic-vs-paper-restaurant-menus", label: "Guide: laminated vs synthetic vs paper menus" },
       { href: "/guides/padded-vs-booked-vs-snap-set-carbonless-forms", label: "Guide: carbonless form formats" },
+      { href: "/guides/saddle-stitch-vs-perfect-binding-vs-spiral-vs-wire-o", label: "Guide: booklet binding for guest directories" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
@@ -2377,6 +2559,8 @@ Send a PDF and tell us the stock you want, then check the proof for trim, color 
       { q: "What size is a hotel door hanger?", a: "Common door hanger sizes are 3.5 x 8.5 inches and 4.25 x 11 inches, die-cut from card stock with a hole that fits a standard door handle." },
       { q: "Should hotel menus be laminated?", a: "Room service and pool menus that get handled or wiped often last longer laminated or on synthetic paper, while menus that change often are cheaper on coated card stock reprinted as needed." },
       { q: "Why are valet tickets numbered?", a: "Matching numbers on the guest stub, the key tag and the hotel copy make each car traceable, so valet tickets are printed in sequence on multi-part or perforated stock." },
+      { q: "What size should a hotel welcome guide be?", a: "Most hotel welcome guides are 5.5 x 8.5 or 8.5 x 11 inch saddle-stitched booklets of 8 to 24 pages, or 8.5 x 11 inch inserts in a branded binder." },
+      { q: "How do you keep a printed guest directory up to date?", a: "Keep hours, prices and Wi-Fi details on a separate insert or behind a QR code, and print a small version date on the back cover so staff can spot old copies." },
       { q: "Can hotel print materials be bilingual?", a: "Yes. Directories, menus and signage are often set in English and Spanish, either side by side or as separate language versions." },
     ],
     body: `A hotel touches guests with print at almost every step, from the key card sleeve at check-in to the menu on the nightstand and the signs outside the ballroom. We print menus, collateral, signage and forms for LA hospitality clients, and this checklist covers what most properties need, grouped by where it is used.
@@ -2397,7 +2581,9 @@ A guest room usually needs a directory, door hangers, a room service menu and a 
 - Tent cards: linen and towel reuse, amenities, breakfast hours, about 4 x 6 inches folded
 - Notepads: 4 x 6 or 5.5 x 8.5 inch pads of 50 sheets
 - Emergency evacuation maps: posted inside the room door, following your fire safety plan
-Laminated and synthetic stocks survive cleaning sprays. Our menu guide compares them in detail.
+Laminated and synthetic stocks survive cleaning sprays. Our menu guide compares them in detail, and the next section covers the guest directory itself.
+## How should you print a hotel welcome guide or guest directory?
+Print a hotel welcome guide as a saddle-stitched booklet when the content is stable and as binder inserts when pages change often. A booklet is usually 5.5 x 8.5 or 8.5 x 11 inches, 8 to 24 pages in multiples of 4, with 80 lb or 100 lb gloss or matte text inside and an 80 lb to 100 lb cover, laminated or soft-touch if it lives on a desk for a year. A binder or leather-look compendium with 8.5 x 11 inch inserts lets each department replace its own page. Organize the guide in the order guests ask: welcome letter, Wi-Fi and checkout, dining and room service, amenities and hours, housekeeping, local area and transport, and emergency information. Keep anything that changes, such as hours, prices and the Wi-Fi password, on a single insert or behind a QR code that opens a web page you can edit. Print a version date in small type on the back cover, and plan English and Spanish editions as separate guides rather than doubling every page.
 ## What does hotel dining and the bar need printed?
 Hotel restaurants, bars and pool areas need menus and table pieces that can change with the season without wasting a large print run. The right stock depends on how often each piece is handled and wiped.
 - Dining menus: single-page card menus, bi-folds or inserts for menu covers
@@ -2445,6 +2631,7 @@ With free pickup and delivery across Los Angeles, small and frequent reprints st
       { href: "/services", label: "All printing services" },
       { href: "/large-format-printing-los-angeles", label: "Large format printing in Los Angeles" },
       { href: "/guides/tri-fold-vs-bi-fold-vs-z-fold-vs-gate-fold-brochures", label: "Guide: brochure fold types" },
+      { href: "/guides/pdf-vs-ai-vs-eps-vs-png-vs-jpg-best-file-format-for-printing", label: "Guide: which file format to send a printer" },
       { href: "/contact", label: "Request a quote" },
     ],
     faqs: [
