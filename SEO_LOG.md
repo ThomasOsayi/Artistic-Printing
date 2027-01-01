@@ -57,6 +57,9 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 | /guides/pamphlet-vs-brochure-vs-booklet-which-to-print | pamphlet vs brochure vs booklet (comparison; "pamphlet printing los angeles") |
 | /guides/catalog-printing-size-page-count-paper-binding | catalog printing / product catalog (size, page count, paper, binding, mailing as flats) |
 | /guides/patient-recall-reminder-postcards-dental-medical | dental / medical recall and reminder postcards (USPS postcard size, stock, address side, HIPAA wording; "healthcare postcard printing") |
+| /guides/pdf-vs-ai-vs-eps-vs-png-vs-jpg-best-file-format-for-printing | best file format for printing / vector vs raster (comparison; logo file kit) |
+| /guides/raffle-ticket-printing-size-numbering-perforated-stubs | raffle ticket printing (size, stub, numbering, single vs booked vs 2-part) |
+| /guides/conference-printing-checklist-badges-programs-signage | conference / association event printing checklist (badge insert sizes, programs, signs, sponsor pieces, order sequence) |
 | Also published Dec 8-17 (not mapped above until now): die-cut vs kiss-cut stickers, notepad sizes, appointment cards, letterhead paper, presentation folders, table tents, overlaminates, training manuals, clinic marketing materials | see guide slugs |
 | Landing pages (Firestore) | healthcare, hospitality, education, automotive printing LA; banner, large format, business card, brochure, flyer printing LA |
 
@@ -65,7 +68,7 @@ The carbonless service page now lives at /carbonless-forms-printing-los-angeles 
 Fixed panel (created 2026-11-19). Run 5 per Thursday, alternating set A and set B so all 10 are covered every 2 weeks. Engines: Perplexity (logged out), Bing, Google (AI Overview).
 - Set A: (1) commercial printer in Los Angeles (2) where to print NCR forms in Los Angeles (3) dental office printing Los Angeles (4) same week business card printing Los Angeles (5) banner printing near Mid-City Los Angeles
 - Set B: (6) restaurant menu printing Los Angeles (7) printing for car dealerships Los Angeles (8) school banner printing Los Angeles (9) medical forms printing Los Angeles (10) print shop near Pico Boulevard Los Angeles
-Next Thursday (2026-12-31): set B (the Dec 22-26 runs did not happen, so set B is still due). (2026-12-17 ran set A.)
+Next Thursday (2027-01-07): set A. (2027-01-01 ran set B.)
 
 ---
 
@@ -641,3 +644,47 @@ Note: no runs logged Dec 22, 24 or 26 (last commit before today was 2026-12-19).
 **Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200 and lists the 3 new guides; sitemap.xml 200, 70 URLs, every URL has a lastmod.
 
 **Deploy:** commit 79141ab deployed; the 3 new guides and the refreshed statement guide return 200 and show lastmod 2026-12-29 in sitemap.xml; statement guide shows "Updated December 29, 2026". Indexing requests left to the daily indexing task.
+
+---
+
+## 2027-01-01 (Thu run, fired Fri Jan 1)
+
+Note: the Thursday Dec 31 run fired a day late (Jan 1, 9:18 AM PT); treated as the Thursday run (set B AI visibility). Dates logged as 2027-01-01.
+
+**Search Console** (https://www.artisticprinting.com/ URL-prefix), last 28 days (Dec 3 to Dec 30):
+- Clicks 110 (97 last run), impressions 22.7K (20.5K), CTR 0.5% (0.5%), avg position 18.7 (19.5)
+- Generative AI report: 4.57K AI feature impressions (4.02K last run), 13 AI feature clicks (12). Top: coated/uncoated 885 (1 click), letterhead 418 (1), FSC 359, foil 246 (1), certificates 160 (2), print-ready 96 (1), variable data 70 (2), rack cards 63 (2), appointment cards 41 (1), hotel checklist 26 (2)
+- Top pages: coated/uncoated 3,145 imp (12 clicks, pos 7.9), variable data 1,393 (5, 51.8), FSC 1,361 (27 clicks, 9.5), / 1,361 (8, 35.8), foil 1,253 (8, 6.4), statement 1,043 (0, 13.0), letterhead 854 (16, 5.1), labels 719 (0, 8.6), notepad 639 (0, 8.8), matte/gloss 613 (3, 15.5), posters 579 (1, 27.5), certificates 573 (4, 9.5), /healthcare 466 (1, 59.4), pantone 458, NCR 433 (0, 6.3), sign materials 431 (0, 11.5), flyer paper 420, print-ready 385 (4, 12.5), /education 338 (54.4), /brochure 332 (1, 24.7), envelopes 319 (54.0), /hospitality 307 (2, 53.1), hotel checklist 130 (2, 10.2)
+- Opportunity queries (pos 5-25): statement cluster ("statement printing and mailing" 350 at 11.7, "statement printing" 160 at 15.2, "statement mailing" 140 at 15.6, "arm statement letter printing" 66 at 14.7, "print and mail statements" 29 at 10.9), "los angeles polyester labels" 91 (12.5), "glossy coated" 77 (10.1), "brochure printing los angeles" 73 (17.8) and "in los angeles" 48 (18.2), "coated vs uncoated paper" 52 (12.6), "vinyl vs regular label" 52 (16.6), "educational print fulfillment los angeles ca" 37 (17.8), "uncoated finish vs matte" 34 (10.3), "hotel welcome guide printing" 24 (10.5), "commercial digital printer los angeles" 25 (18.9), "snapset forms" 18 (10.2)
+- Weak: "variable data printing" 446 (65.0), "healthcare printing services" 82 (63.8), "medical printing services" 80 (63.2), "matte or glossy business cards" 75 (39.5), "clinic marketing materials printing" 64 (73.8), "printing for schools" 63 (64.3), "los angeles fsc certified printer" 58 (53.3), "how many conference programs to print" 43 (39.4), "association event printing budget" 20 (68.4)
+- Indexing (report dated 12/27): 63 indexed, 5 not indexed (1 x 404 old spam URL, 4 x crawled - currently not indexed; unchanged). Sitemap: Success, 14 discovered, last read Jul 19 2026. Not resubmitted (no error).
+- Vercel Web Analytics: API still returns "Web Analytics not found" (eighth run). AI referral traffic: not available.
+
+**Guides published** (2027-01-01):
+- PDF vs AI vs EPS vs PNG vs JPG: which file format should you send to a printer? (comparison; "best file format for printing", "vector vs raster for print")
+- How should you print raffle tickets? Size, paper, numbering and perforated stubs (includes single vs booked vs 2-part vs roll comparison; "raffle ticket printing"; numbering tied to the live numbered carbonless page; CA nonprofit registration note)
+- What does a conference need printed? A checklist from registration to the closing session ("conference printing checklist"; signals "how many conference programs to print" 43 at 39.4, "association event printing budget" 20 at 68.4)
+- Cross-links: print-ready guide -> file format guide; VDP guide -> raffle guide; event displays guide -> conference guide.
+
+**Refreshed:** Hotel printing checklist (updated 2027-01-01; 130 imp pos 10.2, "hotel welcome guide printing" 24 at 10.5). New section "How should you print a hotel welcome guide or guest directory?" (booklet vs binder inserts, 5.5 x 8.5 / 8.5 x 11, 8-24 pages, stocks, page order, QR code for changing info, version date, EN/ES editions), 2 new FAQs, 3 keywords, short answer updated, related link to the binding guide.
+
+**AI visibility (set B; recorded in the AI Search Visibility dashboard, 11 rows):**
+- Named in 3 of 11 answers today. Google AI 3/6 (5 questions + rerun of q6), Bing Copilot 0/5 (no Copilot answer for any set B question). Perplexity skipped (sign-in wall); ChatGPT and Claude skipped (browser signed in).
+- Google: (6) restaurant menus: not named, both runs; overview built from shop menu product pages (Seda's Printing, Bazaar Printing, Digitappe, LA Press Printing, GURU Printers). (7) car dealerships: named #1 and linked (/automotive-printing-los-angeles), but it repeats "wraps" from an old cached meta description; the live meta is already corrected, so it should clear on recrawl. (8) school banners: not named; short overview from GBP (Platinum Print USA, Los Angeles Banner Printing, Platon Graphics) plus iworksprinting.com. (9) medical forms: named #1 and linked (/healthcare-printing-los-angeles); it quotes "24-48 hour turnaround" from the live healthcare page. (10) Pico Blvd: named #2 from GBP (4.8, 8 reviews), after Genesis Printing (5.0, 44 reviews).
+- Bing: no Copilot answer for q6-q10. Bing local pack: we are #1 for q7, q8, q9 and #2 for q10; our Bing listing shows no rating.
+- 28-day dashboard (36 rows): named in 8 (22%); 14-day rate 27% (3 of 11). Gap sources in answers that did not name us: google.com (GBP) 10, yelp.com 4, sedasprinting.com 3, laprintcenter.com 2, indieprinting.com 2. Named instead most: B Printing & Signs 5, Platinum Print USA 5, Los Angeles Banner Printing 3, Seda's Printing 3.
+- Cited page checked: bazaarprinting.com/bazaarprinting/product/menus (cited in both q6 runs). About 740 words, Product + FAQPage + BreadcrumbList schema; what it has that our menu content lacks: a first sentence that says what they print for LA restaurants and the formats (single, bi-fold, tri-fold, multi-page) plus a "how to order" path. Our menus guide is a comparison and the hospitality page is broad.
+
+**AI visibility fix queue:**
+- Next run (Sat Jan 2): refresh the laminated vs synthetic vs paper menus guide with a direct local answer in the first lines ("We print dine-in, take-out, drink and dessert menus for LA restaurants...") and a section "How do you order restaurant menus from us?" (send the file or current menu, formats, stocks, free LA pickup and delivery, 5878 W Pico Blvd). Saturday: consider a hospitality page printIntro update naming restaurant menu printing.
+- For Thomas: confirm or remove the turnaround claims still on live pages ("24-48 hour turnaround", "Most jobs 24 to 48 hrs" on /healthcare-printing-los-angeles; "Most reorders 24 to 48 hrs [confirm]" on the carbonless page). Google AI is quoting the healthcare one.
+
+**Proposed landing-page updates:** none (Saturday task). Still pending at /admin/content-update: "SEO meta 2026-12-05", "SEO meta and copy 2026-12-12", "SEO copy 2026-12-19".
+
+**Mention action suggested:** Google Business Profile reviews (GBP is the top gap source, 10 of 28 answers that did not name us; on the Pico Blvd query Google ranked Genesis Printing next door at 44 reviews above us at 8). Estevan or Thomas: in business.google.com > Ask for reviews, copy the review link and text it to 3 regular clients from recent jobs (for example a dental office, a school and a dealership), asking them to mention what was printed.
+
+**Technical:** robots.txt 200, allows all user agents (only /admin, /staff-login, /api disallowed; no AI crawler blocked); llms.txt 200; sitemap.xml 200, 70 URLs before deploy, every URL has a lastmod.
+
+Next Thursday (2027-01-07): set A.
+
+**Deploy:** commit 8b196a6 deployed; the 3 new guides and the refreshed hotel guide return 200 and show lastmod 2027-01-01 in sitemap.xml (73 URLs); hotel guide shows "Updated January 1, 2027"; llms.txt lists the 3 new guides. Indexing requests left to the daily indexing task.
